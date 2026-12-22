@@ -291,7 +291,7 @@ export default function ObservatorioEscena(props: Props) {
         <h1>Observatorio de tráfico y recaudo</h1>
         <p className="sub">
           Rankings y series históricas sobre la serie mensual OETR. Los segmentadores comparten el contexto
-          de filtros de las escenas 01–04: al cambiarlos aquí, cambian también en el mapa.
+          de la exploración territorial: al cambiarlos aquí, se reflejan también en el mapa y en el inspector.
         </p>
 
         <div className="atlas-obs-filtros" aria-label="Segmentadores del observatorio">

@@ -76,8 +76,12 @@ FechaCorte`.
    (archivo, SHA-256, recepción, corte, conteos por clase, validaciones y aplicación)
    y su carpeta en `oetr/versiones/<periodo>-<sha8>/` con respaldo y novedades.
    Reaplicar el mismo archivo es idempotente. Los ausentes se conservan.
-8. **Resiliencia**: si falta un archivo, la escena muestra estado parcial/vacío
+8. **Resiliencia**: si falta un archivo, la vista muestra estado parcial/vacío
    sin romper el resto de la plataforma (los fetch son `allSettled` o con captura).
+9. **Navegación**: la interfaz ya no usa escenas separadas; es una exploración
+   territorial continua (país → departamento → corredor → estación) sobre un
+   único globo. Los contratos de datos de esta sección no cambian. Ver
+   `docs/REDISENO_ATLAS_NUEVA_GENERACION.md`.
 
 ## 5. Motor de actualización (implementaciones equivalentes)
 
