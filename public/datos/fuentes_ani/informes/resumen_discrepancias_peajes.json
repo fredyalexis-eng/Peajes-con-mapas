@@ -1,0 +1,78 @@
+{
+  "producto": "Registro maestro de conciliación de peajes ANI-OETR",
+  "fecha_generacion": "2026-12-20T08:25:54",
+  "corte_estadistico": "2026-09-30",
+  "ventana_estadistica": "2026-01-01 a 2026-09-30",
+  "registros_unicos_universo": 169,
+  "peajes_con_reporte_oetr": 129,
+  "peajes_inventario_local": 125,
+  "registros_diferencia_solo_totales": 36,
+  "registros_diferencia_local_vs_actuales": 13,
+  "registros_cruce_13": 13,
+  "trafico_oetr_total": 230844452,
+  "recaudo_oetr_total": 4762120503750,
+  "controles_esperados": {
+    "peajes_con_reporte_oetr": 129,
+    "trafico_oetr_total": 230844452,
+    "recaudo_oetr_total": 4762120503750
+  },
+  "control_estadistico": "VALIDADO",
+  "advertencias": [
+    "La presencia de un punto en el inventario no certifica su exactitud geográfica.",
+    "La lista de diferencias no equivale a la capa completa de peajes actuales o totales.",
+    "Las coincidencias concesionales se hacen por nombre normalizado exacto y no prueban identidad jurídica.",
+    "Los casos documentados incorporan conclusiones de la auditoría; los demás quedan pendientes.",
+    "No se modificaron las fuentes originales."
+  ],
+  "fuentes": {
+    "local": {
+      "ruta": "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\peajes_ani.geojson",
+      "sha256": "93803e92cf76a00e0de4d616d4393d859aa1c705ecd182fd4dc36c5dcfc28197"
+    },
+    "concesional": {
+      "ruta": "C:\\ATLAS_INFINITO\\app\\public\\datos\\ConcesionesCarreterasPeajes.geojson",
+      "sha256": "07a905bdf08fed2d60661965f451c131d45b9e674fe024a4c37c11e94feb7266"
+    },
+    "oetr": {
+      "ruta": "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\informes\\auditoria_global_cobertura_oetr_2026_ene_sep.csv",
+      "sha256": "7ba27861a3469448fca41f7c081bcbd888edb3104cc0a7e4097402b3ae165d30"
+    },
+    "totales_diff": {
+      "ruta": "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\informes\\DIFERENCIAS_SOLO_PEAJES_TOTALES_20261220_080433.csv",
+      "sha256": "fac59e1a53891bab520fbcfd6ad872f7849c4600e0bc1035234c0af8761e6e7b"
+    },
+    "actuales_diff": {
+      "ruta": "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\informes\\DIFERENCIAS_SOLO_LOCAL_PEAJES_ACTUALES_20261220_080433.csv",
+      "sha256": "7d96435f00b3ddb84f88c5c5606e2dbb91d4a9e0d66a17eff904669a64b69e83"
+    },
+    "cruce13": {
+      "ruta": "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\informes\\CRUCE_13_LOCALES_CON_PEAJES_TOTALES.csv",
+      "sha256": "e4723f02e33ab657156d7a935a2d82cc429d1f1d147beb23d5f161ff09ad66af"
+    }
+  },
+  "registros_por_clasificacion_documentada": {
+    "PENDIENTE DE CLASIFICACIÓN": 143,
+    "OPERATIVO": 14,
+    "EN CONSTRUCCIÓN / REPORTE OETR": 2,
+    "AFORO / PEAJE SOMBRA": 5,
+    "NO ENTREGADO / NO OPERATIVO": 1,
+    "TRASLADO": 2,
+    "AFORO HISTÓRICO": 1,
+    "SUSPENDIDO": 1
+  },
+  "archivos_generados": {
+    "csv": "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\informes\\registro_maestro_conciliacion_peajes.csv",
+    "json": "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\informes\\registro_maestro_conciliacion_peajes.json",
+    "resumen": "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\informes\\resumen_discrepancias_peajes.json"
+  },
+  "correccion_cruce": {
+    "fecha": "2026-12-20T08:27:26",
+    "llave_maestro": "IdPeaje",
+    "llave_oetr": "IdPeaje_OETR",
+    "regla": "IdPeaje = IdPeaje_OETR",
+    "coincidencias": 129,
+    "validacion_trafico": true,
+    "validacion_recaudo": true,
+    "archivos_fuente_originales_modificados": false
+  }
+}

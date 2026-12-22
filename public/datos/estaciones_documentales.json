@@ -1,0 +1,128 @@
+[
+    {
+        "idPeaje":  68,
+        "peaje":  "VILLA RICA",
+        "proyecto":  "Nueva Malla Vial del Valle del Cauca - Accesos Cali y Palmira",
+        "contrato":  "APP 001 de 2021",
+        "calidad":  "DOCUMENTAL_POR_CONCILIAR",
+        "lat":  3.151277,
+        "lon":  -76.460008
+    },
+    {
+        "idPeaje":  69,
+        "peaje":  "ESTAMBUL",
+        "proyecto":  "Nueva Malla Vial del Valle del Cauca - Accesos Cali y Palmira",
+        "contrato":  "APP 001 de 2021",
+        "calidad":  "DOCUMENTAL_POR_CONCILIAR",
+        "lat":  3.500724,
+        "lon":  -76.443025
+    },
+    {
+        "idPeaje":  70,
+        "peaje":  "CENCAR",
+        "proyecto":  "Nueva Malla Vial del Valle del Cauca - Accesos Cali y Palmira",
+        "contrato":  "APP 001 de 2021",
+        "calidad":  "DOCUMENTAL_POR_CONCILIAR",
+        "lat":  3.557401,
+        "lon":  -76.46261
+    },
+    {
+        "idPeaje":  71,
+        "peaje":  "PASO LA TORRE",
+        "proyecto":  "Nueva Malla Vial del Valle del Cauca - Accesos Cali y Palmira",
+        "contrato":  "APP 001 de 2021",
+        "calidad":  "DOCUMENTAL_POR_CONCILIAR",
+        "lat":  3.62761,
+        "lon":  -76.457682
+    },
+    {
+        "idPeaje":  72,
+        "peaje":  "CIAT",
+        "proyecto":  "Nueva Malla Vial del Valle del Cauca - Accesos Cali y Palmira",
+        "contrato":  "APP 001 de 2021",
+        "calidad":  "DOCUMENTAL_POR_CONCILIAR",
+        "lat":  3.523514,
+        "lon":  -76.343224
+    },
+    {
+        "idPeaje":  73,
+        "peaje":  "ROZO",
+        "proyecto":  "Nueva Malla Vial del Valle del Cauca - Accesos Cali y Palmira",
+        "contrato":  "APP 001 de 2021",
+        "calidad":  "DOCUMENTAL_POR_CONCILIAR",
+        "lat":  3.644201,
+        "lon":  -76.381132
+    },
+    {
+        "idPeaje":  74,
+        "peaje":  "MEDIACANOA",
+        "proyecto":  "Nueva Malla Vial del Valle del Cauca - Accesos Cali y Palmira",
+        "contrato":  "APP 001 de 2021",
+        "calidad":  "DOCUMENTAL_POR_CONCILIAR",
+        "lat":  3.759863,
+        "lon":  -76.411443
+    },
+    {
+        "idPeaje":  75,
+        "peaje":  "CERRITO",
+        "proyecto":  "Nueva Malla Vial del Valle del Cauca - Accesos Cali y Palmira",
+        "contrato":  "APP 001 de 2021",
+        "calidad":  "DOCUMENTAL_POR_CONCILIAR",
+        "lat":  3.713039,
+        "lon":  -76.319182
+    },
+    {
+        "idPeaje":  161,
+        "peaje":  "ZAMBITO",
+        "proyecto":  "Troncal del Magdalena - Puerto Salgar - Barrancabermeja (C1)",
+        "contrato":  "002 de 2022",
+        "calidad":  "HISTORICA_POR_CONCILIAR",
+        "lat":  6.294756,
+        "lon":  -74.457111
+    },
+    {
+        "idPeaje":  162,
+        "peaje":  "AGUAS NEGRAS",
+        "proyecto":  "Troncal del Magdalena - Puerto Salgar - Barrancabermeja (C1)",
+        "contrato":  "002 de 2022",
+        "calidad":  "HISTORICA_POR_CONCILIAR",
+        "lat":  6.645635,
+        "lon":  -73.952203
+    },
+    {
+        "idPeaje":  152,
+        "peaje":  "LA GÓMEZ",
+        "proyecto":  "Troncal del Magdalena - Sabana de Torres - Curumaní (C2)",
+        "contrato":  "003 de 2022",
+        "calidad":  "HISTORICA_POR_CONCILIAR",
+        "lat":  7.39758,
+        "lon":  -73.546465
+    },
+    {
+        "idPeaje":  166,
+        "peaje":  "MORRISON",
+        "proyecto":  "Troncal del Magdalena - Sabana de Torres - Curumaní (C2)",
+        "contrato":  "003 de 2022",
+        "calidad":  "HISTORICA_POR_CONCILIAR",
+        "lat":  8.092334,
+        "lon":  -73.560095
+    },
+    {
+        "idPeaje":  153,
+        "peaje":  "PAILITAS",
+        "proyecto":  "Troncal del Magdalena - Sabana de Torres - Curumaní (C2)",
+        "contrato":  "003 de 2022",
+        "calidad":  "HISTORICA_POR_CONCILIAR",
+        "lat":  8.853008,
+        "lon":  -73.669659
+    },
+    {
+        "idPeaje":  31,
+        "peaje":  "LOBOGUERRERO",
+        "proyecto":  "Nueva Malla Vial del Valle - Buenaventura - Loboguerrero - Buga",
+        "contrato":  "004 de 2022",
+        "calidad":  "DOCUMENTAL",
+        "lat":  3.763004,
+        "lon":  -76.665594
+    }
+]

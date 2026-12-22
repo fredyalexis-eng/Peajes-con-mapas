@@ -1,0 +1,158 @@
+[
+  {
+    "capa": "peajes_ani.geojson",
+    "IdPeaje": "116",
+    "Nombre": "FRAGUA",
+    "coincidencias": []
+  },
+  {
+    "capa": "peajes_ani.geojson",
+    "IdPeaje": "118",
+    "Nombre": "SANTA ISABEL",
+    "coincidencias": []
+  },
+  {
+    "capa": "peajes_ani.geojson",
+    "IdPeaje": "119",
+    "Nombre": "VEGACHÍ",
+    "coincidencias": []
+  },
+  {
+    "capa": "peajes_ani.geojson",
+    "IdPeaje": "120",
+    "Nombre": "MUTATÁ",
+    "coincidencias": []
+  },
+  {
+    "capa": "peajes_ani.geojson",
+    "IdPeaje": "121",
+    "Nombre": "FUEMIA",
+    "coincidencias": []
+  },
+  {
+    "capa": "peajes_ani.geojson",
+    "IdPeaje": "125",
+    "Nombre": "SAN LUIS DE GACENO",
+    "coincidencias": []
+  },
+  {
+    "capa": "peajes_ani.geojson",
+    "IdPeaje": "132",
+    "Nombre": "VILLALOBOS",
+    "coincidencias": []
+  },
+  {
+    "capa": "peajes_ani.geojson",
+    "IdPeaje": "140",
+    "Nombre": "LABERINTO",
+    "coincidencias": []
+  },
+  {
+    "capa": "peajes_ani.geojson",
+    "IdPeaje": "148",
+    "Nombre": "RANCHO CAMACHO",
+    "coincidencias": []
+  },
+  {
+    "capa": "peajes_ani.geojson",
+    "IdPeaje": "149",
+    "Nombre": "LA RENTA",
+    "coincidencias": []
+  },
+  {
+    "capa": "peajes_ani.geojson",
+    "IdPeaje": "150",
+    "Nombre": "LA PAZ",
+    "coincidencias": []
+  },
+  {
+    "capa": "peajes_ani.geojson",
+    "IdPeaje": "179",
+    "Nombre": "RIO GRANDE",
+    "coincidencias": []
+  },
+  {
+    "capa": "peajes_ani.geojson",
+    "IdPeaje": "180",
+    "Nombre": "CHAPARRAL",
+    "coincidencias": []
+  },
+  {
+    "capa": "ConcesionesCarreterasPeajes.geojson",
+    "IdPeaje": "116",
+    "Nombre": "FRAGUA",
+    "coincidencias": []
+  },
+  {
+    "capa": "ConcesionesCarreterasPeajes.geojson",
+    "IdPeaje": "118",
+    "Nombre": "SANTA ISABEL",
+    "coincidencias": []
+  },
+  {
+    "capa": "ConcesionesCarreterasPeajes.geojson",
+    "IdPeaje": "119",
+    "Nombre": "VEGACHÍ",
+    "coincidencias": []
+  },
+  {
+    "capa": "ConcesionesCarreterasPeajes.geojson",
+    "IdPeaje": "120",
+    "Nombre": "MUTATÁ",
+    "coincidencias": []
+  },
+  {
+    "capa": "ConcesionesCarreterasPeajes.geojson",
+    "IdPeaje": "121",
+    "Nombre": "FUEMIA",
+    "coincidencias": []
+  },
+  {
+    "capa": "ConcesionesCarreterasPeajes.geojson",
+    "IdPeaje": "125",
+    "Nombre": "SAN LUIS DE GACENO",
+    "coincidencias": []
+  },
+  {
+    "capa": "ConcesionesCarreterasPeajes.geojson",
+    "IdPeaje": "132",
+    "Nombre": "VILLALOBOS",
+    "coincidencias": []
+  },
+  {
+    "capa": "ConcesionesCarreterasPeajes.geojson",
+    "IdPeaje": "140",
+    "Nombre": "LABERINTO",
+    "coincidencias": []
+  },
+  {
+    "capa": "ConcesionesCarreterasPeajes.geojson",
+    "IdPeaje": "148",
+    "Nombre": "RANCHO CAMACHO",
+    "coincidencias": []
+  },
+  {
+    "capa": "ConcesionesCarreterasPeajes.geojson",
+    "IdPeaje": "149",
+    "Nombre": "LA RENTA",
+    "coincidencias": []
+  },
+  {
+    "capa": "ConcesionesCarreterasPeajes.geojson",
+    "IdPeaje": "150",
+    "Nombre": "LA PAZ",
+    "coincidencias": []
+  },
+  {
+    "capa": "ConcesionesCarreterasPeajes.geojson",
+    "IdPeaje": "179",
+    "Nombre": "RIO GRANDE",
+    "coincidencias": []
+  },
+  {
+    "capa": "ConcesionesCarreterasPeajes.geojson",
+    "IdPeaje": "180",
+    "Nombre": "CHAPARRAL",
+    "coincidencias": []
+  }
+]

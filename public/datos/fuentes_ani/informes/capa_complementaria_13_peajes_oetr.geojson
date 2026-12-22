@@ -1,0 +1,291 @@
+{
+  "type": "FeatureCollection",
+  "name": "capa_complementaria_13_peajes_oetr",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "metadata": {
+    "description": "Capa complementaria documental. Contiene únicamente peajes OETR no encontrados en los GeoJSON base y con coordenadas publicadas por ANIscopio.",
+    "fecha_generacion": "2026-12-20T13:37:12.001783+00:00",
+    "total_peajes_documentados": 13,
+    "total_puntos_con_coordenada_oficial": 9,
+    "total_sin_coordenada_verificada": 4,
+    "fuente_estadistica": "Registro Maestro de Conciliación de Peajes; OETR enero-septiembre 2026",
+    "regla": "No se estiman ni interpolan coordenadas. No se modifican las capas originales."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.760421,
+          6.953363
+        ]
+      },
+      "properties": {
+        "id": 118,
+        "name": "SANTA ISABEL",
+        "project": "APP Autopista al Río Magdalena 2",
+        "status": "COORDENADAS_OFICIALES",
+        "classification": "OPERATIVO_CON_REPORTE_OETR",
+        "municipality": "Remedios",
+        "department": "Antioquia",
+        "pr": "PR 57+650",
+        "geo_status": "COORDENADA_OFICIAL_ANISCOPIO",
+        "source": "https://aniscopio.ani.gov.co/reportes/carreteros/proyectoDetalle/8",
+        "note": "ANI reporta inicio de operación 10/11/2025. ANI también ubica el peaje en Pk 57+600.",
+        "trafico_2026_ene_sep": 1120559,
+        "recaudo_2026_ene_sep": 30133390700.0,
+        "presencia_geojson_local": "NO",
+        "fuente_estadistica": "Excel maestro OETR septiembre 2026; conciliación OETR enero-septiembre 2026",
+        "corte_estadistico": "2026-01/2026-09",
+        "longitud": -74.760421,
+        "latitud": 6.953363
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.797086,
+          6.626422
+        ]
+      },
+      "properties": {
+        "id": 119,
+        "name": "VEGACHÍ",
+        "project": "APP Autopista al Río Magdalena 2",
+        "status": "COORDENADAS_OFICIALES",
+        "classification": "OPERATIVO_CON_REPORTE_OETR",
+        "municipality": "Yolombó",
+        "department": "Antioquia",
+        "pr": "PR 15+150",
+        "geo_status": "COORDENADA_OFICIAL_ANISCOPIO",
+        "source": "https://aniscopio.ani.gov.co/reportes/carreteros/peajes-traficorecaudo/119",
+        "note": "Ficha ANIscopio identifica el peaje y publica su tráfico/recaudo.",
+        "trafico_2026_ene_sep": 832730,
+        "recaudo_2026_ene_sep": 23813331500.0,
+        "presencia_geojson_local": "NO",
+        "fuente_estadistica": "Excel maestro OETR septiembre 2026; conciliación OETR enero-septiembre 2026",
+        "corte_estadistico": "2026-01/2026-09",
+        "longitud": -74.797086,
+        "latitud": 6.626422
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.433743,
+          7.228179
+        ]
+      },
+      "properties": {
+        "id": 120,
+        "name": "MUTATÁ",
+        "project": "Autopista al Mar 2",
+        "status": "COORDENADAS_OFICIALES",
+        "classification": "OPERATIVO_CON_REPORTE_OETR",
+        "municipality": "Mutatá",
+        "department": "Antioquia",
+        "pr": "PR 30+500",
+        "geo_status": "COORDENADA_OFICIAL_ANISCOPIO",
+        "source": "https://aniscopio.ani.gov.co/reportes/carreteros/peajes-traficorecaudo/120",
+        "note": "Ficha ANIscopio publica tráfico/recaudo 2026 y ubicación del peaje.",
+        "trafico_2026_ene_sep": 466440,
+        "recaudo_2026_ene_sep": 11716891700.0,
+        "presencia_geojson_local": "NO",
+        "fuente_estadistica": "Excel maestro OETR septiembre 2026; conciliación OETR enero-septiembre 2026",
+        "corte_estadistico": "2026-01/2026-09",
+        "longitud": -76.433743,
+        "latitud": 7.228179
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.242629,
+          6.952529
+        ]
+      },
+      "properties": {
+        "id": 121,
+        "name": "FUEMIA",
+        "project": "Autopista al Mar 2",
+        "status": "COORDENADAS_OFICIALES",
+        "classification": "OPERATIVO_CON_REPORTE_OETR",
+        "municipality": "Dabeiba",
+        "department": "Antioquia",
+        "pr": "KM 6+200",
+        "geo_status": "COORDENADA_OFICIAL_ANISCOPIO",
+        "source": "https://aniscopio.ani.gov.co/reportes/carreteros/peajes-traficorecaudo/121",
+        "note": "Ficha ANIscopio publica tráfico/recaudo 2026 y ubicación del peaje. La fecha 01/01/1900 del portal no se toma como inicio operacional válido.",
+        "trafico_2026_ene_sep": 325249,
+        "recaudo_2026_ene_sep": 12247690100.0,
+        "presencia_geojson_local": "NO",
+        "fuente_estadistica": "Excel maestro OETR septiembre 2026; conciliación OETR enero-septiembre 2026",
+        "corte_estadistico": "2026-01/2026-09",
+        "longitud": -76.242629,
+        "latitud": 6.952529
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.169626,
+          1.252067
+        ]
+      },
+      "properties": {
+        "id": 148,
+        "name": "RANCHO CAMACHO",
+        "project": "Bucaramanga-Barrancabermeja-Yondó",
+        "status": "COORDENADAS_OFICIALES",
+        "classification": "AFORO_PEAJE_SOMBRA",
+        "municipality": "Barrancabermeja",
+        "department": "Santander",
+        "pr": "PR 12+400",
+        "geo_status": "COORDENADA_OFICIAL_ANISCOPIO",
+        "source": "https://aniscopio.ani.gov.co/reportes/carreteros/proyectoDetalle/10",
+        "note": "Ficha ANIscopio muestra fecha 31/12/9999; se conserva como dato centinela/no válido, no como inicio real de operación.",
+        "trafico_2026_ene_sep": 600405,
+        "recaudo_2026_ene_sep": 0.0,
+        "presencia_geojson_local": "NO",
+        "fuente_estadistica": "Excel maestro OETR septiembre 2026; conciliación OETR enero-septiembre 2026",
+        "corte_estadistico": "2026-01/2026-09",
+        "longitud": -74.169626,
+        "latitud": 1.252067
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.927495,
+          9.637044
+        ]
+      },
+      "properties": {
+        "id": 149,
+        "name": "LA RENTA",
+        "project": "Bucaramanga-Barrancabermeja-Yondó",
+        "status": "COORDENADAS_OFICIALES",
+        "classification": "AFORO_PEAJE_SOMBRA",
+        "municipality": "Lebrija",
+        "department": "Santander",
+        "pr": "PR 18+700 (ANIscopio) / K35+450 (Apéndice Técnico ANI); discrepancia documental",
+        "geo_status": "COORDENADA_OFICIAL_ANISCOPIO",
+        "source": "https://aniscopio.ani.gov.co/reportes/carreteros/proyectoDetalle/10",
+        "note": "Ficha ANIscopio muestra PR 18+700, mientras el Apéndice Técnico ANI publica K35+450. Conservar ambas referencias y resolver la discrepancia antes de fijar el PR definitivo. Fecha 31/12/9999 no es inicio real de operación.",
+        "trafico_2026_ene_sep": 872777,
+        "recaudo_2026_ene_sep": 0.0,
+        "presencia_geojson_local": "NO",
+        "fuente_estadistica": "Excel maestro OETR septiembre 2026; conciliación OETR enero-septiembre 2026",
+        "corte_estadistico": "2026-01/2026-09",
+        "longitud": -73.927495,
+        "latitud": 9.637044
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.890145,
+          9.644355
+        ]
+      },
+      "properties": {
+        "id": 150,
+        "name": "LA PAZ",
+        "project": "Bucaramanga-Barrancabermeja-Yondó",
+        "status": "COORDENADAS_OFICIALES",
+        "classification": "AFORO_PEAJE_SOMBRA",
+        "municipality": "La Paz",
+        "department": "Santander",
+        "pr": "PR 77+400",
+        "geo_status": "COORDENADA_OFICIAL_ANISCOPIO",
+        "source": "https://aniscopio.ani.gov.co/reportes/carreteros/proyectoDetalle/10",
+        "note": "Ficha ANIscopio muestra fecha 31/12/9999; no interpretarla como inicio real de operación.",
+        "trafico_2026_ene_sep": 921839,
+        "recaudo_2026_ene_sep": 0.0,
+        "presencia_geojson_local": "NO",
+        "fuente_estadistica": "Excel maestro OETR septiembre 2026; conciliación OETR enero-septiembre 2026",
+        "corte_estadistico": "2026-01/2026-09",
+        "longitud": -73.890145,
+        "latitud": 9.644355
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.622627,
+          7.940698
+        ]
+      },
+      "properties": {
+        "id": 179,
+        "name": "RIO GRANDE",
+        "project": "Autopista al Mar 1",
+        "status": "COORDENADAS_OFICIALES",
+        "classification": "TRASLADO",
+        "municipality": "Turbo",
+        "department": "Antioquia",
+        "pr": "PR 23+430",
+        "geo_status": "COORDENADA_OFICIAL_ANISCOPIO",
+        "source": "https://aniscopio.ani.gov.co/reportes/carreteros/proyectoDetalle/7",
+        "note": "Ficha ANIscopio publica coordenadas y referencia PR. Mantener categoría TRASLADO del registro documental hasta aclarar la relación con el punto estadístico.",
+        "trafico_2026_ene_sep": 923640,
+        "recaudo_2026_ene_sep": 4495308700.0,
+        "presencia_geojson_local": "NO",
+        "fuente_estadistica": "Excel maestro OETR septiembre 2026; conciliación OETR enero-septiembre 2026",
+        "corte_estadistico": "2026-01/2026-09",
+        "longitud": -76.622627,
+        "latitud": 7.940698
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.66859,
+          7.719857
+        ]
+      },
+      "properties": {
+        "id": 180,
+        "name": "CHAPARRAL",
+        "project": "Autopista al Mar 1",
+        "status": "COORDENADAS_OFICIALES",
+        "classification": "TRASLADO",
+        "municipality": "Chigorodó",
+        "department": "Antioquia",
+        "pr": "PR 48+500",
+        "geo_status": "COORDENADA_OFICIAL_ANISCOPIO",
+        "source": "https://aniscopio.ani.gov.co/reportes/carreteros/proyectoDetalle/7",
+        "note": "Ficha ANIscopio publica coordenadas y referencia PR. Mantener categoría TRASLADO del registro documental hasta aclarar la relación con el punto estadístico.",
+        "trafico_2026_ene_sep": 865251,
+        "recaudo_2026_ene_sep": 4429448500.0,
+        "presencia_geojson_local": "NO",
+        "fuente_estadistica": "Excel maestro OETR septiembre 2026; conciliación OETR enero-septiembre 2026",
+        "corte_estadistico": "2026-01/2026-09",
+        "longitud": -76.66859,
+        "latitud": 7.719857
+      }
+    }
+  ]
+}

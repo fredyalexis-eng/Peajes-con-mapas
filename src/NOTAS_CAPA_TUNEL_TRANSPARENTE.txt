@@ -1,0 +1,21 @@
+ATLAS ANI AVANZA · ESCENA 01 · CAPA DE TÚNEL
+
+Archivos incluidos:
+- src/App.tsx
+- src/App.css
+- public/assets/bg-tunel-ani.jpg
+
+Correcciones:
+- La imagen se pinta únicamente en ::before mediante la variable CSS --atlas-tunnel-image, con opacidad 0.18 y desaturación ligera. El elemento padre ya no pinta una copia opaca.
+- La viñeta azul petróleo se mantiene en ::after, detrás del mapa.
+- .atlas-shell y el contenedor Cesium no pintan fondos sólidos que oculten la capa HTML.
+- WebGL solicita contexto alpha; Scene.backgroundColor y Globe.baseColor son transparentes; se desactiva la atmósfera terrestre para evitar una capa opaca adicional.
+- Se mantienen las capas de interfaz, el scrubber y la atribución Cesium con sus z-index existentes.
+- La ruta del recurso usa recurso('assets/bg-tunel-ani.jpg'), por lo que respeta import.meta.env.BASE_URL en Vite/Fabric.
+
+Verificación realizada:
+- TSX transpilado sin diagnósticos sintácticos.
+- El JPG existe en public/assets y el ZIP se valida.
+- No fue posible comprobar una petición HTTP real en localhost:5173 ni ejecutar npm run build o probar el iframe Fabric desde este entorno. Tras copiar los archivos, confirmar en DevTools Network que assets/bg-tunel-ani.jpg responde 200.
+
+El JPG es una textura técnica generada, no una fotografía documental ni una imagen oficial ANI.

@@ -1,0 +1,738 @@
+﻿IdPeaje,Peaje,Mes,Categoria,Tarifa,Filas,Reportes,IdsReporte,Municipios,Departamentos,Proyectos,Trafico,TraficoEvasores,TraficoExentos787,TraficoTotal,Recaudo,RecaudoEvasores,RecaudoTotal
+50,CAIMANERA,ENERO,I,18100,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,454,454,0,0,0
+50,CAIMANERA,ENERO,I,None,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,167551,0,0,167551,0,0,0
+50,CAIMANERA,ENERO,IE,1500,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ENERO,IE10,1700,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ENERO,II,26600,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,7,7,0,0,0
+50,CAIMANERA,ENERO,II,None,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,18176,0,0,18176,0,0,0
+50,CAIMANERA,ENERO,IIE,1500,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ENERO,IIE1,1700,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ENERO,III,26600,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,93,93,0,0,0
+50,CAIMANERA,ENERO,III,None,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,8215,0,0,8215,0,0,0
+50,CAIMANERA,ENERO,IIIE,1500,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ENERO,IV,26600,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,15,15,0,0,0
+50,CAIMANERA,ENERO,IV,None,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,6479,0,0,6479,0,0,0
+50,CAIMANERA,ENERO,IVE,1500,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ENERO,V,28300,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,3,3,0,0,0
+50,CAIMANERA,ENERO,V,None,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,5669,0,0,5669,0,0,0
+50,CAIMANERA,ENERO,VI,41300,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ENERO,VI,None,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,2975,0,0,2975,0,0,0
+50,CAIMANERA,ENERO,VII,41400,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ENERO,VII,None,1,1,17871,Coveñas,Sucre,IP - Antioquia - Bolívar,4436,0,0,4436,0,0,0
+50,CAIMANERA,FEBRERO,I,18100,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,682,682,0,0,0
+50,CAIMANERA,FEBRERO,I,None,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,57609,0,0,57609,0,0,0
+50,CAIMANERA,FEBRERO,IE,1500,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,FEBRERO,IE10,1700,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,FEBRERO,II,26600,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,9,9,0,0,0
+50,CAIMANERA,FEBRERO,II,None,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,9379,0,0,9379,0,0,0
+50,CAIMANERA,FEBRERO,IIE,1500,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,FEBRERO,IIE1,1700,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,FEBRERO,III,26600,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,139,139,0,0,0
+50,CAIMANERA,FEBRERO,III,None,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,6557,0,0,6557,0,0,0
+50,CAIMANERA,FEBRERO,IIIE,1500,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,FEBRERO,IV,26600,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,25,25,0,0,0
+50,CAIMANERA,FEBRERO,IV,None,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,5660,0,0,5660,0,0,0
+50,CAIMANERA,FEBRERO,IVE,1500,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,FEBRERO,V,28300,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,2,2,0,0,0
+50,CAIMANERA,FEBRERO,V,None,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,3601,0,0,3601,0,0,0
+50,CAIMANERA,FEBRERO,VI,41300,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,FEBRERO,VI,None,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,1895,0,0,1895,0,0,0
+50,CAIMANERA,FEBRERO,VII,41400,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,FEBRERO,VII,None,1,1,17913,Coveñas,Sucre,IP - Antioquia - Bolívar,2785,0,0,2785,0,0,0
+50,CAIMANERA,MARZO,I,18100,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,937,937,0,0,0
+50,CAIMANERA,MARZO,I,None,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,76593,0,0,76593,0,0,0
+50,CAIMANERA,MARZO,IE,1500,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MARZO,IE10,1700,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MARZO,II,26600,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,19,19,0,0,0
+50,CAIMANERA,MARZO,II,None,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,10953,0,0,10953,0,0,0
+50,CAIMANERA,MARZO,IIE,1500,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MARZO,IIE1,1700,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MARZO,III,26600,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,346,346,0,0,0
+50,CAIMANERA,MARZO,III,None,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,7196,0,0,7196,0,0,0
+50,CAIMANERA,MARZO,IIIE,1500,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MARZO,IV,26600,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,66,66,0,0,0
+50,CAIMANERA,MARZO,IV,None,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,6899,0,0,6899,0,0,0
+50,CAIMANERA,MARZO,IVE,1500,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MARZO,V,28300,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,29,29,0,0,0
+50,CAIMANERA,MARZO,V,None,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,3631,0,0,3631,0,0,0
+50,CAIMANERA,MARZO,VI,41300,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,2,2,0,0,0
+50,CAIMANERA,MARZO,VI,None,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,1666,0,0,1666,0,0,0
+50,CAIMANERA,MARZO,VII,41400,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MARZO,VII,None,1,1,18176,Coveñas,Sucre,IP - Antioquia - Bolívar,2889,0,0,2889,0,0,0
+50,CAIMANERA,ABRIL,I,18100,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,911,911,0,0,0
+50,CAIMANERA,ABRIL,I,None,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,89594,0,0,89594,0,0,0
+50,CAIMANERA,ABRIL,IE,1500,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ABRIL,IE10,1700,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ABRIL,II,26600,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,12,12,0,0,0
+50,CAIMANERA,ABRIL,II,None,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,11673,0,0,11673,0,0,0
+50,CAIMANERA,ABRIL,IIE,1500,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ABRIL,IIE1,1700,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ABRIL,III,26600,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,162,162,0,0,0
+50,CAIMANERA,ABRIL,III,None,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,7221,0,0,7221,0,0,0
+50,CAIMANERA,ABRIL,IIIE,1500,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ABRIL,IV,26600,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,35,35,0,0,0
+50,CAIMANERA,ABRIL,IV,None,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,6151,0,0,6151,0,0,0
+50,CAIMANERA,ABRIL,IVE,1500,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ABRIL,V,28300,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,7,7,0,0,0
+50,CAIMANERA,ABRIL,V,None,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,6004,0,0,6004,0,0,0
+50,CAIMANERA,ABRIL,VI,41300,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ABRIL,VI,None,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,2013,0,0,2013,0,0,0
+50,CAIMANERA,ABRIL,VII,41400,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,ABRIL,VII,None,1,1,18230,Coveñas,Sucre,IP - Antioquia - Bolívar,2956,0,0,2956,0,0,0
+50,CAIMANERA,MAYO,I,18100,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MAYO,I,None,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,74328,0,0,74328,0,0,0
+50,CAIMANERA,MAYO,IE,1500,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MAYO,IE10,1700,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MAYO,II,26600,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MAYO,II,None,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,11460,0,0,11460,0,0,0
+50,CAIMANERA,MAYO,IIE,1500,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MAYO,IIE1,1700,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MAYO,III,26600,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MAYO,III,None,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,7147,0,0,7147,0,0,0
+50,CAIMANERA,MAYO,IIIE,1500,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MAYO,IV,26600,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MAYO,IV,None,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,6052,0,0,6052,0,0,0
+50,CAIMANERA,MAYO,IVE,1500,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MAYO,V,28300,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MAYO,V,None,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,5552,0,0,5552,0,0,0
+50,CAIMANERA,MAYO,VI,41300,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MAYO,VI,None,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,1851,0,0,1851,0,0,0
+50,CAIMANERA,MAYO,VII,41400,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,MAYO,VII,None,1,1,18461,Coveñas,Sucre,IP - Antioquia - Bolívar,2954,0,0,2954,0,0,0
+50,CAIMANERA,JUNIO,I,18100,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JUNIO,I,None,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,91023,0,0,91023,0,0,0
+50,CAIMANERA,JUNIO,IE,1500,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JUNIO,IE10,1700,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JUNIO,II,26600,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JUNIO,II,None,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,13303,0,0,13303,0,0,0
+50,CAIMANERA,JUNIO,IIE,1500,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JUNIO,IIE1,1700,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JUNIO,III,26600,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JUNIO,III,None,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,7666,0,0,7666,0,0,0
+50,CAIMANERA,JUNIO,IIIE,1500,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JUNIO,IV,26600,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JUNIO,IV,None,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,6220,0,0,6220,0,0,0
+50,CAIMANERA,JUNIO,IVE,1500,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JUNIO,V,28300,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JUNIO,V,None,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,5392,0,0,5392,0,0,0
+50,CAIMANERA,JUNIO,VI,41300,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JUNIO,VI,None,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,1792,0,0,1792,0,0,0
+50,CAIMANERA,JUNIO,VII,41400,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JUNIO,VII,None,1,1,18553,Coveñas,Sucre,IP - Antioquia - Bolívar,2763,0,0,2763,0,0,0
+50,CAIMANERA,JULIO,I,18100,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,656,656,0,0,0
+50,CAIMANERA,JULIO,I,None,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,92186,0,0,92186,0,0,0
+50,CAIMANERA,JULIO,IE,1500,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JULIO,IE10,1700,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JULIO,II,26600,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,29,29,0,0,0
+50,CAIMANERA,JULIO,II,None,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,13007,0,0,13007,0,0,0
+50,CAIMANERA,JULIO,IIE,1500,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JULIO,IIE1,1700,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JULIO,III,26600,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,145,145,0,0,0
+50,CAIMANERA,JULIO,III,None,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,8598,0,0,8598,0,0,0
+50,CAIMANERA,JULIO,IIIE,1500,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JULIO,IV,26600,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,6,6,0,0,0
+50,CAIMANERA,JULIO,IV,None,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,6701,0,0,6701,0,0,0
+50,CAIMANERA,JULIO,IVE,1500,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JULIO,V,28300,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,25,25,0,0,0
+50,CAIMANERA,JULIO,V,None,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,5416,0,0,5416,0,0,0
+50,CAIMANERA,JULIO,VI,41300,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,JULIO,VI,None,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,2435,0,0,2435,0,0,0
+50,CAIMANERA,JULIO,VII,41400,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,1,1,0,0,0
+50,CAIMANERA,JULIO,VII,None,1,1,18689,Coveñas,Sucre,IP - Antioquia - Bolívar,3524,0,0,3524,0,0,0
+50,CAIMANERA,AGOSTO,I,18100,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,395,395,0,0,0
+50,CAIMANERA,AGOSTO,I,None,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,75820,0,0,75820,0,0,0
+50,CAIMANERA,AGOSTO,IE,1500,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,AGOSTO,IE10,1700,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,AGOSTO,II,26600,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,18,18,0,0,0
+50,CAIMANERA,AGOSTO,II,None,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,12696,0,0,12696,0,0,0
+50,CAIMANERA,AGOSTO,IIE,1500,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,AGOSTO,IIE1,1700,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,AGOSTO,III,26600,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,92,92,0,0,0
+50,CAIMANERA,AGOSTO,III,None,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,6487,0,0,6487,0,0,0
+50,CAIMANERA,AGOSTO,IIIE,1500,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,AGOSTO,IV,26600,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,2,2,0,0,0
+50,CAIMANERA,AGOSTO,IV,None,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,4834,0,0,4834,0,0,0
+50,CAIMANERA,AGOSTO,IVE,1500,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,AGOSTO,V,28300,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,24,24,0,0,0
+50,CAIMANERA,AGOSTO,V,None,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,3639,0,0,3639,0,0,0
+50,CAIMANERA,AGOSTO,VI,41300,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,AGOSTO,VI,None,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,1394,0,0,1394,0,0,0
+50,CAIMANERA,AGOSTO,VII,41400,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,AGOSTO,VII,None,1,1,19212,Coveñas,Sucre,IP - Antioquia - Bolívar,2648,0,0,2648,0,0,0
+50,CAIMANERA,SEPTIEMBRE,I,18100,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,540,540,0,0,0
+50,CAIMANERA,SEPTIEMBRE,I,None,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,69112,0,0,69112,0,0,0
+50,CAIMANERA,SEPTIEMBRE,IE,1500,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,SEPTIEMBRE,IE10,1700,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,SEPTIEMBRE,II,26600,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,24,24,0,0,0
+50,CAIMANERA,SEPTIEMBRE,II,None,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,11655,0,0,11655,0,0,0
+50,CAIMANERA,SEPTIEMBRE,IIE,1500,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,SEPTIEMBRE,IIE1,1700,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,SEPTIEMBRE,III,26600,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,253,253,0,0,0
+50,CAIMANERA,SEPTIEMBRE,III,None,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,8210,0,0,8210,0,0,0
+50,CAIMANERA,SEPTIEMBRE,IIIE,1500,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,SEPTIEMBRE,IV,26600,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,20,20,0,0,0
+50,CAIMANERA,SEPTIEMBRE,IV,None,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,6422,0,0,6422,0,0,0
+50,CAIMANERA,SEPTIEMBRE,IVE,1500,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,SEPTIEMBRE,V,28300,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,76,76,0,0,0
+50,CAIMANERA,SEPTIEMBRE,V,None,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,4608,0,0,4608,0,0,0
+50,CAIMANERA,SEPTIEMBRE,VI,41300,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,SEPTIEMBRE,VI,None,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,2015,0,0,2015,0,0,0
+50,CAIMANERA,SEPTIEMBRE,VII,41400,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,0,0,0,0,0,0,0
+50,CAIMANERA,SEPTIEMBRE,VII,None,1,1,19011,Coveñas,Sucre,IP - Antioquia - Bolívar,3801,0,0,3801,0,0,0
+148,RANCHO CAMACHO,ENERO,I,19074,1,1,17744,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,ENERO,I,None,1,1,17744,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,42960,0,0,42960,0,0,0
+148,RANCHO CAMACHO,ENERO,II,23374,1,1,17744,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,ENERO,II,None,1,1,17744,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,1679,0,0,1679,0,0,0
+148,RANCHO CAMACHO,ENERO,III,29074,1,1,17744,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,ENERO,III,None,1,1,17744,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,5913,0,0,5913,0,0,0
+148,RANCHO CAMACHO,ENERO,IV,36774,1,1,17744,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,ENERO,IV,None,1,1,17744,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,4703,0,0,4703,0,0,0
+148,RANCHO CAMACHO,ENERO,V,55974,1,1,17744,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,ENERO,V,None,1,1,17744,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,3724,0,0,3724,0,0,0
+148,RANCHO CAMACHO,ENERO,VI,69874,1,1,17744,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,ENERO,VI,None,1,1,17744,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,5797,0,0,5797,0,0,0
+148,RANCHO CAMACHO,ENERO,VII,80774,1,1,17744,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,ENERO,VII,None,1,1,17744,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,7313,0,0,7313,0,0,0
+148,RANCHO CAMACHO,FEBRERO,I,19074,1,1,17918,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,FEBRERO,I,None,1,1,17918,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,34259,0,0,34259,0,0,0
+148,RANCHO CAMACHO,FEBRERO,II,23374,1,1,17918,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,FEBRERO,II,None,1,1,17918,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,1501,0,0,1501,0,0,0
+148,RANCHO CAMACHO,FEBRERO,III,29074,1,1,17918,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,FEBRERO,III,None,1,1,17918,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,6146,0,0,6146,0,0,0
+148,RANCHO CAMACHO,FEBRERO,IV,36774,1,1,17918,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,FEBRERO,IV,None,1,1,17918,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,4339,0,0,4339,0,0,0
+148,RANCHO CAMACHO,FEBRERO,V,55974,1,1,17918,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,FEBRERO,V,None,1,1,17918,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,3901,0,0,3901,0,0,0
+148,RANCHO CAMACHO,FEBRERO,VI,69874,1,1,17918,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,FEBRERO,VI,None,1,1,17918,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,5070,0,0,5070,0,0,0
+148,RANCHO CAMACHO,FEBRERO,VII,80774,1,1,17918,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,FEBRERO,VII,None,1,1,17918,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,6516,0,0,6516,0,0,0
+148,RANCHO CAMACHO,MARZO,I,19074,1,1,18074,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,MARZO,I,None,1,1,18074,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,39791,0,0,39791,0,0,0
+148,RANCHO CAMACHO,MARZO,II,23374,1,1,18074,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,MARZO,II,None,1,1,18074,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,1835,0,0,1835,0,0,0
+148,RANCHO CAMACHO,MARZO,III,29074,1,1,18074,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,MARZO,III,None,1,1,18074,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,6711,0,0,6711,0,0,0
+148,RANCHO CAMACHO,MARZO,IV,36774,1,1,18074,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,MARZO,IV,None,1,1,18074,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,4970,0,0,4970,0,0,0
+148,RANCHO CAMACHO,MARZO,V,55974,1,1,18074,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,MARZO,V,None,1,1,18074,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,4884,0,0,4884,0,0,0
+148,RANCHO CAMACHO,MARZO,VI,69874,1,1,18074,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,MARZO,VI,None,1,1,18074,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,5445,0,0,5445,0,0,0
+148,RANCHO CAMACHO,MARZO,VII,80774,1,1,18074,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,MARZO,VII,None,1,1,18074,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,7124,0,0,7124,0,0,0
+148,RANCHO CAMACHO,ABRIL,I,19074,1,1,18313,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,ABRIL,I,None,1,1,18313,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,36703,0,0,36703,0,0,0
+148,RANCHO CAMACHO,ABRIL,II,23374,1,1,18313,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,ABRIL,II,None,1,1,18313,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,1695,0,0,1695,0,0,0
+148,RANCHO CAMACHO,ABRIL,III,29074,1,1,18313,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,ABRIL,III,None,1,1,18313,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,5778,0,0,5778,0,0,0
+148,RANCHO CAMACHO,ABRIL,IV,36774,1,1,18313,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,ABRIL,IV,None,1,1,18313,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,4569,0,0,4569,0,0,0
+148,RANCHO CAMACHO,ABRIL,V,55974,1,1,18313,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,ABRIL,V,None,1,1,18313,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,3990,0,0,3990,0,0,0
+148,RANCHO CAMACHO,ABRIL,VI,69874,1,1,18313,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,ABRIL,VI,None,1,1,18313,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,4986,0,0,4986,0,0,0
+148,RANCHO CAMACHO,ABRIL,VII,80774,1,1,18313,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,ABRIL,VII,None,1,1,18313,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,6603,0,0,6603,0,0,0
+148,RANCHO CAMACHO,MAYO,I,19074,1,1,18428,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,MAYO,I,None,1,1,18428,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,37648,0,0,37648,0,0,0
+148,RANCHO CAMACHO,MAYO,II,23374,1,1,18428,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,MAYO,II,None,1,1,18428,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,1954,0,0,1954,0,0,0
+148,RANCHO CAMACHO,MAYO,III,29074,1,1,18428,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,MAYO,III,None,1,1,18428,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,6305,0,0,6305,0,0,0
+148,RANCHO CAMACHO,MAYO,IV,36774,1,1,18428,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,MAYO,IV,None,1,1,18428,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,4661,0,0,4661,0,0,0
+148,RANCHO CAMACHO,MAYO,V,55974,1,1,18428,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,MAYO,V,None,1,1,18428,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,4043,0,0,4043,0,0,0
+148,RANCHO CAMACHO,MAYO,VI,69874,1,1,18428,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,MAYO,VI,None,1,1,18428,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,5673,0,0,5673,0,0,0
+148,RANCHO CAMACHO,MAYO,VII,80774,1,1,18428,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,MAYO,VII,None,1,1,18428,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,6965,0,0,6965,0,0,0
+148,RANCHO CAMACHO,JUNIO,I,19074,1,1,18540,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,JUNIO,I,None,1,1,18540,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,38052,0,0,38052,0,0,0
+148,RANCHO CAMACHO,JUNIO,II,23374,1,1,18540,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,JUNIO,II,None,1,1,18540,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,1789,0,0,1789,0,0,0
+148,RANCHO CAMACHO,JUNIO,III,29074,1,1,18540,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,JUNIO,III,None,1,1,18540,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,6000,0,0,6000,0,0,0
+148,RANCHO CAMACHO,JUNIO,IV,36774,1,1,18540,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,JUNIO,IV,None,1,1,18540,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,4218,0,0,4218,0,0,0
+148,RANCHO CAMACHO,JUNIO,V,55974,1,1,18540,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,JUNIO,V,None,1,1,18540,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,3820,0,0,3820,0,0,0
+148,RANCHO CAMACHO,JUNIO,VI,69874,1,1,18540,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,JUNIO,VI,None,1,1,18540,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,5475,0,0,5475,0,0,0
+148,RANCHO CAMACHO,JUNIO,VII,80774,1,1,18540,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,JUNIO,VII,None,1,1,18540,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,6366,0,0,6366,0,0,0
+148,RANCHO CAMACHO,JULIO,I,19074,1,1,18595,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,JULIO,I,None,1,1,18595,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,38225,0,0,38225,0,0,0
+148,RANCHO CAMACHO,JULIO,II,23374,1,1,18595,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,JULIO,II,None,1,1,18595,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,1744,0,0,1744,0,0,0
+148,RANCHO CAMACHO,JULIO,III,29074,1,1,18595,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,JULIO,III,None,1,1,18595,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,6577,0,0,6577,0,0,0
+148,RANCHO CAMACHO,JULIO,IV,36774,1,1,18595,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,JULIO,IV,None,1,1,18595,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,4705,0,0,4705,0,0,0
+148,RANCHO CAMACHO,JULIO,V,55974,1,1,18595,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,JULIO,V,None,1,1,18595,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,4195,0,0,4195,0,0,0
+148,RANCHO CAMACHO,JULIO,VI,69874,1,1,18595,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,JULIO,VI,None,1,1,18595,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,5854,0,0,5854,0,0,0
+148,RANCHO CAMACHO,JULIO,VII,80774,1,1,18595,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,JULIO,VII,None,1,1,18595,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,6429,0,0,6429,0,0,0
+148,RANCHO CAMACHO,AGOSTO,I,19074,1,1,18802,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,AGOSTO,I,None,1,1,18802,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,37231,0,0,37231,0,0,0
+148,RANCHO CAMACHO,AGOSTO,II,23374,1,1,18802,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,AGOSTO,II,None,1,1,18802,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,1828,0,0,1828,0,0,0
+148,RANCHO CAMACHO,AGOSTO,III,29074,1,1,18802,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,AGOSTO,III,None,1,1,18802,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,6120,0,0,6120,0,0,0
+148,RANCHO CAMACHO,AGOSTO,IV,36774,1,1,18802,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,AGOSTO,IV,None,1,1,18802,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,4369,0,0,4369,0,0,0
+148,RANCHO CAMACHO,AGOSTO,V,55974,1,1,18802,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,AGOSTO,V,None,1,1,18802,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,3968,0,0,3968,0,0,0
+148,RANCHO CAMACHO,AGOSTO,VI,69874,1,1,18802,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,AGOSTO,VI,None,1,1,18802,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,5859,0,0,5859,0,0,0
+148,RANCHO CAMACHO,AGOSTO,VII,80774,1,1,18802,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,AGOSTO,VII,None,1,1,18802,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,6656,0,0,6656,0,0,0
+148,RANCHO CAMACHO,SEPTIEMBRE,I,19074,1,1,19018,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,SEPTIEMBRE,I,None,1,1,19018,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,35345,0,0,35345,0,0,0
+148,RANCHO CAMACHO,SEPTIEMBRE,II,23374,1,1,19018,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,SEPTIEMBRE,II,None,1,1,19018,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,1780,0,0,1780,0,0,0
+148,RANCHO CAMACHO,SEPTIEMBRE,III,29074,1,1,19018,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,SEPTIEMBRE,III,None,1,1,19018,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,6164,0,0,6164,0,0,0
+148,RANCHO CAMACHO,SEPTIEMBRE,IV,36774,1,1,19018,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,SEPTIEMBRE,IV,None,1,1,19018,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,4070,0,0,4070,0,0,0
+148,RANCHO CAMACHO,SEPTIEMBRE,V,55974,1,1,19018,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,SEPTIEMBRE,V,None,1,1,19018,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,4076,0,0,4076,0,0,0
+148,RANCHO CAMACHO,SEPTIEMBRE,VI,69874,1,1,19018,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,SEPTIEMBRE,VI,None,1,1,19018,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,6209,0,0,6209,0,0,0
+148,RANCHO CAMACHO,SEPTIEMBRE,VII,80774,1,1,19018,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+148,RANCHO CAMACHO,SEPTIEMBRE,VII,None,1,1,19018,Barrancabermeja,Santander,Bucaramanga - Barrancabermeja - Yondó,7127,0,0,7127,0,0,0
+149,LA RENTA,ENERO,I,18200,1,1,17706,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,ENERO,I,None,1,1,17706,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,57502,0,0,57502,0,0,0
+149,LA RENTA,ENERO,II,22200,1,1,17706,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,ENERO,II,None,1,1,17706,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,5307,0,0,5307,0,0,0
+149,LA RENTA,ENERO,III,27700,1,1,17706,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,ENERO,III,None,1,1,17706,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,12205,0,0,12205,0,0,0
+149,LA RENTA,ENERO,IV,35000,1,1,17706,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,ENERO,IV,None,1,1,17706,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,6728,0,0,6728,0,0,0
+149,LA RENTA,ENERO,V,53200,1,1,17706,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,ENERO,V,None,1,1,17706,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,2118,0,0,2118,0,0,0
+149,LA RENTA,ENERO,VI,66500,1,1,17706,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,ENERO,VI,None,1,1,17706,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,636,0,0,636,0,0,0
+149,LA RENTA,ENERO,VII,76900,1,1,17706,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,ENERO,VII,None,1,1,17706,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,1193,0,0,1193,0,0,0
+149,LA RENTA,FEBRERO,I,18200,1,1,17919,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,FEBRERO,I,None,1,1,17919,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,48066,0,0,48066,0,0,0
+149,LA RENTA,FEBRERO,II,22200,1,1,17919,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,FEBRERO,II,None,1,1,17919,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,6602,0,0,6602,0,0,0
+149,LA RENTA,FEBRERO,III,27700,1,1,17919,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,FEBRERO,III,None,1,1,17919,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,13809,0,0,13809,0,0,0
+149,LA RENTA,FEBRERO,IV,35000,1,1,17919,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,FEBRERO,IV,None,1,1,17919,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,6962,0,0,6962,0,0,0
+149,LA RENTA,FEBRERO,V,53200,1,1,17919,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,FEBRERO,V,None,1,1,17919,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,2827,0,0,2827,0,0,0
+149,LA RENTA,FEBRERO,VI,66500,1,1,17919,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,FEBRERO,VI,None,1,1,17919,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,750,0,0,750,0,0,0
+149,LA RENTA,FEBRERO,VII,76900,1,1,17919,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,FEBRERO,VII,None,1,1,17919,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,1305,0,0,1305,0,0,0
+149,LA RENTA,MARZO,I,18200,1,1,18077,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,MARZO,I,None,1,1,18077,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,53131,0,0,53131,0,0,0
+149,LA RENTA,MARZO,II,22200,1,1,18077,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,MARZO,II,None,1,1,18077,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,7192,0,0,7192,0,0,0
+149,LA RENTA,MARZO,III,27700,1,1,18077,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,MARZO,III,None,1,1,18077,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,12485,0,0,12485,0,0,0
+149,LA RENTA,MARZO,IV,35000,1,1,18077,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,MARZO,IV,None,1,1,18077,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,6801,0,0,6801,0,0,0
+149,LA RENTA,MARZO,V,53200,1,1,18077,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,MARZO,V,None,1,1,18077,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,2610,0,0,2610,0,0,0
+149,LA RENTA,MARZO,VI,66500,1,1,18077,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,MARZO,VI,None,1,1,18077,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,563,0,0,563,0,0,0
+149,LA RENTA,MARZO,VII,76900,1,1,18077,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,MARZO,VII,None,1,1,18077,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,945,0,0,945,0,0,0
+149,LA RENTA,ABRIL,I,18200,1,1,18314,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,ABRIL,I,None,1,1,18314,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,49749,0,0,49749,0,0,0
+149,LA RENTA,ABRIL,II,22200,1,1,18314,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,ABRIL,II,None,1,1,18314,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,5712,0,0,5712,0,0,0
+149,LA RENTA,ABRIL,III,27700,1,1,18314,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,ABRIL,III,None,1,1,18314,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,11705,0,0,11705,0,0,0
+149,LA RENTA,ABRIL,IV,35000,1,1,18314,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,ABRIL,IV,None,1,1,18314,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,6667,0,0,6667,0,0,0
+149,LA RENTA,ABRIL,V,53200,1,1,18314,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,ABRIL,V,None,1,1,18314,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,1938,0,0,1938,0,0,0
+149,LA RENTA,ABRIL,VI,66500,1,1,18314,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,ABRIL,VI,None,1,1,18314,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,541,0,0,541,0,0,0
+149,LA RENTA,ABRIL,VII,76900,1,1,18314,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,ABRIL,VII,None,1,1,18314,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,1038,0,0,1038,0,0,0
+149,LA RENTA,MAYO,I,18200,1,1,18370,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,MAYO,I,None,1,1,18370,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,53338,0,0,53338,0,0,0
+149,LA RENTA,MAYO,II,22200,1,1,18370,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,MAYO,II,None,1,1,18370,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,6479,0,0,6479,0,0,0
+149,LA RENTA,MAYO,III,27700,1,1,18370,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,MAYO,III,None,1,1,18370,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,12456,0,0,12456,0,0,0
+149,LA RENTA,MAYO,IV,35000,1,1,18370,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,MAYO,IV,None,1,1,18370,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,6741,0,0,6741,0,0,0
+149,LA RENTA,MAYO,V,53200,1,1,18370,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,MAYO,V,None,1,1,18370,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,1839,0,0,1839,0,0,0
+149,LA RENTA,MAYO,VI,66500,1,1,18370,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,MAYO,VI,None,1,1,18370,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,436,0,0,436,0,0,0
+149,LA RENTA,MAYO,VII,76900,1,1,18370,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,MAYO,VII,None,1,1,18370,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,843,0,0,843,0,0,0
+149,LA RENTA,JUNIO,I,18200,1,1,18535,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,JUNIO,I,None,1,1,18535,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,59308,0,0,59308,0,0,0
+149,LA RENTA,JUNIO,II,22200,1,1,18535,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,JUNIO,II,None,1,1,18535,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,6602,0,0,6602,0,0,0
+149,LA RENTA,JUNIO,III,27700,1,1,18535,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,JUNIO,III,None,1,1,18535,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,12140,0,0,12140,0,0,0
+149,LA RENTA,JUNIO,IV,35000,1,1,18535,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,JUNIO,IV,None,1,1,18535,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,6553,0,0,6553,0,0,0
+149,LA RENTA,JUNIO,V,53200,1,1,18535,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,JUNIO,V,None,1,1,18535,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,1768,0,0,1768,0,0,0
+149,LA RENTA,JUNIO,VI,66500,1,1,18535,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,JUNIO,VI,None,1,1,18535,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,339,0,0,339,0,0,0
+149,LA RENTA,JUNIO,VII,76900,1,1,18535,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,JUNIO,VII,None,1,1,18535,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,643,0,0,643,0,0,0
+149,LA RENTA,JULIO,I,18200,1,1,18616,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,JULIO,I,None,1,1,18616,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,72935,0,0,72935,0,0,0
+149,LA RENTA,JULIO,II,22200,1,1,18616,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,JULIO,II,None,1,1,18616,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,9556,0,0,9556,0,0,0
+149,LA RENTA,JULIO,III,27700,1,1,18616,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,JULIO,III,None,1,1,18616,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,14818,0,0,14818,0,0,0
+149,LA RENTA,JULIO,IV,35000,1,1,18616,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,JULIO,IV,None,1,1,18616,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,7290,0,0,7290,0,0,0
+149,LA RENTA,JULIO,V,53200,1,1,18616,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,JULIO,V,None,1,1,18616,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,3054,0,0,3054,0,0,0
+149,LA RENTA,JULIO,VI,66500,1,1,18616,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,JULIO,VI,None,1,1,18616,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,638,0,0,638,0,0,0
+149,LA RENTA,JULIO,VII,76900,1,1,18616,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,JULIO,VII,None,1,1,18616,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,997,0,0,997,0,0,0
+149,LA RENTA,AGOSTO,I,18200,1,1,18805,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,AGOSTO,I,None,1,1,18805,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,82965,0,0,82965,0,0,0
+149,LA RENTA,AGOSTO,II,22200,1,1,18805,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,AGOSTO,II,None,1,1,18805,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,11131,0,0,11131,0,0,0
+149,LA RENTA,AGOSTO,III,27700,1,1,18805,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,AGOSTO,III,None,1,1,18805,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,17559,0,0,17559,0,0,0
+149,LA RENTA,AGOSTO,IV,35000,1,1,18805,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,AGOSTO,IV,None,1,1,18805,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,10208,0,0,10208,0,0,0
+149,LA RENTA,AGOSTO,V,53200,1,1,18805,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,AGOSTO,V,None,1,1,18805,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,4297,0,0,4297,0,0,0
+149,LA RENTA,AGOSTO,VI,66500,1,1,18805,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,AGOSTO,VI,None,1,1,18805,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,857,0,0,857,0,0,0
+149,LA RENTA,AGOSTO,VII,76900,1,1,18805,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,AGOSTO,VII,None,1,1,18805,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,1444,0,0,1444,0,0,0
+149,LA RENTA,SEPTIEMBRE,I,18200,1,1,19017,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,SEPTIEMBRE,I,None,1,1,19017,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,88056,0,0,88056,0,0,0
+149,LA RENTA,SEPTIEMBRE,II,22200,1,1,19017,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,SEPTIEMBRE,II,None,1,1,19017,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,11875,0,0,11875,0,0,0
+149,LA RENTA,SEPTIEMBRE,III,27700,1,1,19017,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,SEPTIEMBRE,III,None,1,1,19017,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,19285,0,0,19285,0,0,0
+149,LA RENTA,SEPTIEMBRE,IV,35000,1,1,19017,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,SEPTIEMBRE,IV,None,1,1,19017,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,10846,0,0,10846,0,0,0
+149,LA RENTA,SEPTIEMBRE,V,53200,1,1,19017,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,SEPTIEMBRE,V,None,1,1,19017,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,5690,0,0,5690,0,0,0
+149,LA RENTA,SEPTIEMBRE,VI,66500,1,1,19017,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,SEPTIEMBRE,VI,None,1,1,19017,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,976,0,0,976,0,0,0
+149,LA RENTA,SEPTIEMBRE,VII,76900,1,1,19017,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+149,LA RENTA,SEPTIEMBRE,VII,None,1,1,19017,Lebríja,Santander,Bucaramanga - Barrancabermeja - Yondó,1728,0,0,1728,0,0,0
+150,LA PAZ,ENERO,I,22000,1,1,17665,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,ENERO,I,None,1,1,17665,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,91883,0,0,91883,0,0,0
+150,LA PAZ,ENERO,II,27300,1,1,17665,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,ENERO,II,None,1,1,17665,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,8827,0,0,8827,0,0,0
+150,LA PAZ,ENERO,III,32000,1,1,17665,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,ENERO,III,None,1,1,17665,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,10234,0,0,10234,0,0,0
+150,LA PAZ,ENERO,IV,45600,1,1,17665,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,ENERO,IV,None,1,1,17665,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,7418,0,0,7418,0,0,0
+150,LA PAZ,ENERO,V,64800,1,1,17665,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,ENERO,V,None,1,1,17665,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,5153,0,0,5153,0,0,0
+150,LA PAZ,ENERO,VI,81300,1,1,17665,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,ENERO,VI,None,1,1,17665,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,4669,0,0,4669,0,0,0
+150,LA PAZ,ENERO,VII,93800,1,1,17665,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,ENERO,VII,None,1,1,17665,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,7825,0,0,7825,0,0,0
+150,LA PAZ,FEBRERO,I,22000,1,1,17964,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,FEBRERO,I,None,1,1,17964,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,58457,0,0,58457,0,0,0
+150,LA PAZ,FEBRERO,II,27300,1,1,17964,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,FEBRERO,II,None,1,1,17964,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,5387,0,0,5387,0,0,0
+150,LA PAZ,FEBRERO,III,32000,1,1,17964,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,FEBRERO,III,None,1,1,17964,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,8874,0,0,8874,0,0,0
+150,LA PAZ,FEBRERO,IV,45600,1,1,17964,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,FEBRERO,IV,None,1,1,17964,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,6469,0,0,6469,0,0,0
+150,LA PAZ,FEBRERO,V,64800,1,1,17964,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,FEBRERO,V,None,1,1,17964,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,5056,0,0,5056,0,0,0
+150,LA PAZ,FEBRERO,VI,81300,1,1,17964,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,FEBRERO,VI,None,1,1,17964,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,4009,0,0,4009,0,0,0
+150,LA PAZ,FEBRERO,VII,93800,1,1,17964,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,FEBRERO,VII,None,1,1,17964,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,7141,0,0,7141,0,0,0
+150,LA PAZ,MARZO,I,22000,1,1,18538,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,MARZO,I,None,1,1,18538,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,72346,0,0,72346,0,0,0
+150,LA PAZ,MARZO,II,27300,1,1,18538,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,MARZO,II,None,1,1,18538,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,6291,0,0,6291,0,0,0
+150,LA PAZ,MARZO,III,32000,1,1,18538,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,MARZO,III,None,1,1,18538,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,11933,0,0,11933,0,0,0
+150,LA PAZ,MARZO,IV,45600,1,1,18538,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,MARZO,IV,None,1,1,18538,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,8345,0,0,8345,0,0,0
+150,LA PAZ,MARZO,V,64800,1,1,18538,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,MARZO,V,None,1,1,18538,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,5770,0,0,5770,0,0,0
+150,LA PAZ,MARZO,VI,81300,1,1,18538,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,MARZO,VI,None,1,1,18538,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,4410,0,0,4410,0,0,0
+150,LA PAZ,MARZO,VII,93800,1,1,18538,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,MARZO,VII,None,1,1,18538,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,7939,0,0,7939,0,0,0
+150,LA PAZ,ABRIL,I,22000,1,1,18819,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,ABRIL,I,None,1,1,18819,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,62934,0,0,62934,0,0,0
+150,LA PAZ,ABRIL,II,27300,1,1,18819,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,ABRIL,II,None,1,1,18819,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,5092,0,0,5092,0,0,0
+150,LA PAZ,ABRIL,III,32000,1,1,18819,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,ABRIL,III,None,1,1,18819,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,9674,0,0,9674,0,0,0
+150,LA PAZ,ABRIL,IV,45600,1,1,18819,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,ABRIL,IV,None,1,1,18819,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,6808,0,0,6808,0,0,0
+150,LA PAZ,ABRIL,V,64800,1,1,18819,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,ABRIL,V,None,1,1,18819,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,4243,0,0,4243,0,0,0
+150,LA PAZ,ABRIL,VI,81300,1,1,18819,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,ABRIL,VI,None,1,1,18819,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,3924,0,0,3924,0,0,0
+150,LA PAZ,ABRIL,VII,93800,1,1,18819,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,ABRIL,VII,None,1,1,18819,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,7236,0,0,7236,0,0,0
+150,LA PAZ,MAYO,I,22000,1,1,18820,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,MAYO,I,None,1,1,18820,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,67133,0,0,67133,0,0,0
+150,LA PAZ,MAYO,II,27300,1,1,18820,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,MAYO,II,None,1,1,18820,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,6545,0,0,6545,0,0,0
+150,LA PAZ,MAYO,III,32000,1,1,18820,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,MAYO,III,None,1,1,18820,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,10297,0,0,10297,0,0,0
+150,LA PAZ,MAYO,IV,45600,1,1,18820,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,MAYO,IV,None,1,1,18820,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,7394,0,0,7394,0,0,0
+150,LA PAZ,MAYO,V,64800,1,1,18820,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,MAYO,V,None,1,1,18820,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,5208,0,0,5208,0,0,0
+150,LA PAZ,MAYO,VI,81300,1,1,18820,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,MAYO,VI,None,1,1,18820,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,4535,0,0,4535,0,0,0
+150,LA PAZ,MAYO,VII,93800,1,1,18820,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,MAYO,VII,None,1,1,18820,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,8554,0,0,8554,0,0,0
+150,LA PAZ,JUNIO,I,22000,1,1,18470,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,JUNIO,I,None,1,1,18470,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,72127,0,0,72127,0,0,0
+150,LA PAZ,JUNIO,II,27300,1,1,18470,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,JUNIO,II,None,1,1,18470,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,6628,0,0,6628,0,0,0
+150,LA PAZ,JUNIO,III,32000,1,1,18470,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,JUNIO,III,None,1,1,18470,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,10045,0,0,10045,0,0,0
+150,LA PAZ,JUNIO,IV,45600,1,1,18470,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,JUNIO,IV,None,1,1,18470,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,7386,0,0,7386,0,0,0
+150,LA PAZ,JUNIO,V,64800,1,1,18470,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,JUNIO,V,None,1,1,18470,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,5651,0,0,5651,0,0,0
+150,LA PAZ,JUNIO,VI,81300,1,1,18470,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,JUNIO,VI,None,1,1,18470,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,4701,0,0,4701,0,0,0
+150,LA PAZ,JUNIO,VII,93800,1,1,18470,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,JUNIO,VII,None,1,1,18470,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,8240,0,0,8240,0,0,0
+150,LA PAZ,JULIO,I,22000,1,1,18617,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,JULIO,I,None,1,1,18617,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,59910,0,0,59910,0,0,0
+150,LA PAZ,JULIO,II,27300,1,1,18617,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,JULIO,II,None,1,1,18617,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,4037,0,0,4037,0,0,0
+150,LA PAZ,JULIO,III,32000,1,1,18617,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,JULIO,III,None,1,1,18617,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,9715,0,0,9715,0,0,0
+150,LA PAZ,JULIO,IV,45600,1,1,18617,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,JULIO,IV,None,1,1,18617,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,7514,0,0,7514,0,0,0
+150,LA PAZ,JULIO,V,64800,1,1,18617,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,JULIO,V,None,1,1,18617,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,5898,0,0,5898,0,0,0
+150,LA PAZ,JULIO,VI,81300,1,1,18617,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,JULIO,VI,None,1,1,18617,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,6069,0,0,6069,0,0,0
+150,LA PAZ,JULIO,VII,93800,1,1,18617,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,JULIO,VII,None,1,1,18617,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,9723,0,0,9723,0,0,0
+150,LA PAZ,AGOSTO,I,22000,1,1,18804,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,AGOSTO,I,None,1,1,18804,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,45487,0,0,45487,0,0,0
+150,LA PAZ,AGOSTO,II,27300,1,1,18804,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,AGOSTO,II,None,1,1,18804,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,2877,0,0,2877,0,0,0
+150,LA PAZ,AGOSTO,III,32000,1,1,18804,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,AGOSTO,III,None,1,1,18804,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,6507,0,0,6507,0,0,0
+150,LA PAZ,AGOSTO,IV,45600,1,1,18804,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,AGOSTO,IV,None,1,1,18804,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,5183,0,0,5183,0,0,0
+150,LA PAZ,AGOSTO,V,64800,1,1,18804,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,AGOSTO,V,None,1,1,18804,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,5166,0,0,5166,0,0,0
+150,LA PAZ,AGOSTO,VI,81300,1,1,18804,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,AGOSTO,VI,None,1,1,18804,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,6254,0,0,6254,0,0,0
+150,LA PAZ,AGOSTO,VII,93800,1,1,18804,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,AGOSTO,VII,None,1,1,18804,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,9405,0,0,9405,0,0,0
+150,LA PAZ,SEPTIEMBRE,I,22000,1,1,19016,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,SEPTIEMBRE,I,None,1,1,19016,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,32955,0,0,32955,0,0,0
+150,LA PAZ,SEPTIEMBRE,II,27300,1,1,19016,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,SEPTIEMBRE,II,None,1,1,19016,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,1744,0,0,1744,0,0,0
+150,LA PAZ,SEPTIEMBRE,III,32000,1,1,19016,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,SEPTIEMBRE,III,None,1,1,19016,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,5105,0,0,5105,0,0,0
+150,LA PAZ,SEPTIEMBRE,IV,45600,1,1,19016,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,SEPTIEMBRE,IV,None,1,1,19016,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,4551,0,0,4551,0,0,0
+150,LA PAZ,SEPTIEMBRE,V,64800,1,1,19016,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,SEPTIEMBRE,V,None,1,1,19016,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,4467,0,0,4467,0,0,0
+150,LA PAZ,SEPTIEMBRE,VI,81300,1,1,19016,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,SEPTIEMBRE,VI,None,1,1,19016,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,6761,0,0,6761,0,0,0
+150,LA PAZ,SEPTIEMBRE,VII,93800,1,1,19016,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,0,0,0,0,0,0,0
+150,LA PAZ,SEPTIEMBRE,VII,None,1,1,19016,La Paz,Santander,Bucaramanga - Barrancabermeja - Yondó,9720,0,0,9720,0,0,0
+215,ARROYO DE PIEDRA,ENERO,I,16600,1,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ENERO,I,17400,1,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ENERO,I,None,2,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",54921,0,0,54921,0,0,0
+215,ARROYO DE PIEDRA,ENERO,II,21200,1,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ENERO,II,22300,1,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ENERO,II,None,2,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",57415,0,0,57415,0,0,0
+215,ARROYO DE PIEDRA,ENERO,III,35600,1,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ENERO,III,37400,1,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ENERO,III,None,2,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",11441,0,0,11441,0,0,0
+215,ARROYO DE PIEDRA,ENERO,IV,54500,1,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ENERO,IV,57300,1,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ENERO,IV,None,2,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",7235,0,0,7235,0,0,0
+215,ARROYO DE PIEDRA,ENERO,V,71100,1,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ENERO,V,74700,1,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ENERO,V,None,2,1,18130,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",21157,0,0,21157,0,0,0
+215,ARROYO DE PIEDRA,FEBRERO,I,17400,1,1,18131,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,FEBRERO,I,None,1,1,18131,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",47123,0,0,47123,0,0,0
+215,ARROYO DE PIEDRA,FEBRERO,II,22300,1,1,18131,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,FEBRERO,II,None,1,1,18131,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",52584,0,0,52584,0,0,0
+215,ARROYO DE PIEDRA,FEBRERO,III,37400,1,1,18131,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,FEBRERO,III,None,1,1,18131,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",11817,0,0,11817,0,0,0
+215,ARROYO DE PIEDRA,FEBRERO,IV,57300,1,1,18131,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,FEBRERO,IV,None,1,1,18131,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",7582,0,0,7582,0,0,0
+215,ARROYO DE PIEDRA,FEBRERO,V,74700,1,1,18131,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,FEBRERO,V,None,1,1,18131,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",21900,0,0,21900,0,0,0
+215,ARROYO DE PIEDRA,MARZO,I,17400,1,1,18082,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,MARZO,I,None,1,1,18082,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",51894,0,0,51894,0,0,0
+215,ARROYO DE PIEDRA,MARZO,II,22300,1,1,18082,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,MARZO,II,None,1,1,18082,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",57134,0,0,57134,0,0,0
+215,ARROYO DE PIEDRA,MARZO,III,37400,1,1,18082,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,MARZO,III,None,1,1,18082,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",10105,0,0,10105,0,0,0
+215,ARROYO DE PIEDRA,MARZO,IV,57300,1,1,18082,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,MARZO,IV,None,1,1,18082,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",7931,0,0,7931,0,0,0
+215,ARROYO DE PIEDRA,MARZO,V,74700,1,1,18082,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,MARZO,V,None,1,1,18082,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",22783,0,0,22783,0,0,0
+215,ARROYO DE PIEDRA,ABRIL,I,17400,1,1,18206,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ABRIL,I,None,1,1,18206,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",47561,0,0,47561,0,0,0
+215,ARROYO DE PIEDRA,ABRIL,II,22300,1,1,18206,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ABRIL,II,None,1,1,18206,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",58545,0,0,58545,0,0,0
+215,ARROYO DE PIEDRA,ABRIL,III,37400,1,1,18206,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ABRIL,III,None,1,1,18206,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",13013,0,0,13013,0,0,0
+215,ARROYO DE PIEDRA,ABRIL,IV,57300,1,1,18206,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ABRIL,IV,None,1,1,18206,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",8117,0,0,8117,0,0,0
+215,ARROYO DE PIEDRA,ABRIL,V,74700,1,1,18206,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,ABRIL,V,None,1,1,18206,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",23568,0,0,23568,0,0,0
+215,ARROYO DE PIEDRA,MAYO,I,17400,1,1,18358,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,MAYO,I,None,1,1,18358,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",56781,0,0,56781,0,0,0
+215,ARROYO DE PIEDRA,MAYO,II,22300,1,1,18358,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,MAYO,II,None,1,1,18358,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",65720,0,0,65720,0,0,0
+215,ARROYO DE PIEDRA,MAYO,III,37400,1,1,18358,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,MAYO,III,None,1,1,18358,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",13715,0,0,13715,0,0,0
+215,ARROYO DE PIEDRA,MAYO,IV,57300,1,1,18358,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,MAYO,IV,None,1,1,18358,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",8268,0,0,8268,0,0,0
+215,ARROYO DE PIEDRA,MAYO,V,74700,1,1,18358,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,MAYO,V,None,1,1,18358,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",23468,0,0,23468,0,0,0
+215,ARROYO DE PIEDRA,JUNIO,I,17400,1,1,18486,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,JUNIO,I,None,1,1,18486,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",47527,0,0,47527,0,0,0
+215,ARROYO DE PIEDRA,JUNIO,II,22300,1,1,18486,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,JUNIO,II,None,1,1,18486,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",61650,0,0,61650,0,0,0
+215,ARROYO DE PIEDRA,JUNIO,III,37400,1,1,18486,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,JUNIO,III,None,1,1,18486,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",12502,0,0,12502,0,0,0
+215,ARROYO DE PIEDRA,JUNIO,IV,57300,1,1,18486,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,JUNIO,IV,None,1,1,18486,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",7778,0,0,7778,0,0,0
+215,ARROYO DE PIEDRA,JUNIO,V,74700,1,1,18486,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,JUNIO,V,None,1,1,18486,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",22521,0,0,22521,0,0,0
+215,ARROYO DE PIEDRA,JULIO,I,17400,1,1,18596,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,JULIO,I,None,1,1,18596,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",34297,0,0,34297,0,0,0
+215,ARROYO DE PIEDRA,JULIO,II,22300,1,1,18596,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,JULIO,II,None,1,1,18596,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",44675,0,0,44675,0,0,0
+215,ARROYO DE PIEDRA,JULIO,III,37400,1,1,18596,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,JULIO,III,None,1,1,18596,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",9350,0,0,9350,0,0,0
+215,ARROYO DE PIEDRA,JULIO,IV,57300,1,1,18596,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,JULIO,IV,None,1,1,18596,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",5411,0,0,5411,0,0,0
+215,ARROYO DE PIEDRA,JULIO,V,74700,1,1,18596,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",0,0,0,0,0,0,0
+215,ARROYO DE PIEDRA,JULIO,V,None,1,1,18596,Repelón,Atlántico,"IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla",16648,0,0,16648,0,0,0
+220,ANCON SUR,ENERO,UNICA,3900,1,1,18445,Caldas,Antioquia,Autopista Conexión Pacífico 1,0,0,0,0,0,0,0
+220,ANCON SUR,ENERO,UNICA,4100,1,1,18445,Caldas,Antioquia,Autopista Conexión Pacífico 1,0,0,0,0,0,0,0
+220,ANCON SUR,ENERO,UNICA,None,2,1,18445,Caldas,Antioquia,Autopista Conexión Pacífico 1,347583,0,0,347583,0,0,0
+220,ANCON SUR,FEBRERO,UNICA,4100,1,1,17928,Caldas,Antioquia,Autopista Conexión Pacífico 1,0,0,0,0,0,0,0
+220,ANCON SUR,FEBRERO,UNICA,None,1,1,17928,Caldas,Antioquia,Autopista Conexión Pacífico 1,302322,0,0,302322,0,0,0
+220,ANCON SUR,MARZO,UNICA,4100,1,1,18065,Caldas,Antioquia,Autopista Conexión Pacífico 1,0,0,0,0,0,0,0
+220,ANCON SUR,MARZO,UNICA,None,1,1,18065,Caldas,Antioquia,Autopista Conexión Pacífico 1,345211,0,0,345211,0,0,0
+220,ANCON SUR,ABRIL,UNICA,4100,1,1,18302,Caldas,Antioquia,Autopista Conexión Pacífico 1,0,0,0,0,0,0,0
+220,ANCON SUR,ABRIL,UNICA,None,1,1,18302,Caldas,Antioquia,Autopista Conexión Pacífico 1,327127,0,0,327127,0,0,0
+220,ANCON SUR,MAYO,UNICA,4100,1,1,18409,Caldas,Antioquia,Autopista Conexión Pacífico 1,0,0,0,0,0,0,0
+220,ANCON SUR,MAYO,UNICA,None,1,1,18409,Caldas,Antioquia,Autopista Conexión Pacífico 1,332810,0,0,332810,0,0,0
+220,ANCON SUR,JUNIO,UNICA,4100,1,1,18580,Caldas,Antioquia,Autopista Conexión Pacífico 1,0,0,0,0,0,0,0
+220,ANCON SUR,JUNIO,UNICA,None,1,1,18580,Caldas,Antioquia,Autopista Conexión Pacífico 1,330250,0,0,330250,0,0,0
+220,ANCON SUR,JULIO,UNICA,4100,1,1,18688,Caldas,Antioquia,Autopista Conexión Pacífico 1,0,0,0,0,0,0,0
+220,ANCON SUR,JULIO,UNICA,None,1,1,18688,Caldas,Antioquia,Autopista Conexión Pacífico 1,352562,0,0,352562,0,0,0
+220,ANCON SUR,AGOSTO,UNICA,4100,1,1,18795,Caldas,Antioquia,Autopista Conexión Pacífico 1,0,0,0,0,0,0,0
+220,ANCON SUR,AGOSTO,UNICA,None,1,1,18795,Caldas,Antioquia,Autopista Conexión Pacífico 1,363810,0,0,363810,0,0,0
+220,ANCON SUR,SEPTIEMBRE,UNICA,4100,1,1,18963,Caldas,Antioquia,Autopista Conexión Pacífico 1,0,0,0,0,0,0,0
+220,ANCON SUR,SEPTIEMBRE,UNICA,None,1,1,18963,Caldas,Antioquia,Autopista Conexión Pacífico 1,358478,0,0,358478,0,0,0
+221,ETD 10+850,ENERO,I,0,1,1,17839,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,ENERO,I,None,1,1,17839,Ipiales,Nariño,Rumichaca - Pasto,261227,0,0,261227,0,0,0
+221,ETD 10+850,ENERO,II,0,1,1,17839,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,ENERO,II,None,1,1,17839,Ipiales,Nariño,Rumichaca - Pasto,50534,0,0,50534,0,0,0
+221,ETD 10+850,ENERO,III,0,1,1,17839,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,ENERO,III,None,1,1,17839,Ipiales,Nariño,Rumichaca - Pasto,1944,0,0,1944,0,0,0
+221,ETD 10+850,ENERO,IV,0,1,1,17839,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,ENERO,IV,None,1,1,17839,Ipiales,Nariño,Rumichaca - Pasto,848,0,0,848,0,0,0
+221,ETD 10+850,ENERO,V,0,1,1,17839,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,ENERO,V,None,1,1,17839,Ipiales,Nariño,Rumichaca - Pasto,4573,0,0,4573,0,0,0
+221,ETD 10+850,FEBRERO,I,0,1,1,17946,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,FEBRERO,I,None,1,1,17946,Ipiales,Nariño,Rumichaca - Pasto,205905,0,0,205905,0,0,0
+221,ETD 10+850,FEBRERO,II,0,1,1,17946,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,FEBRERO,II,None,1,1,17946,Ipiales,Nariño,Rumichaca - Pasto,43561,0,0,43561,0,0,0
+221,ETD 10+850,FEBRERO,III,0,1,1,17946,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,FEBRERO,III,None,1,1,17946,Ipiales,Nariño,Rumichaca - Pasto,2020,0,0,2020,0,0,0
+221,ETD 10+850,FEBRERO,IV,0,1,1,17946,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,FEBRERO,IV,None,1,1,17946,Ipiales,Nariño,Rumichaca - Pasto,751,0,0,751,0,0,0
+221,ETD 10+850,FEBRERO,V,0,1,1,17946,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,FEBRERO,V,None,1,1,17946,Ipiales,Nariño,Rumichaca - Pasto,3979,0,0,3979,0,0,0
+221,ETD 10+850,MARZO,I,0,1,1,18184,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,MARZO,I,None,1,1,18184,Ipiales,Nariño,Rumichaca - Pasto,229339,0,0,229339,0,0,0
+221,ETD 10+850,MARZO,II,0,1,1,18184,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,MARZO,II,None,1,1,18184,Ipiales,Nariño,Rumichaca - Pasto,46947,0,0,46947,0,0,0
+221,ETD 10+850,MARZO,III,0,1,1,18184,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,MARZO,III,None,1,1,18184,Ipiales,Nariño,Rumichaca - Pasto,1847,0,0,1847,0,0,0
+221,ETD 10+850,MARZO,IV,0,1,1,18184,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,MARZO,IV,None,1,1,18184,Ipiales,Nariño,Rumichaca - Pasto,747,0,0,747,0,0,0
+221,ETD 10+850,MARZO,V,0,1,1,18184,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,MARZO,V,None,1,1,18184,Ipiales,Nariño,Rumichaca - Pasto,4128,0,0,4128,0,0,0
+221,ETD 10+850,ABRIL,I,0,1,1,18272,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,ABRIL,I,None,1,1,18272,Ipiales,Nariño,Rumichaca - Pasto,232787,0,0,232787,0,0,0
+221,ETD 10+850,ABRIL,II,0,1,1,18272,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,ABRIL,II,None,1,1,18272,Ipiales,Nariño,Rumichaca - Pasto,45898,0,0,45898,0,0,0
+221,ETD 10+850,ABRIL,III,0,1,1,18272,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,ABRIL,III,None,1,1,18272,Ipiales,Nariño,Rumichaca - Pasto,1654,0,0,1654,0,0,0
+221,ETD 10+850,ABRIL,IV,0,1,1,18272,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,ABRIL,IV,None,1,1,18272,Ipiales,Nariño,Rumichaca - Pasto,806,0,0,806,0,0,0
+221,ETD 10+850,ABRIL,V,0,1,1,18272,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,ABRIL,V,None,1,1,18272,Ipiales,Nariño,Rumichaca - Pasto,4080,0,0,4080,0,0,0
+221,ETD 10+850,MAYO,I,0,1,1,18344,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,MAYO,I,None,1,1,18344,Ipiales,Nariño,Rumichaca - Pasto,232826,0,0,232826,0,0,0
+221,ETD 10+850,MAYO,II,0,1,1,18344,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,MAYO,II,None,1,1,18344,Ipiales,Nariño,Rumichaca - Pasto,46087,0,0,46087,0,0,0
+221,ETD 10+850,MAYO,III,0,1,1,18344,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,MAYO,III,None,1,1,18344,Ipiales,Nariño,Rumichaca - Pasto,1611,0,0,1611,0,0,0
+221,ETD 10+850,MAYO,IV,0,1,1,18344,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,MAYO,IV,None,1,1,18344,Ipiales,Nariño,Rumichaca - Pasto,758,0,0,758,0,0,0
+221,ETD 10+850,MAYO,V,0,1,1,18344,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,MAYO,V,None,1,1,18344,Ipiales,Nariño,Rumichaca - Pasto,4134,0,0,4134,0,0,0
+221,ETD 10+850,JUNIO,I,0,1,1,18650,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,JUNIO,I,None,1,1,18650,Ipiales,Nariño,Rumichaca - Pasto,230550,0,0,230550,0,0,0
+221,ETD 10+850,JUNIO,II,0,1,1,18650,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,JUNIO,II,None,1,1,18650,Ipiales,Nariño,Rumichaca - Pasto,45845,0,0,45845,0,0,0
+221,ETD 10+850,JUNIO,III,0,1,1,18650,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,JUNIO,III,None,1,1,18650,Ipiales,Nariño,Rumichaca - Pasto,1666,0,0,1666,0,0,0
+221,ETD 10+850,JUNIO,IV,0,1,1,18650,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,JUNIO,IV,None,1,1,18650,Ipiales,Nariño,Rumichaca - Pasto,766,0,0,766,0,0,0
+221,ETD 10+850,JUNIO,V,0,1,1,18650,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,JUNIO,V,None,1,1,18650,Ipiales,Nariño,Rumichaca - Pasto,4173,0,0,4173,0,0,0
+221,ETD 10+850,JULIO,I,0,1,1,18648,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,JULIO,I,None,1,1,18648,Ipiales,Nariño,Rumichaca - Pasto,241184,0,0,241184,0,0,0
+221,ETD 10+850,JULIO,II,0,1,1,18648,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,JULIO,II,None,1,1,18648,Ipiales,Nariño,Rumichaca - Pasto,50003,0,0,50003,0,0,0
+221,ETD 10+850,JULIO,III,0,1,1,18648,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,JULIO,III,None,1,1,18648,Ipiales,Nariño,Rumichaca - Pasto,1860,0,0,1860,0,0,0
+221,ETD 10+850,JULIO,IV,0,1,1,18648,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,JULIO,IV,None,1,1,18648,Ipiales,Nariño,Rumichaca - Pasto,910,0,0,910,0,0,0
+221,ETD 10+850,JULIO,V,0,1,1,18648,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,JULIO,V,None,1,1,18648,Ipiales,Nariño,Rumichaca - Pasto,4627,0,0,4627,0,0,0
+221,ETD 10+850,AGOSTO,I,0,1,1,18757,Ipiales,Nariño,Rumichaca - Pasto,245316,0,0,245316,0,0,0
+221,ETD 10+850,AGOSTO,II,0,1,1,18757,Ipiales,Nariño,Rumichaca - Pasto,50476,0,0,50476,0,0,0
+221,ETD 10+850,AGOSTO,III,0,1,1,18757,Ipiales,Nariño,Rumichaca - Pasto,1657,0,0,1657,0,0,0
+221,ETD 10+850,AGOSTO,IV,0,1,1,18757,Ipiales,Nariño,Rumichaca - Pasto,880,0,0,880,0,0,0
+221,ETD 10+850,AGOSTO,V,0,1,1,18757,Ipiales,Nariño,Rumichaca - Pasto,4488,0,0,4488,0,0,0
+221,ETD 10+850,SEPTIEMBRE,I,0,1,1,18909,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,SEPTIEMBRE,I,None,1,1,18909,Ipiales,Nariño,Rumichaca - Pasto,233545,0,0,233545,0,0,0
+221,ETD 10+850,SEPTIEMBRE,II,0,1,1,18909,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,SEPTIEMBRE,II,None,1,1,18909,Ipiales,Nariño,Rumichaca - Pasto,48812,0,0,48812,0,0,0
+221,ETD 10+850,SEPTIEMBRE,III,0,1,1,18909,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,SEPTIEMBRE,III,None,1,1,18909,Ipiales,Nariño,Rumichaca - Pasto,1751,0,0,1751,0,0,0
+221,ETD 10+850,SEPTIEMBRE,IV,0,1,1,18909,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,SEPTIEMBRE,IV,None,1,1,18909,Ipiales,Nariño,Rumichaca - Pasto,884,0,0,884,0,0,0
+221,ETD 10+850,SEPTIEMBRE,V,0,1,1,18909,Ipiales,Nariño,Rumichaca - Pasto,0,0,0,0,0,0,0
+221,ETD 10+850,SEPTIEMBRE,V,None,1,1,18909,Ipiales,Nariño,Rumichaca - Pasto,4635,0,0,4635,0,0,0

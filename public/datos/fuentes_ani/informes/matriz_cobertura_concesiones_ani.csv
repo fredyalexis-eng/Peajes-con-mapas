@@ -1,0 +1,46 @@
+﻿COD_PR_IRE;NOMBRE_CONCESION;SIGLA;GENERACION;ESTADO;CALZADAS;BASCULAS;PUENTES;TUNELES;PEAJES;GEOMETRIAS_NULAS;PROYECTOS_COMPLEMENTARIOS
+C-02;Bogotá – La Vega – Villeta;SV;1G;Construcción;1;4;17;1;2;0;Bogotá – La Vega – Villeta
+C-04;Santa Marta – Riohacha – Paraguachón;SMP;1G;Operación;1;2;0;0;4;0;Santa Marta – Riohacha – Paraguachón
+C-05;Bogotá – Villavicencio;BV;1G;Construcción;2;1;91;23;0;0;Bogotá – Villavicencio
+C-06;Cartagena – Barranquilla – “Vía al mar”;CB;1G;Operación;2;2;0;0;0;0;Cartagena – Barranquilla – “Vía al mar”
+C-08;Bogotá (Fontibón) – Faca – Los Alpes;FFA;1G;Operación;2;2;3;0;2;0;Bogotá (Fontibón) – Faca – Los Alpes
+C-10;Desarrollo Vial del Oriente de Medellín – DEVIMED;DVM;1G;Operación;2;2;12;2;2;0;Desarrollo Vial del Oriente de Medellín – DEVIMED
+C-11;Armenia – Pereira – Manizales;APM;1G;Operación;2;1;69;1;7;0;Armenia – Pereira – Manizales
+C-14;Briceño – Tunja – Sogamoso;BTS;3G;Operación;2;2;20;0;3;0;Briceño – Tunja – Sogamoso
+C-16;Pereira – La Victoria;PL;3G;Revertido;1;1;3;0;0;0;Pereira – La Victoria
+C-19;Córdoba – Sucre;CS;3G;Construcción;2;2;4;0;4;0;Córdoba – Sucre
+C-20;Área Metropolitana de Cúcuta;AMC;3G;Construcción;2;4;10;0;2;0;Área Metropolitana de Cúcuta
+C-21;Ruta Caribe;RC;3G;Operación;2;0;6;0;6;0;Ruta Caribe
+C-22;Girardot – Ibagué – Cajamarca;GIC;3G;Construcción;2;2;5;1;0;0;Girardot – Ibagué – Cajamarca
+C-23;Ruta del Sol – Sector 1;RDS1;3G;Construcción;2;2;73;2;1;0;Ruta del Sol – Sector 1
+C-25;Ruta del Sol – Sector 3;RDS3;3G;Construcción;1;1;2;0;6;0;Ruta del Sol – Sector 3
+C-26;Transversal de las Américas – Sector 1;TVA;3G;Construcción;2;0;15;0;0;0;Transversal de las Américas – Sector 1
+C-30;Autopista Conexión Pacífico 2;P2;4G;Construcción;2;0;0;1;2;0;Autopista Conexión Pacífico 2
+C-31;Autopista Conexión Pacífico 1;P1;4G;Construcción;1;1;31;2;1;0;Autopista Conexión Pacífico 1
+C-32;Honda – Puerto Salgar – Girardot;GHP;4G;Construcción;2;0;3;0;3;0;Honda – Puerto Salgar – Girardot
+C-33;Cartagena – Barranquilla – “Circunvalar de la Prosperidad”;CB2;4G;Construcción;2;0;19;1;5;0;Cartagena – Barranquilla – “Circunvalar de la Prosperidad”
+C-34;Autopista Conexión Pacífico 3;P3;4G;Construcción;2;1;2;2;2;0;Autopista Conexión Pacífico 3
+C-35;Perimetral de Oriente de Cundinamarca;POC;4G;Construcción;1;0;9;0;3;0;Perimetral de Oriente de Cundinamarca
+C-36;Autopistas Conexión Norte;CN;4G;Construcción;1;0;1;0;0;0;Autopistas Conexión Norte
+C-37;Autopista al Río Magdalena;RM;4G;Construcción;1;0;1;0;1;0;Autopista al Río Magdalena
+C-38;Mulaló – Loboguerrero;LM;4G;Pre-Construcción;2;0;0;5;0;0;Mulaló – Loboguerrero
+C-39;IP – GICA;IP-GIC;4G;Construcción;1;0;26;1;2;0;IP – GICA
+C-40;IP - Malla vial del Meta;IP-MVM;4G;Pre-Construcción;2;2;13;0;5;0;IP - Malla vial del Meta
+C-41;IP - Chirajara – Fundadores;IP-CV;4G;Construcción;1;0;17;7;4;0;IP - Chirajara – Fundadores
+C-42;Puerta de Hierro – Palmar de Varela y Carreto – Cruz del Viso;PHC;4G;Construcción;1;0;0;0;2;0;Puerta de Hierro – Palmar de Varela y Carreto – Cruz del Viso
+C-44;Transversal del Sisga;TVS;4G;Construcción;1;2;39;15;1;0;Transversal del Sisga
+C-45;Villavicencio – Yopal;VY;4G;Construcción;2;2;20;0;3;0;Villavicencio – Yopal
+C-46;IP - Cambao – Manizales;IP-CM;4G;Pre-Construcción;1;0;0;0;2;0;IP - Cambao – Manizales
+C-47;Santana - Mocoa - Neiva;SMN;4G;Construcción;2;0;0;0;2;0;Santana - Mocoa - Neiva
+C-48;Popayán – Santander de Quilichao;SQP;4G;Pre-Construcción;1;0;44;0;0;0;Popayán – Santander de Quilichao
+C-49;Autopistas al Mar 1;M1;4G;Construcción;3;0;63;2;1;0;Autopistas al Mar 1
+C-50;Bucaramanga - Barranca - Yondó;BBY;4G;Construcción;2;0;2;4;1;0;Bucaramanga - Barranca - Yondó
+C-51;Rumichaca – Pasto;RP;4G;Construcción;2;0;14;0;1;0;Rumichaca – Pasto
+C-52;IP - Neiva – Girardot;IP-NEG;4G;Construcción;2;2;116;0;3;0;IP - Neiva – Girardot
+C-53;IP – Antioquia – Bolívar;IP-AB;4G;Construcción;2;1;16;0;8;0;IP – Antioquia – Bolívar
+C-54;Autopistas al Mar 2;M2;4G;Construcción;2;0;0;0;1;0;Autopistas al Mar 2
+C-55;IP – Vías del Nus;IP-VN;4G;Construcción;2;0;29;1;1;0;IP – Vías del Nus
+C-56;Bucaramanga – Pamplona;BP;4G;Construcción;2;0;29;0;1;0;Bucaramanga – Pamplona
+C-58;IP – Ampliación a tercer carril doble calzada Bogotá - Girardot;IP-TC;4G;Construcción;3;4;4;1;2;8;IP – Ampliación a tercer carril doble calzada Bogotá - Girardot
+C-59;IP – Accesos Norte a Bogotá;IP-AN;4G;Construcción;1;1;22;0;3;0;IP – Accesos Norte a Bogotá
+C-60;Pamplona – Cúcuta;PC;4G;Construcción;1;0;0;0;2;0;Pamplona – Cúcuta

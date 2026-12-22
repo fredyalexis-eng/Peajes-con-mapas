@@ -1,0 +1,12 @@
+{
+  "expediente": "Conciliación de seis peajes OETR con cartografía ANI e IGAC",
+  "fecha_generacion": "2026-12-19T20:35:00",
+  "registros": 6,
+  "peajes_con_coordenadas_verificadas": 4,
+  "peajes_con_uf_documentada_o_corroborada": 6,
+  "advertencia": "No todas las ubicaciones puntuales están verificadas. Consultar estado y observaciones por registro.",
+  "archivos": {
+    "expediente_conciliacion_seis_peajes.csv": "70cfc641011bbf4153663940b7c74548374dbfc276dffa7732d0c6215ca14812",
+    "expediente_conciliacion_seis_peajes.json": "cac413de9254fd8a4257d8d164c8072753619d299d7a00f94174dafbd1f3d546"
+  }
+}

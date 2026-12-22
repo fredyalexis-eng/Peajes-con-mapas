@@ -1,0 +1,18 @@
+﻿{
+    "Capa":  "limites_municipales_igac",
+    "Entidad":  "Instituto Geografico Agustin Codazzi - IGAC",
+    "ServicioOrigen":  "https://mapas2.igac.gov.co/server/rest/services/TerrenosPreRec/MapServer/1",
+    "FechaDescarga":  "2026-12-19 20:08:38",
+    "SistemaCoordenadasOrigen":  "EPSG:9377",
+    "SistemaCoordenadasDestino":  "EPSG:4326",
+    "RegistrosEsperados":  1123,
+    "RegistrosDescargados":  0,
+    "CodigosMunicipalesUnicos":  1123,
+    "CamposClave":  [
+                        "mpcodigo",
+                        "mpnombre",
+                        "depto"
+                    ],
+    "SHA256":  "0B9D5B1FFF468F5066354583DA9A9B4837CE648E9D2C609C67D55283A9C4B4F6",
+    "Archivo":  "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\limites_municipales_igac.geojson"
+}

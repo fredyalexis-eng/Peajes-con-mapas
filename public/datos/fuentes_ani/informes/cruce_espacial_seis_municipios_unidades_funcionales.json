@@ -1,0 +1,122 @@
+{
+  "Dabeiba": {
+    "DIVIPOLA": "05234",
+    "unidades_funcionales_intersectadas": 3,
+    "unidades": [
+      {
+        "ID_MT": "7",
+        "CODIGOUF": "UF3",
+        "proyecto": "Autopista al Mar 2",
+        "tramo": "Túnel de Fuemia",
+        "longitud_interseccion_km": 2.2294
+      },
+      {
+        "ID_MT": "7",
+        "CODIGOUF": "UF2",
+        "proyecto": "Autopista al Mar 2",
+        "tramo": "Variante de Fuemia (Uramita - Dabeiba)",
+        "longitud_interseccion_km": 13.7273
+      },
+      {
+        "ID_MT": "7",
+        "CODIGOUF": "UF4",
+        "proyecto": "Autopista al Mar 2",
+        "tramo": "Dabeiba-Mutata",
+        "longitud_interseccion_km": 36.7031
+      }
+    ]
+  },
+  "Mutatá": {
+    "DIVIPOLA": "05480",
+    "unidades_funcionales_intersectadas": 2,
+    "unidades": [
+      {
+        "ID_MT": "7",
+        "CODIGOUF": "UF4",
+        "proyecto": "Autopista al Mar 2",
+        "tramo": "Dabeiba-Mutata",
+        "longitud_interseccion_km": 9.3774
+      },
+      {
+        "ID_MT": "7",
+        "CODIGOUF": "UF5",
+        "proyecto": "Autopista al Mar 2",
+        "tramo": "Mutatá - El Tigre",
+        "longitud_interseccion_km": 34.7358
+      }
+    ]
+  },
+  "Segovia": {
+    "DIVIPOLA": "05736",
+    "unidades_funcionales_intersectadas": 1,
+    "unidades": [
+      {
+        "ID_MT": "9",
+        "CODIGOUF": "UF1",
+        "proyecto": "Autopista Conexión Norte",
+        "tramo": "UF 1 Remedios - Zaragoza",
+        "longitud_interseccion_km": 39.3047
+      }
+    ]
+  },
+  "Yolombó": {
+    "DIVIPOLA": "05890",
+    "unidades_funcionales_intersectadas": 3,
+    "unidades": [
+      {
+        "ID_MT": "28",
+        "CODIGOUF": "UF3",
+        "proyecto": "IP - Vías del Nus",
+        "tramo": "UF 3 Túnel de la Quiebra",
+        "longitud_interseccion_km": 2.7914
+      },
+      {
+        "ID_MT": "28",
+        "CODIGOUF": "UF2",
+        "proyecto": "IP - Vías del Nus",
+        "tramo": "UF 2 Porcesito -Santiago",
+        "longitud_interseccion_km": 1.2096
+      },
+      {
+        "ID_MT": "8",
+        "CODIGOUF": "UF2",
+        "proyecto": "Autopista al Río Magdalena 2",
+        "tramo": "UF 2 Vegachí - Alto de Dolores",
+        "longitud_interseccion_km": 8.664
+      }
+    ]
+  },
+  "Remedios": {
+    "DIVIPOLA": "05604",
+    "unidades_funcionales_intersectadas": 2,
+    "unidades": [
+      {
+        "ID_MT": "8",
+        "CODIGOUF": "UF1",
+        "proyecto": "Autopista al Río Magdalena 2",
+        "tramo": "UF 1 Remedios  -  Vegachí",
+        "longitud_interseccion_km": 40.8222
+      },
+      {
+        "ID_MT": "9",
+        "CODIGOUF": "UF1",
+        "proyecto": "Autopista Conexión Norte",
+        "tramo": "UF 1 Remedios - Zaragoza",
+        "longitud_interseccion_km": 28.2086
+      }
+    ]
+  },
+  "Hobo": {
+    "DIVIPOLA": "41349",
+    "unidades_funcionales_intersectadas": 1,
+    "unidades": [
+      {
+        "ID_MT": "23",
+        "CODIGOUF": "UF2",
+        "proyecto": "Santana - Mocoa - Neiva",
+        "tramo": "UF 2 Campoalegre - Gigante",
+        "longitud_interseccion_km": 23.2028
+      }
+    ]
+  }
+}

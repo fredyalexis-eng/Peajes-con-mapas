@@ -1,0 +1,70 @@
+{
+  "fuente": "C:\\Users\\frivera\\Downloads\\9. Resumen Mensual por estación de Peaje Tráfico y Recaudo 2014 a sep 2026.xlsx",
+  "ventana": "2026-01-01 a 2026-09-30",
+  "metodo": "Suma de TraficoTotal y RecaudoTotal por IdPeaje y mes; filas por categoría tarifaria",
+  "peajes": [
+    {
+      "IdPeaje": 50,
+      "Peaje": "CAIMANERA",
+      "Trafico_ene_sep": 1125398,
+      "Recaudo_ene_sep": 0,
+      "Meses_sin_filas": "",
+      "Meses_trafico_recaudo_cero": "ENERO;FEBRERO;MARZO;ABRIL;MAYO;JUNIO;JULIO;AGOSTO;SEPTIEMBRE",
+      "Meses_con_recaudo": ""
+    },
+    {
+      "IdPeaje": 148,
+      "Peaje": "RANCHO CAMACHO",
+      "Trafico_ene_sep": 600405,
+      "Recaudo_ene_sep": 0,
+      "Meses_sin_filas": "",
+      "Meses_trafico_recaudo_cero": "ENERO;FEBRERO;MARZO;ABRIL;MAYO;JUNIO;JULIO;AGOSTO;SEPTIEMBRE",
+      "Meses_con_recaudo": ""
+    },
+    {
+      "IdPeaje": 149,
+      "Peaje": "LA RENTA",
+      "Trafico_ene_sep": 872777,
+      "Recaudo_ene_sep": 0,
+      "Meses_sin_filas": "",
+      "Meses_trafico_recaudo_cero": "ENERO;FEBRERO;MARZO;ABRIL;MAYO;JUNIO;JULIO;AGOSTO;SEPTIEMBRE",
+      "Meses_con_recaudo": ""
+    },
+    {
+      "IdPeaje": 150,
+      "Peaje": "LA PAZ",
+      "Trafico_ene_sep": 921839,
+      "Recaudo_ene_sep": 0,
+      "Meses_sin_filas": "",
+      "Meses_trafico_recaudo_cero": "ENERO;FEBRERO;MARZO;ABRIL;MAYO;JUNIO;JULIO;AGOSTO;SEPTIEMBRE",
+      "Meses_con_recaudo": ""
+    },
+    {
+      "IdPeaje": 215,
+      "Peaje": "ARROYO DE PIEDRA",
+      "Trafico_ene_sep": 1024137,
+      "Recaudo_ene_sep": 0,
+      "Meses_sin_filas": "AGOSTO;SEPTIEMBRE",
+      "Meses_trafico_recaudo_cero": "ENERO;FEBRERO;MARZO;ABRIL;MAYO;JUNIO;JULIO",
+      "Meses_con_recaudo": ""
+    },
+    {
+      "IdPeaje": 220,
+      "Peaje": "ANCON SUR",
+      "Trafico_ene_sep": 3060153,
+      "Recaudo_ene_sep": 0,
+      "Meses_sin_filas": "",
+      "Meses_trafico_recaudo_cero": "ENERO;FEBRERO;MARZO;ABRIL;MAYO;JUNIO;JULIO;AGOSTO;SEPTIEMBRE",
+      "Meses_con_recaudo": ""
+    },
+    {
+      "IdPeaje": 221,
+      "Peaje": "ETD 10+850",
+      "Trafico_ene_sep": 2603019,
+      "Recaudo_ene_sep": 0,
+      "Meses_sin_filas": "",
+      "Meses_trafico_recaudo_cero": "ENERO;FEBRERO;MARZO;ABRIL;MAYO;JUNIO;JULIO;AGOSTO;SEPTIEMBRE",
+      "Meses_con_recaudo": ""
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+﻿peaje;municipio;longitud;latitud;punto_dentro_municipio;id_mt;uf;proyecto;tramo;distancia_uf_m;uf_publicada_esperada;coincide_proyecto
+FUEMIA;Dabeiba;-76.242629;6.952529;True;7;UF2;Autopista al Mar 2;Variante de Fuemia (Uramita - Dabeiba);3.63;UF3;True
+FUEMIA;Dabeiba;-76.242629;6.952529;True;7;UF3;Autopista al Mar 2;Túnel de Fuemia;1389.06;UF3;True
+FUEMIA;Dabeiba;-76.242629;6.952529;True;7;UF1;Autopista al Mar 2;Cañasgordas - Uramita;5655.8;UF3;True
+FUEMIA;Dabeiba;-76.242629;6.952529;True;7;UF4;Autopista al Mar 2;Dabeiba-Mutata;9060.05;UF3;True
+FUEMIA;Dabeiba;-76.242629;6.952529;True;6;UF2;Autopista al Mar 1;UF 2 San Jerónimo - Cañas Gordas;33063.13;UF3;False
+MUTATÁ;Mutatá;-76.433743;7.228179;True;7;UF4;Autopista al Mar 2;Dabeiba-Mutata;32.82;UF4;True
+MUTATÁ;Mutatá;-76.433743;7.228179;True;7;UF5;Autopista al Mar 2;Mutatá - El Tigre;2270.23;UF4;True
+MUTATÁ;Mutatá;-76.433743;7.228179;True;7;UF2;Autopista al Mar 2;Variante de Fuemia (Uramita - Dabeiba);28125.97;UF4;True
+MUTATÁ;Mutatá;-76.433743;7.228179;True;7;UF3;Autopista al Mar 2;Túnel de Fuemia;38255.96;UF4;True
+MUTATÁ;Mutatá;-76.433743;7.228179;True;7;UF1;Autopista al Mar 2;Cañasgordas - Uramita;42752.24;UF4;True
+SANTA ISABEL;Remedios;-74.760421;6.953363;True;8;UF1;Autopista al Río Magdalena 2;UF 1 Remedios  -  Vegachí;13.74;UF1;True
+SANTA ISABEL;Remedios;-74.760421;6.953363;True;9;UF1;Autopista Conexión Norte;UF 1 Remedios - Zaragoza;10088.37;UF1;False
+SANTA ISABEL;Remedios;-74.760421;6.953363;True;8;UF2;Autopista al Río Magdalena 2;UF 2 Vegachí - Alto de Dolores;19245.99;UF1;True
+SANTA ISABEL;Remedios;-74.760421;6.953363;True;8;UF3;Autopista al Río Magdalena 2;UF 3 Alto de Dolores -  Puerto Berrio;48888.57;UF1;True
+SANTA ISABEL;Remedios;-74.760421;6.953363;True;28;UF5;IP - Vías del Nus;UF 5 Cisneros - Alto Dolores;48923.41;UF1;False
+VEGACHÍ;Yolombó;-74.797086;6.626422;True;8;UF2;Autopista al Río Magdalena 2;UF 2 Vegachí - Alto de Dolores;16.98;UF2;True
+VEGACHÍ;Yolombó;-74.797086;6.626422;True;28;UF5;IP - Vías del Nus;UF 5 Cisneros - Alto Dolores;12552.69;UF2;False
+VEGACHÍ;Yolombó;-74.797086;6.626422;True;8;UF3;Autopista al Río Magdalena 2;UF 3 Alto de Dolores -  Puerto Berrio;12956.6;UF2;True
+VEGACHÍ;Yolombó;-74.797086;6.626422;True;8;UF1;Autopista al Río Magdalena 2;UF 1 Remedios  -  Vegachí;17323.85;UF2;True
+VEGACHÍ;Yolombó;-74.797086;6.626422;True;28;UF4;IP - Vías del Nus;UF 4 Variante Cisneros;32170.63;UF2;False

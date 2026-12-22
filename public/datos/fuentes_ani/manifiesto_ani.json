@@ -1,0 +1,32 @@
+[
+    {
+        "Capa":  "peajes_ani",
+        "IdCapa":  4,
+        "Descripcion":  "Peajes ANI",
+        "Registros":  125,
+        "SistemaCoordenadas":  "EPSG:4326",
+        "ServicioOrigen":  "https://aniscopiosig-server.ani.gov.co/arcgisserver/rest/services/OpenData/OpenDataICDE/MapServer/4",
+        "FechaCaptura":  "2026-12-18 09:45:40",
+        "Archivo":  "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\peajes_ani.geojson"
+    },
+    {
+        "Capa":  "concesiones_carreteras_ani",
+        "IdCapa":  3,
+        "Descripcion":  "Concesiones carreteras ANI",
+        "Registros":  47,
+        "SistemaCoordenadas":  "EPSG:4326",
+        "ServicioOrigen":  "https://aniscopiosig-server.ani.gov.co/arcgisserver/rest/services/OpenData/OpenDataICDE/MapServer/3",
+        "FechaCaptura":  "2026-12-18 09:47:08",
+        "Archivo":  "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\concesiones_carreteras_ani.geojson"
+    },
+    {
+        "Capa":  "unidades_funcionales_ani",
+        "IdCapa":  5,
+        "Descripcion":  "Unidades funcionales ANI",
+        "Registros":  306,
+        "SistemaCoordenadas":  "EPSG:4326",
+        "ServicioOrigen":  "https://aniscopiosig-server.ani.gov.co/arcgisserver/rest/services/OpenData/OpenDataICDE/MapServer/5",
+        "FechaCaptura":  "2026-12-18 09:50:02",
+        "Archivo":  "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\unidades_funcionales_ani.geojson"
+    }
+]

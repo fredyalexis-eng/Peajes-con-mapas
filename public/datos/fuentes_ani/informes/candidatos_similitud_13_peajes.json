@@ -1,0 +1,2290 @@
+[
+  {
+    "IdPeaje_OETR": 116,
+    "Nombre_OETR": "FRAGUA",
+    "mejores_candidatos": [
+      {
+        "campo": "NOMBRE",
+        "valor": "PARAGUACHÓN",
+        "similitud": 0.588,
+        "propiedades": {
+          "NOMBRE": "PARAGUACHÓN",
+          "CONCESION": "Santa Marta – Riohacha – Paraguachón",
+          "GEN": "1G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN SANTA MARTA PARAGUACHON",
+          "RESOLUCION": "1444 DEL 17/3/1995",
+          "INIC_OPER": "27/10/1995",
+          "CAT1": 9900,
+          "CAT2": 15400,
+          "CAT3": 12400,
+          "CAT4": 19700,
+          "CAT5": 28800,
+          "CAT6": 46400,
+          "CAT7": 58600,
+          "LABEL": "Paraguachón",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-04",
+          "TRAFICO_UA": 2097.55068493
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -72.15662399962538,
+            11.367614000119282
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Paraguachón",
+        "similitud": 0.588,
+        "propiedades": {
+          "NOMBRE": "PARAGUACHÓN",
+          "CONCESION": "Santa Marta – Riohacha – Paraguachón",
+          "GEN": "1G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN SANTA MARTA PARAGUACHON",
+          "RESOLUCION": "1444 DEL 17/3/1995",
+          "INIC_OPER": "27/10/1995",
+          "CAT1": 9900,
+          "CAT2": 15400,
+          "CAT3": 12400,
+          "CAT4": 19700,
+          "CAT5": 28800,
+          "CAT6": 46400,
+          "CAT7": 58600,
+          "LABEL": "Paraguachón",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-04",
+          "TRAFICO_UA": 2097.55068493
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -72.15662399962538,
+            11.367614000119282
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "AMAGÁ",
+        "similitud": 0.545,
+        "propiedades": {
+          "NOMBRE": "AMAGÁ",
+          "CONCESION": "Autopista Conexión Pacífico 1",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "Concesionaria Vial del Pacífico S.A.S - COVIPACÍFICO S.A.S",
+          "RESOLUCION": "892 DEL 11/4/2014",
+          "INIC_OPER": "18/04/2016",
+          "CAT1": 8600,
+          "CAT2": 9300,
+          "CAT3": 19900,
+          "CAT4": 25300,
+          "CAT5": 28400,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Amagá",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-31",
+          "TRAFICO_UA": 7101.30958904
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.65987400033023,
+            6.046948999554788
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Amagá",
+        "similitud": 0.545,
+        "propiedades": {
+          "NOMBRE": "AMAGÁ",
+          "CONCESION": "Autopista Conexión Pacífico 1",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "Concesionaria Vial del Pacífico S.A.S - COVIPACÍFICO S.A.S",
+          "RESOLUCION": "892 DEL 11/4/2014",
+          "INIC_OPER": "18/04/2016",
+          "CAT1": 8600,
+          "CAT2": 9300,
+          "CAT3": 19900,
+          "CAT4": 25300,
+          "CAT5": 28400,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Amagá",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-31",
+          "TRAFICO_UA": 7101.30958904
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.65987400033023,
+            6.046948999554788
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "IRACÁ",
+        "similitud": 0.545,
+        "propiedades": {
+          "NOMBRE": "IRACÁ",
+          "CONCESION": "IP - Malla vial del Meta",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESION VIAL DE LOS LLANOS SAS",
+          "RESOLUCION": "1130 DEL 2015",
+          "INIC_OPER": "09/06/2015",
+          "CAT1": 10100,
+          "CAT2": 20100,
+          "CAT3": 13800,
+          "CAT4": 24200,
+          "CAT5": 35900,
+          "CAT6": 47700,
+          "CAT7": 51900,
+          "LABEL": "Iracá",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-40",
+          "TRAFICO_UA": 3517.10136986
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -73.70642099986844,
+            3.633037000211394
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "IdPeaje_OETR": 118,
+    "Nombre_OETR": "SANTA ISABEL",
+    "mejores_candidatos": [
+      {
+        "campo": "NOMBRE",
+        "valor": "SANTÁGUEDA",
+        "similitud": 0.545,
+        "propiedades": {
+          "NOMBRE": "SANTÁGUEDA",
+          "CONCESION": "Armenia – Pereira – Manizales",
+          "GEN": "1G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "AUTOPISTAS DEL CAFE S.A",
+          "RESOLUCION": "1718 DEL 7/4/1997",
+          "INIC_OPER": "01/02/2005",
+          "CAT1": 10800,
+          "CAT2": 13100,
+          "CAT3": 13100,
+          "CAT4": 13100,
+          "CAT5": 31900,
+          "CAT6": 39900,
+          "CAT7": 46300,
+          "LABEL": "Santagueda",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-11",
+          "TRAFICO_UA": 3426.90958904
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.59884600018769,
+            5.048662000037804
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Santagueda",
+        "similitud": 0.545,
+        "propiedades": {
+          "NOMBRE": "SANTÁGUEDA",
+          "CONCESION": "Armenia – Pereira – Manizales",
+          "GEN": "1G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "AUTOPISTAS DEL CAFE S.A",
+          "RESOLUCION": "1718 DEL 7/4/1997",
+          "INIC_OPER": "01/02/2005",
+          "CAT1": 10800,
+          "CAT2": 13100,
+          "CAT3": 13100,
+          "CAT4": 13100,
+          "CAT5": 31900,
+          "CAT6": 39900,
+          "CAT7": 46300,
+          "LABEL": "Santagueda",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-11",
+          "TRAFICO_UA": 3426.90958904
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.59884600018769,
+            5.048662000037804
+          ]
+        }
+      },
+      {
+        "campo": "CONCESION",
+        "valor": "Ruta Caribe",
+        "similitud": 0.522,
+        "propiedades": {
+          "NOMBRE": "GAMBOTE",
+          "CONCESION": "Ruta Caribe",
+          "GEN": "3G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "AUTOPISTAS DEL SOL S.A.",
+          "RESOLUCION": "4884 DEL 2/11/2006",
+          "INIC_OPER": "16/01/2009",
+          "CAT1": 8300,
+          "CAT2": 9200,
+          "CAT3": 20500,
+          "CAT4": 27400,
+          "CAT5": 31300,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Gambote",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-21",
+          "TRAFICO_UA": 5566.70958904
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.26426700027862,
+            10.136159000006623
+          ]
+        }
+      },
+      {
+        "campo": "CONCESION",
+        "valor": "Ruta Caribe",
+        "similitud": 0.522,
+        "propiedades": {
+          "NOMBRE": "PASACABALLOS",
+          "CONCESION": "Ruta Caribe",
+          "GEN": "3G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "AUTOPISTAS DEL SOL S.A.",
+          "RESOLUCION": "893 DEL 17/4/2017",
+          "INIC_OPER": "03/03/2017",
+          "CAT1": 8400,
+          "CAT2": 9100,
+          "CAT3": 19400,
+          "CAT4": 25300,
+          "CAT5": 29400,
+          "CAT6": 29400,
+          "CAT7": 29400,
+          "LABEL": "Pasacaballos",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-21",
+          "TRAFICO_UA": 2420.27945205
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.44545000027506,
+            10.244228000386157
+          ]
+        }
+      },
+      {
+        "campo": "CONCESION",
+        "valor": "Ruta Caribe",
+        "similitud": 0.522,
+        "propiedades": {
+          "NOMBRE": "TURBACO",
+          "CONCESION": "Ruta Caribe",
+          "GEN": "3G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "AUTOPISTAS DEL SOL S.A.",
+          "RESOLUCION": "4884 DEL 2/11/2006",
+          "INIC_OPER": "01/10/2013",
+          "CAT1": 3400,
+          "CAT2": 8200,
+          "CAT3": 10000,
+          "CAT4": 0,
+          "CAT5": 0,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Turbaco",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-21",
+          "TRAFICO_UA": 16738.2821918
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.44344300043696,
+            10.357027999689064
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "IdPeaje_OETR": 119,
+    "Nombre_OETR": "VEGACHI",
+    "mejores_candidatos": [
+      {
+        "campo": "NOMBRE",
+        "valor": "VERACRUZ",
+        "similitud": 0.533,
+        "propiedades": {
+          "NOMBRE": "VERACRUZ",
+          "CONCESION": "Villavicencio – Yopal",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIONARIA VIAL DEL ORIENTE S.A.S. - COVIORIENTE S.A.S",
+          "RESOLUCION": "1070 DEL 23/4/2015",
+          "INIC_OPER": "08/09/2015",
+          "CAT1": 6900,
+          "CAT2": 14000,
+          "CAT3": 9000,
+          "CAT4": 14000,
+          "CAT5": 20100,
+          "CAT6": 27000,
+          "CAT7": 30200,
+          "LABEL": "Veracruz",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-45",
+          "TRAFICO_UA": 3147.74794521
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -73.4481890002864,
+            4.261088000045079
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Veracruz",
+        "similitud": 0.533,
+        "propiedades": {
+          "NOMBRE": "VERACRUZ",
+          "CONCESION": "Villavicencio – Yopal",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIONARIA VIAL DEL ORIENTE S.A.S. - COVIORIENTE S.A.S",
+          "RESOLUCION": "1070 DEL 23/4/2015",
+          "INIC_OPER": "08/09/2015",
+          "CAT1": 6900,
+          "CAT2": 14000,
+          "CAT3": 9000,
+          "CAT4": 14000,
+          "CAT5": 20100,
+          "CAT6": 27000,
+          "CAT7": 30200,
+          "LABEL": "Veracruz",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-45",
+          "TRAFICO_UA": 3147.74794521
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -73.4481890002864,
+            4.261088000045079
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "EL PICACHO",
+        "similitud": 0.471,
+        "propiedades": {
+          "NOMBRE": "EL PICACHO",
+          "CONCESION": "Bucaramanga – Pamplona",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "AUTOVIA BUCARAMANGA PAMPLONA S.A.S.",
+          "RESOLUCION": "5826 DEL 21/12/2015",
+          "INIC_OPER": "17/11/2016",
+          "CAT1": 8800,
+          "CAT2": 9700,
+          "CAT3": 20200,
+          "CAT4": 25700,
+          "CAT5": 29000,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "El Picacho",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-56",
+          "TRAFICO_UA": 2298.26575342
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -72.96897900013408,
+            7.107969000163099
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "El Picacho",
+        "similitud": 0.471,
+        "propiedades": {
+          "NOMBRE": "EL PICACHO",
+          "CONCESION": "Bucaramanga – Pamplona",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "AUTOVIA BUCARAMANGA PAMPLONA S.A.S.",
+          "RESOLUCION": "5826 DEL 21/12/2015",
+          "INIC_OPER": "17/11/2016",
+          "CAT1": 8800,
+          "CAT2": 9700,
+          "CAT3": 20200,
+          "CAT4": 25700,
+          "CAT5": 29000,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "El Picacho",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-56",
+          "TRAFICO_UA": 2298.26575342
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -72.96897900013408,
+            7.107969000163099
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "PARAGUACHÓN",
+        "similitud": 0.444,
+        "propiedades": {
+          "NOMBRE": "PARAGUACHÓN",
+          "CONCESION": "Santa Marta – Riohacha – Paraguachón",
+          "GEN": "1G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN SANTA MARTA PARAGUACHON",
+          "RESOLUCION": "1444 DEL 17/3/1995",
+          "INIC_OPER": "27/10/1995",
+          "CAT1": 9900,
+          "CAT2": 15400,
+          "CAT3": 12400,
+          "CAT4": 19700,
+          "CAT5": 28800,
+          "CAT6": 46400,
+          "CAT7": 58600,
+          "LABEL": "Paraguachón",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-04",
+          "TRAFICO_UA": 2097.55068493
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -72.15662399962538,
+            11.367614000119282
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "IdPeaje_OETR": 120,
+    "Nombre_OETR": "MUTATA",
+    "mejores_candidatos": [
+      {
+        "campo": "NOMBRE",
+        "valor": "TUTA",
+        "similitud": 0.6,
+        "propiedades": {
+          "NOMBRE": "TUTA",
+          "CONCESION": "Briceño – Tunja – Sogamoso",
+          "GEN": "3G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CSS CONSTRUCTORES S.A",
+          "RESOLUCION": "11978 DEL 19/12/2001",
+          "INIC_OPER": "16/01/2004",
+          "CAT1": 8100,
+          "CAT2": 9000,
+          "CAT3": 23700,
+          "CAT4": 29400,
+          "CAT5": 34600,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Tuta",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-14",
+          "TRAFICO_UA": 12961.8109589
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -73.27843499974851,
+            5.656912000215929
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Tuta",
+        "similitud": 0.6,
+        "propiedades": {
+          "NOMBRE": "TUTA",
+          "CONCESION": "Briceño – Tunja – Sogamoso",
+          "GEN": "3G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CSS CONSTRUCTORES S.A",
+          "RESOLUCION": "11978 DEL 19/12/2001",
+          "INIC_OPER": "16/01/2004",
+          "CAT1": 8100,
+          "CAT2": 9000,
+          "CAT3": 23700,
+          "CAT4": 29400,
+          "CAT5": 34600,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Tuta",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-14",
+          "TRAFICO_UA": 12961.8109589
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -73.27843499974851,
+            5.656912000215929
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "GUATAQUÍ",
+        "similitud": 0.571,
+        "propiedades": {
+          "NOMBRE": "GUATAQUÍ",
+          "CONCESION": "Honda – Puerto Salgar – Girardot",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN ALTO MAGDALENA S.A.S",
+          "RESOLUCION": "842 DEL 8/4/2014",
+          "INIC_OPER": "18/10/2018",
+          "CAT1": 10300,
+          "CAT2": 14500,
+          "CAT3": 19900,
+          "CAT4": 26700,
+          "CAT5": 37800,
+          "CAT6": 61200,
+          "CAT7": 70000,
+          "LABEL": "Guataquí",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-32",
+          "TRAFICO_UA": 0.0
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -74.79632199955331,
+            4.565596999801269
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Guataquí",
+        "similitud": 0.571,
+        "propiedades": {
+          "NOMBRE": "GUATAQUÍ",
+          "CONCESION": "Honda – Puerto Salgar – Girardot",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN ALTO MAGDALENA S.A.S",
+          "RESOLUCION": "842 DEL 8/4/2014",
+          "INIC_OPER": "18/10/2018",
+          "CAT1": 10300,
+          "CAT2": 14500,
+          "CAT3": 19900,
+          "CAT4": 26700,
+          "CAT5": 37800,
+          "CAT6": 61200,
+          "CAT7": 70000,
+          "LABEL": "Guataquí",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-32",
+          "TRAFICO_UA": 0.0
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -74.79632199955331,
+            4.565596999801269
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "AMAGÁ",
+        "similitud": 0.545,
+        "propiedades": {
+          "NOMBRE": "AMAGÁ",
+          "CONCESION": "Autopista Conexión Pacífico 1",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "Concesionaria Vial del Pacífico S.A.S - COVIPACÍFICO S.A.S",
+          "RESOLUCION": "892 DEL 11/4/2014",
+          "INIC_OPER": "18/04/2016",
+          "CAT1": 8600,
+          "CAT2": 9300,
+          "CAT3": 19900,
+          "CAT4": 25300,
+          "CAT5": 28400,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Amagá",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-31",
+          "TRAFICO_UA": 7101.30958904
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.65987400033023,
+            6.046948999554788
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "IdPeaje_OETR": 121,
+    "Nombre_OETR": "FUEMIA",
+    "mejores_candidatos": [
+      {
+        "campo": "NOMBRE",
+        "valor": "FUSCA",
+        "similitud": 0.545,
+        "propiedades": {
+          "NOMBRE": "FUSCA",
+          "CONCESION": "IP – Accesos Norte a Bogotá",
+          "GEN": "4G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "ACCESOS NORTE DE BOGOTÁ S.A.S.",
+          "RESOLUCION": null,
+          "INIC_OPER": "01/12/2017",
+          "CAT1": 9000,
+          "CAT2": 15600,
+          "CAT3": 10000,
+          "CAT4": 22600,
+          "CAT5": 34400,
+          "CAT6": 44300,
+          "CAT7": 49100,
+          "LABEL": "Fusca",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-59",
+          "TRAFICO_UA": 2988.63835616
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -74.02893100008637,
+            4.835357999573915
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Fusca",
+        "similitud": 0.545,
+        "propiedades": {
+          "NOMBRE": "FUSCA",
+          "CONCESION": "IP – Accesos Norte a Bogotá",
+          "GEN": "4G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "ACCESOS NORTE DE BOGOTÁ S.A.S.",
+          "RESOLUCION": null,
+          "INIC_OPER": "01/12/2017",
+          "CAT1": 9000,
+          "CAT2": 15600,
+          "CAT3": 10000,
+          "CAT4": 22600,
+          "CAT5": 34400,
+          "CAT6": 44300,
+          "CAT7": 49100,
+          "LABEL": "Fusca",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-59",
+          "TRAFICO_UA": 2988.63835616
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -74.02893100008637,
+            4.835357999573915
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "SUPIA",
+        "similitud": 0.545,
+        "propiedades": {
+          "NOMBRE": "SUPIA",
+          "CONCESION": "Autopista Conexión Pacífico 3",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN PACIFICO TRES S.A.S",
+          "RESOLUCION": "1377 DEL 26/5/2014",
+          "INIC_OPER": "18/04/2016",
+          "CAT1": 8600,
+          "CAT2": 9300,
+          "CAT3": 19900,
+          "CAT4": 25300,
+          "CAT5": 28400,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Supía",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-34",
+          "TRAFICO_UA": 4717.65753425
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.60002100017259,
+            5.391559000363501
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Supía",
+        "similitud": 0.545,
+        "propiedades": {
+          "NOMBRE": "SUPIA",
+          "CONCESION": "Autopista Conexión Pacífico 3",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN PACIFICO TRES S.A.S",
+          "RESOLUCION": "1377 DEL 26/5/2014",
+          "INIC_OPER": "18/04/2016",
+          "CAT1": 8600,
+          "CAT2": 9300,
+          "CAT3": 19900,
+          "CAT4": 25300,
+          "CAT5": 28400,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Supía",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-34",
+          "TRAFICO_UA": 4717.65753425
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.60002100017259,
+            5.391559000363501
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "NEIVA",
+        "similitud": 0.545,
+        "propiedades": {
+          "NOMBRE": "NEIVA",
+          "CONCESION": "IP - Neiva – Girardot",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "AUTOVIA NEIVA GIRARDOT S.A.S",
+          "RESOLUCION": "2109 DEL 2/7/2015",
+          "INIC_OPER": "21/06/2016",
+          "CAT1": 12400,
+          "CAT2": 15100,
+          "CAT3": 17900,
+          "CAT4": 22700,
+          "CAT5": 36200,
+          "CAT6": 46000,
+          "CAT7": 52800,
+          "LABEL": "Neiva",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-52",
+          "TRAFICO_UA": 5044.51506849
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.30725899984579,
+            2.977801999631937
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "IdPeaje_OETR": 125,
+    "Nombre_OETR": "SAN LUIS DE GACENO",
+    "mejores_candidatos": [
+      {
+        "campo": "NOMBRE",
+        "valor": "MATA DE CAÑA",
+        "similitud": 0.467,
+        "propiedades": {
+          "NOMBRE": "MATA DE CAÑA",
+          "CONCESION": "IP – Antioquia – Bolívar",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "Concesión Ruta al Mar SAS CORUMA SAS",
+          "RESOLUCION": "1884 DEL 2015",
+          "INIC_OPER": "30/05/2016",
+          "CAT1": 12800,
+          "CAT2": 18900,
+          "CAT3": 18900,
+          "CAT4": 18900,
+          "CAT5": 20200,
+          "CAT6": 29400,
+          "CAT7": 29500,
+          "LABEL": "Mata de Caña",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-53",
+          "TRAFICO_UA": 2462.31780822
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.8198620003928,
+            9.091459000201393
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Mata de Caña",
+        "similitud": 0.467,
+        "propiedades": {
+          "NOMBRE": "MATA DE CAÑA",
+          "CONCESION": "IP – Antioquia – Bolívar",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "Concesión Ruta al Mar SAS CORUMA SAS",
+          "RESOLUCION": "1884 DEL 2015",
+          "INIC_OPER": "30/05/2016",
+          "CAT1": 12800,
+          "CAT2": 18900,
+          "CAT3": 18900,
+          "CAT4": 18900,
+          "CAT5": 20200,
+          "CAT6": 29400,
+          "CAT7": 29500,
+          "LABEL": "Mata de Caña",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-53",
+          "TRAFICO_UA": 2462.31780822
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.8198620003928,
+            9.091459000201393
+          ]
+        }
+      },
+      {
+        "campo": "CONCESION",
+        "valor": "Transversal del Sisga",
+        "similitud": 0.462,
+        "propiedades": {
+          "NOMBRE": "MACHETÁ",
+          "CONCESION": "Transversal del Sisga",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN TRANSVERSAL DEL SISGA S.A.S.",
+          "RESOLUCION": "981 DEL 16/4/2015",
+          "INIC_OPER": "18/04/2016",
+          "CAT1": 8800,
+          "CAT2": 9500,
+          "CAT3": 20200,
+          "CAT4": 25600,
+          "CAT5": 28700,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Machetá",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-44",
+          "TRAFICO_UA": 1806.03835616
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -73.55339800022469,
+            5.077249000110214
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "SAN PEDRO",
+        "similitud": 0.444,
+        "propiedades": {
+          "NOMBRE": "SAN PEDRO",
+          "CONCESION": "Villavicencio – Yopal",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIONARIA VIAL DEL ORIENTE S.A.S. - COVIORIENTE S.A.S",
+          "RESOLUCION": "1070 DEL 23/4/2015",
+          "INIC_OPER": "18/04/2016",
+          "CAT1": 8700,
+          "CAT2": 9400,
+          "CAT3": 21100,
+          "CAT4": 25600,
+          "CAT5": 28600,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "San Pedro",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-45",
+          "TRAFICO_UA": 2557.74520548
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -72.94374799988441,
+            4.678608999553142
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "San Pedro",
+        "similitud": 0.444,
+        "propiedades": {
+          "NOMBRE": "SAN PEDRO",
+          "CONCESION": "Villavicencio – Yopal",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIONARIA VIAL DEL ORIENTE S.A.S. - COVIORIENTE S.A.S",
+          "RESOLUCION": "1070 DEL 23/4/2015",
+          "INIC_OPER": "18/04/2016",
+          "CAT1": 8700,
+          "CAT2": 9400,
+          "CAT3": 21100,
+          "CAT4": 25600,
+          "CAT5": 28600,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "San Pedro",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-45",
+          "TRAFICO_UA": 2557.74520548
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -72.94374799988441,
+            4.678608999553142
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "IdPeaje_OETR": 132,
+    "Nombre_OETR": "VILLALOBOS",
+    "mejores_candidatos": [
+      {
+        "campo": "NOMBRE",
+        "valor": "LAS FLORES",
+        "similitud": 0.5,
+        "propiedades": {
+          "NOMBRE": "LAS FLORES",
+          "CONCESION": "Córdoba – Sucre",
+          "GEN": "3G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "AUTOPISTAS DE LA SABANA S.A.",
+          "RESOLUCION": "3284 DEL 26/7/2006",
+          "INIC_OPER": "06/02/2008",
+          "CAT1": 4700,
+          "CAT2": 12400,
+          "CAT3": 19300,
+          "CAT4": 24500,
+          "CAT5": 28100,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Las Flores",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-19",
+          "TRAFICO_UA": 10205.0219178
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.32005300015831,
+            9.318891000381422
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Las Flores",
+        "similitud": 0.5,
+        "propiedades": {
+          "NOMBRE": "LAS FLORES",
+          "CONCESION": "Córdoba – Sucre",
+          "GEN": "3G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "AUTOPISTAS DE LA SABANA S.A.",
+          "RESOLUCION": "3284 DEL 26/7/2006",
+          "INIC_OPER": "06/02/2008",
+          "CAT1": 4700,
+          "CAT2": 12400,
+          "CAT3": 19300,
+          "CAT4": 24500,
+          "CAT5": 28100,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Las Flores",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-19",
+          "TRAFICO_UA": 10205.0219178
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.32005300015831,
+            9.318891000381422
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "LA LOMA",
+        "similitud": 0.471,
+        "propiedades": {
+          "NOMBRE": "LA LOMA",
+          "CONCESION": "Ruta del Sol – Sector 3",
+          "GEN": "3G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIONARIA YUMA S.A.",
+          "RESOLUCION": "6124 DEL 2010",
+          "INIC_OPER": "01/06/2011",
+          "CAT1": 8400,
+          "CAT2": 9300,
+          "CAT3": 20200,
+          "CAT4": 26000,
+          "CAT5": 29600,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "La Loma",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-25",
+          "TRAFICO_UA": 5057.92054795
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -73.63943499996077,
+            9.638002999634658
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "La Loma",
+        "similitud": 0.471,
+        "propiedades": {
+          "NOMBRE": "LA LOMA",
+          "CONCESION": "Ruta del Sol – Sector 3",
+          "GEN": "3G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIONARIA YUMA S.A.",
+          "RESOLUCION": "6124 DEL 2010",
+          "INIC_OPER": "01/06/2011",
+          "CAT1": 8400,
+          "CAT2": 9300,
+          "CAT3": 20200,
+          "CAT4": 26000,
+          "CAT5": 29600,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "La Loma",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-25",
+          "TRAFICO_UA": 5057.92054795
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -73.63943499996077,
+            9.638002999634658
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "ALTO PINO",
+        "similitud": 0.421,
+        "propiedades": {
+          "NOMBRE": "ALTO PINO",
+          "CONCESION": "Santa Marta – Riohacha – Paraguachón",
+          "GEN": "1G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN SANTA MARTA PARAGUACHON",
+          "RESOLUCION": "1444 DEL 17/3/1995",
+          "INIC_OPER": "27/04/1996",
+          "CAT1": 9900,
+          "CAT2": 15400,
+          "CAT3": 12400,
+          "CAT4": 19700,
+          "CAT5": 28800,
+          "CAT6": 46400,
+          "CAT7": 58600,
+          "LABEL": "Alto Pino",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-04",
+          "TRAFICO_UA": 2991.26575342
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -72.54256399983419,
+            11.444817999894056
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "IdPeaje_OETR": 140,
+    "Nombre_OETR": "LABERINTO",
+    "mejores_candidatos": [
+      {
+        "campo": "NOMBRE",
+        "valor": "LA LIBERTAD",
+        "similitud": 0.6,
+        "propiedades": {
+          "NOMBRE": "LA LIBERTAD",
+          "CONCESION": "IP - Malla vial del Meta",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESION VIAL DE LOS LLANOS SAS",
+          "RESOLUCION": "1130 DEL 2015",
+          "INIC_OPER": "09/06/2015",
+          "CAT1": 13200,
+          "CAT2": 26300,
+          "CAT3": 19000,
+          "CAT4": 31700,
+          "CAT5": 47100,
+          "CAT6": 62100,
+          "CAT7": 71100,
+          "LABEL": "La Libertad",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-40",
+          "TRAFICO_UA": 3100.25479452
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -73.46328699963965,
+            4.056969999829617
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "La Libertad",
+        "similitud": 0.6,
+        "propiedades": {
+          "NOMBRE": "LA LIBERTAD",
+          "CONCESION": "IP - Malla vial del Meta",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESION VIAL DE LOS LLANOS SAS",
+          "RESOLUCION": "1130 DEL 2015",
+          "INIC_OPER": "09/06/2015",
+          "CAT1": 13200,
+          "CAT2": 26300,
+          "CAT3": 19000,
+          "CAT4": 31700,
+          "CAT5": 47100,
+          "CAT6": 62100,
+          "CAT7": 71100,
+          "LABEL": "La Libertad",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-40",
+          "TRAFICO_UA": 3100.25479452
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -73.46328699963965,
+            4.056969999829617
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "SAN BERNARDO",
+        "similitud": 0.571,
+        "propiedades": {
+          "NOMBRE": "SAN BERNARDO",
+          "CONCESION": "Armenia – Pereira – Manizales",
+          "GEN": "1G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "AUTOPISTAS DEL CAFE S.A",
+          "RESOLUCION": "1718 DEL 7/4/1997",
+          "INIC_OPER": "01/08/2000",
+          "CAT1": 10800,
+          "CAT2": 13100,
+          "CAT3": 13100,
+          "CAT4": 13100,
+          "CAT5": 31900,
+          "CAT6": 39900,
+          "CAT7": 46300,
+          "LABEL": "San Bernardo",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-11",
+          "TRAFICO_UA": 3213.65205479
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.5945739998703,
+            5.052200000078624
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "San Bernardo",
+        "similitud": 0.571,
+        "propiedades": {
+          "NOMBRE": "SAN BERNARDO",
+          "CONCESION": "Armenia – Pereira – Manizales",
+          "GEN": "1G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "AUTOPISTAS DEL CAFE S.A",
+          "RESOLUCION": "1718 DEL 7/4/1997",
+          "INIC_OPER": "01/08/2000",
+          "CAT1": 10800,
+          "CAT2": 13100,
+          "CAT3": 13100,
+          "CAT4": 13100,
+          "CAT5": 31900,
+          "CAT6": 39900,
+          "CAT7": 46300,
+          "LABEL": "San Bernardo",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-11",
+          "TRAFICO_UA": 3213.65205479
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.5945739998703,
+            5.052200000078624
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "ALBARRACÍN",
+        "similitud": 0.526,
+        "propiedades": {
+          "NOMBRE": "ALBARRACÍN",
+          "CONCESION": "Briceño – Tunja – Sogamoso",
+          "GEN": "3G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CSS CONSTRUCTORES S.A",
+          "RESOLUCION": "11978 DEL 19/12/2001",
+          "INIC_OPER": "16/01/2004",
+          "CAT1": 8100,
+          "CAT2": 9000,
+          "CAT3": 23700,
+          "CAT4": 29400,
+          "CAT5": 34600,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Albarracín",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-14",
+          "TRAFICO_UA": 12059.9123288
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -73.58350400031613,
+            5.290677000418174
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "IdPeaje_OETR": 148,
+    "Nombre_OETR": "RANCHO CAMACHO",
+    "mejores_candidatos": [
+      {
+        "campo": "NOMBRE",
+        "valor": "MARAHUACO",
+        "similitud": 0.522,
+        "propiedades": {
+          "NOMBRE": "MARAHUACO",
+          "CONCESION": "Cartagena – Barranquilla – “Circunvalar de la Prosperidad”",
+          "GEN": "4G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "CONCESIÓN COSTERA - CARTAGENA BARRANQUILLA S.A.S",
+          "RESOLUCION": "1378 DEL 26/5/2014",
+          "INIC_OPER": "01/07/1996",
+          "CAT1": 15000,
+          "CAT2": 22600,
+          "CAT3": 16400,
+          "CAT4": 28600,
+          "CAT5": 89700,
+          "CAT6": 119600,
+          "CAT7": 132900,
+          "LABEL": "Marahuaco",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-33",
+          "TRAFICO_UA": 3995.13424658
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.4504437600923,
+            10.574241041334341
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Marahuaco",
+        "similitud": 0.522,
+        "propiedades": {
+          "NOMBRE": "MARAHUACO",
+          "CONCESION": "Cartagena – Barranquilla – “Circunvalar de la Prosperidad”",
+          "GEN": "4G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "CONCESIÓN COSTERA - CARTAGENA BARRANQUILLA S.A.S",
+          "RESOLUCION": "1378 DEL 26/5/2014",
+          "INIC_OPER": "01/07/1996",
+          "CAT1": 15000,
+          "CAT2": 22600,
+          "CAT3": 16400,
+          "CAT4": 28600,
+          "CAT5": 89700,
+          "CAT6": 119600,
+          "CAT7": 132900,
+          "LABEL": "Marahuaco",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-33",
+          "TRAFICO_UA": 3995.13424658
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.4504437600923,
+            10.574241041334341
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "CAMBAO",
+        "similitud": 0.5,
+        "propiedades": {
+          "NOMBRE": "CAMBAO",
+          "CONCESION": "Honda – Puerto Salgar – Girardot",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN ALTO MAGDALENA S.A.S",
+          "RESOLUCION": "842 DEL 8/4/2014",
+          "INIC_OPER": "22/01/2018",
+          "CAT1": 10300,
+          "CAT2": 14500,
+          "CAT3": 19900,
+          "CAT4": 26700,
+          "CAT5": 37800,
+          "CAT6": 61200,
+          "CAT7": 70000,
+          "LABEL": "Cambao",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-32",
+          "TRAFICO_UA": 0.0
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -74.7191874767594,
+            4.946149159890426
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Cambao",
+        "similitud": 0.5,
+        "propiedades": {
+          "NOMBRE": "CAMBAO",
+          "CONCESION": "Honda – Puerto Salgar – Girardot",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN ALTO MAGDALENA S.A.S",
+          "RESOLUCION": "842 DEL 8/4/2014",
+          "INIC_OPER": "22/01/2018",
+          "CAT1": 10300,
+          "CAT2": 14500,
+          "CAT3": 19900,
+          "CAT4": 26700,
+          "CAT5": 37800,
+          "CAT6": 61200,
+          "CAT7": 70000,
+          "LABEL": "Cambao",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-32",
+          "TRAFICO_UA": 0.0
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -74.7191874767594,
+            4.946149159890426
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "SAN CARLOS",
+        "similitud": 0.5,
+        "propiedades": {
+          "NOMBRE": "SAN CARLOS",
+          "CONCESION": "IP – Antioquia – Bolívar",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "Concesión Ruta al Mar SAS CORUMA SAS",
+          "RESOLUCION": "1884 DEL 2015",
+          "INIC_OPER": "01/06/2018",
+          "CAT1": 12800,
+          "CAT2": 18900,
+          "CAT3": 18900,
+          "CAT4": 18900,
+          "CAT5": 20200,
+          "CAT6": 29400,
+          "CAT7": 29500,
+          "LABEL": "San Carlos",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-53",
+          "TRAFICO_UA": 0.0
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.71836755751055,
+            8.70792734314539
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "IdPeaje_OETR": 149,
+    "Nombre_OETR": "LA RENTA",
+    "mejores_candidatos": [
+      {
+        "campo": "NOMBRE",
+        "valor": "LA PINTADA",
+        "similitud": 0.667,
+        "propiedades": {
+          "NOMBRE": "LA PINTADA",
+          "CONCESION": "Autopista Conexión Pacífico 2",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN LA PINTADA S.A.S",
+          "RESOLUCION": "1056 DEL 28/4/2014",
+          "INIC_OPER": "18/04/2016",
+          "CAT1": 8600,
+          "CAT2": 9300,
+          "CAT3": 19900,
+          "CAT4": 25300,
+          "CAT5": 28400,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "La Pintada",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-30",
+          "TRAFICO_UA": 1188.60821918
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.62732700003244,
+            5.749470000377178
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "La Pintada",
+        "similitud": 0.667,
+        "propiedades": {
+          "NOMBRE": "LA PINTADA",
+          "CONCESION": "Autopista Conexión Pacífico 2",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN LA PINTADA S.A.S",
+          "RESOLUCION": "1056 DEL 28/4/2014",
+          "INIC_OPER": "18/04/2016",
+          "CAT1": 8600,
+          "CAT2": 9300,
+          "CAT3": 19900,
+          "CAT4": 25300,
+          "CAT5": 28400,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "La Pintada",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-30",
+          "TRAFICO_UA": 1188.60821918
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.62732700003244,
+            5.749470000377178
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "LA APARTADA",
+        "similitud": 0.632,
+        "propiedades": {
+          "NOMBRE": "LA APARTADA",
+          "CONCESION": "IP – Antioquia – Bolívar",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "Concesión Ruta al Mar SAS CORUMA SAS",
+          "RESOLUCION": "1884 DEL 2015",
+          "INIC_OPER": "30/05/2016",
+          "CAT1": 13100,
+          "CAT2": 19300,
+          "CAT3": 19300,
+          "CAT4": 19300,
+          "CAT5": 34900,
+          "CAT6": 55600,
+          "CAT7": 64100,
+          "LABEL": "La Apartada",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-53",
+          "TRAFICO_UA": 3328.29589041
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.301727000053,
+            8.03127800044151
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "La Apartada",
+        "similitud": 0.632,
+        "propiedades": {
+          "NOMBRE": "LA APARTADA",
+          "CONCESION": "IP – Antioquia – Bolívar",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "Concesión Ruta al Mar SAS CORUMA SAS",
+          "RESOLUCION": "1884 DEL 2015",
+          "INIC_OPER": "30/05/2016",
+          "CAT1": 13100,
+          "CAT2": 19300,
+          "CAT3": 19300,
+          "CAT4": 19300,
+          "CAT5": 34900,
+          "CAT6": 55600,
+          "CAT7": 64100,
+          "LABEL": "La Apartada",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-53",
+          "TRAFICO_UA": 3328.29589041
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.301727000053,
+            8.03127800044151
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "LA LIBERTAD",
+        "similitud": 0.632,
+        "propiedades": {
+          "NOMBRE": "LA LIBERTAD",
+          "CONCESION": "IP - Malla vial del Meta",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESION VIAL DE LOS LLANOS SAS",
+          "RESOLUCION": "1130 DEL 2015",
+          "INIC_OPER": "09/06/2015",
+          "CAT1": 13200,
+          "CAT2": 26300,
+          "CAT3": 19000,
+          "CAT4": 31700,
+          "CAT5": 47100,
+          "CAT6": 62100,
+          "CAT7": 71100,
+          "LABEL": "La Libertad",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-40",
+          "TRAFICO_UA": 3100.25479452
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -73.46328699963965,
+            4.056969999829617
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "IdPeaje_OETR": 150,
+    "Nombre_OETR": "LA PAZ",
+    "mejores_candidatos": [
+      {
+        "campo": "NOMBRE",
+        "valor": "LA PARADA",
+        "similitud": 0.667,
+        "propiedades": {
+          "NOMBRE": "LA PARADA",
+          "CONCESION": "Área Metropolitana de Cúcuta",
+          "GEN": "3G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "CONCESIONARIA SAN SIMÓN S.A.",
+          "RESOLUCION": "3587 DEL 4/9/2007",
+          "INIC_OPER": "07/09/2007",
+          "CAT1": 2000,
+          "CAT2": 2000,
+          "CAT3": 2000,
+          "CAT4": 2000,
+          "CAT5": 2000,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "La Parada",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-20",
+          "TRAFICO_UA": 14767.6356164
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -72.48424499968661,
+            7.867415999810469
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "La Parada",
+        "similitud": 0.667,
+        "propiedades": {
+          "NOMBRE": "LA PARADA",
+          "CONCESION": "Área Metropolitana de Cúcuta",
+          "GEN": "3G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "CONCESIONARIA SAN SIMÓN S.A.",
+          "RESOLUCION": "3587 DEL 4/9/2007",
+          "INIC_OPER": "07/09/2007",
+          "CAT1": 2000,
+          "CAT2": 2000,
+          "CAT3": 2000,
+          "CAT4": 2000,
+          "CAT5": 2000,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "La Parada",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-20",
+          "TRAFICO_UA": 14767.6356164
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -72.48424499968661,
+            7.867415999810469
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "LA PINTADA",
+        "similitud": 0.625,
+        "propiedades": {
+          "NOMBRE": "LA PINTADA",
+          "CONCESION": "Autopista Conexión Pacífico 2",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN LA PINTADA S.A.S",
+          "RESOLUCION": "1056 DEL 28/4/2014",
+          "INIC_OPER": "18/04/2016",
+          "CAT1": 8600,
+          "CAT2": 9300,
+          "CAT3": 19900,
+          "CAT4": 25300,
+          "CAT5": 28400,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "La Pintada",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-30",
+          "TRAFICO_UA": 1188.60821918
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.62732700003244,
+            5.749470000377178
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "La Pintada",
+        "similitud": 0.625,
+        "propiedades": {
+          "NOMBRE": "LA PINTADA",
+          "CONCESION": "Autopista Conexión Pacífico 2",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIÓN LA PINTADA S.A.S",
+          "RESOLUCION": "1056 DEL 28/4/2014",
+          "INIC_OPER": "18/04/2016",
+          "CAT1": 8600,
+          "CAT2": 9300,
+          "CAT3": 19900,
+          "CAT4": 25300,
+          "CAT5": 28400,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "La Pintada",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-30",
+          "TRAFICO_UA": 1188.60821918
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.62732700003244,
+            5.749470000377178
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "LAS PALMAS",
+        "similitud": 0.625,
+        "propiedades": {
+          "NOMBRE": "LAS PALMAS",
+          "CONCESION": "Desarrollo Vial del Oriente de Medellín – DEVIMED",
+          "GEN": "1G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "DEVIMED S.A.",
+          "RESOLUCION": "421 DEL 24/1/1996",
+          "INIC_OPER": "16/06/1996",
+          "CAT1": 9100,
+          "CAT2": 10900,
+          "CAT3": 10900,
+          "CAT4": 10900,
+          "CAT5": 24200,
+          "CAT6": 32500,
+          "CAT7": 36400,
+          "LABEL": "Las Palmas",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-10",
+          "TRAFICO_UA": 9886.64657534
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.53127299975088,
+            6.150630000425135
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "IdPeaje_OETR": 179,
+    "Nombre_OETR": "RIO GRANDE",
+    "mejores_candidatos": [
+      {
+        "campo": "NOMBRE",
+        "valor": "RÍO BOGOTÁ",
+        "similitud": 0.6,
+        "propiedades": {
+          "NOMBRE": "RÍO BOGOTÁ",
+          "CONCESION": "Bogotá (Fontibón) – Faca – Los Alpes",
+          "GEN": "1G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "CONCESIONES CCFC S.A.",
+          "RESOLUCION": "4291 DEL 24/12/1998",
+          "INIC_OPER": "01/10/2001",
+          "CAT1": 8300,
+          "CAT2": 12400,
+          "CAT3": 10800,
+          "CAT4": 14400,
+          "CAT5": 24500,
+          "CAT6": 33100,
+          "CAT7": 35800,
+          "LABEL": "Río Bogotá",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-08",
+          "TRAFICO_UA": 25238.5589041
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -74.17934400036765,
+            4.698700000109309
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Río Bogotá",
+        "similitud": 0.6,
+        "propiedades": {
+          "NOMBRE": "RÍO BOGOTÁ",
+          "CONCESION": "Bogotá (Fontibón) – Faca – Los Alpes",
+          "GEN": "1G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "CONCESIONES CCFC S.A.",
+          "RESOLUCION": "4291 DEL 24/12/1998",
+          "INIC_OPER": "01/10/2001",
+          "CAT1": 8300,
+          "CAT2": 12400,
+          "CAT3": 10800,
+          "CAT4": 14400,
+          "CAT5": 24500,
+          "CAT6": 33100,
+          "CAT7": 35800,
+          "LABEL": "Río Bogotá",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-08",
+          "TRAFICO_UA": 25238.5589041
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -74.17934400036765,
+            4.698700000109309
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "RIO SOGAMOSO",
+        "similitud": 0.545,
+        "propiedades": {
+          "NOMBRE": "RIO SOGAMOSO",
+          "CONCESION": "Bucaramanga - Barranca - Yondó",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIONARIA RUTA DEL CACAO S.A.S.",
+          "RESOLUCION": "1547 DEL 27/5/2015",
+          "INIC_OPER": "18/04/2016",
+          "CAT1": 8800,
+          "CAT2": 9700,
+          "CAT3": 20200,
+          "CAT4": 25700,
+          "CAT5": 29000,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Río Sogamoso",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-50",
+          "TRAFICO_UA": 4695.71780822
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -73.44055199984793,
+            7.118266999793284
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Río Sogamoso",
+        "similitud": 0.545,
+        "propiedades": {
+          "NOMBRE": "RIO SOGAMOSO",
+          "CONCESION": "Bucaramanga - Barranca - Yondó",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "CONCESIONARIA RUTA DEL CACAO S.A.S.",
+          "RESOLUCION": "1547 DEL 27/5/2015",
+          "INIC_OPER": "18/04/2016",
+          "CAT1": 8800,
+          "CAT2": 9700,
+          "CAT3": 20200,
+          "CAT4": 25700,
+          "CAT5": 29000,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Río Sogamoso",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-50",
+          "TRAFICO_UA": 4695.71780822
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -73.44055199984793,
+            7.118266999793284
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "SABANAGRANDE",
+        "similitud": 0.545,
+        "propiedades": {
+          "NOMBRE": "SABANAGRANDE",
+          "CONCESION": "Ruta Caribe",
+          "GEN": "3G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "AUTOPISTAS DEL SOL S.A.",
+          "RESOLUCION": "4884 DEL 2/11/2006",
+          "INIC_OPER": "23/01/2015",
+          "CAT1": 8800,
+          "CAT2": 9500,
+          "CAT3": 21000,
+          "CAT4": 27400,
+          "CAT5": 31700,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "Sabanagrande",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-21",
+          "TRAFICO_UA": 10372.5369863
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -74.75900300024423,
+            10.799603000009386
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "IdPeaje_OETR": 180,
+    "Nombre_OETR": "CHAPARRAL",
+    "mejores_candidatos": [
+      {
+        "campo": "NOMBRE",
+        "valor": "CHICORAL",
+        "similitud": 0.588,
+        "propiedades": {
+          "NOMBRE": "CHICORAL",
+          "CONCESION": "IP – GICA",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "APP GICA S.A",
+          "RESOLUCION": "3227 DEL 25/07/2006",
+          "INIC_OPER": "07/09/2010",
+          "CAT1": 11200,
+          "CAT2": 12200,
+          "CAT3": 11200,
+          "CAT4": 14600,
+          "CAT5": 29500,
+          "CAT6": 39400,
+          "CAT7": 43400,
+          "LABEL": "Chicoral",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-39",
+          "TRAFICO_UA": 9335.22191781
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -74.88053099955141,
+            4.245501999882705
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Chicoral",
+        "similitud": 0.588,
+        "propiedades": {
+          "NOMBRE": "CHICORAL",
+          "CONCESION": "IP – GICA",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "APP GICA S.A",
+          "RESOLUCION": "3227 DEL 25/07/2006",
+          "INIC_OPER": "07/09/2010",
+          "CAT1": 11200,
+          "CAT2": 12200,
+          "CAT3": 11200,
+          "CAT4": 14600,
+          "CAT5": 29500,
+          "CAT6": 39400,
+          "CAT7": 43400,
+          "LABEL": "Chicoral",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-39",
+          "TRAFICO_UA": 9335.22191781
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -74.88053099955141,
+            4.245501999882705
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "CAIMANERA",
+        "similitud": 0.556,
+        "propiedades": {
+          "NOMBRE": "CAIMANERA",
+          "CONCESION": "IP – Antioquia – Bolívar",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "Concesión Ruta al Mar SAS CORUMA SAS",
+          "RESOLUCION": "1884 DEL 2015",
+          "INIC_OPER": "30/07/2016",
+          "CAT1": 12800,
+          "CAT2": 18900,
+          "CAT3": 18900,
+          "CAT4": 18900,
+          "CAT5": 20200,
+          "CAT6": 29400,
+          "CAT7": 29500,
+          "LABEL": "Caimanera",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-53",
+          "TRAFICO_UA": 1803.23013699
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.6065060001924,
+            9.465677000423536
+          ]
+        }
+      },
+      {
+        "campo": "LABEL",
+        "valor": "Caimanera",
+        "similitud": 0.556,
+        "propiedades": {
+          "NOMBRE": "CAIMANERA",
+          "CONCESION": "IP – Antioquia – Bolívar",
+          "GEN": "4G",
+          "ELECTRONIC": 0,
+          "CONCESIONA": "Concesión Ruta al Mar SAS CORUMA SAS",
+          "RESOLUCION": "1884 DEL 2015",
+          "INIC_OPER": "30/07/2016",
+          "CAT1": 12800,
+          "CAT2": 18900,
+          "CAT3": 18900,
+          "CAT4": 18900,
+          "CAT5": 20200,
+          "CAT6": 29400,
+          "CAT7": 29500,
+          "LABEL": "Caimanera",
+          "TIPO_CAT": 7,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/f578eac180e949d480b316683b3b50d0/data",
+          "ELEC_TXT": "No",
+          "COD_PR_IRE": "C-53",
+          "TRAFICO_UA": 1803.23013699
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -75.6065060001924,
+            9.465677000423536
+          ]
+        }
+      },
+      {
+        "campo": "NOMBRE",
+        "valor": "LA PARADA",
+        "similitud": 0.556,
+        "propiedades": {
+          "NOMBRE": "LA PARADA",
+          "CONCESION": "Área Metropolitana de Cúcuta",
+          "GEN": "3G",
+          "ELECTRONIC": 1,
+          "CONCESIONA": "CONCESIONARIA SAN SIMÓN S.A.",
+          "RESOLUCION": "3587 DEL 4/9/2007",
+          "INIC_OPER": "07/09/2007",
+          "CAT1": 2000,
+          "CAT2": 2000,
+          "CAT3": 2000,
+          "CAT4": 2000,
+          "CAT5": 2000,
+          "CAT6": 0,
+          "CAT7": 0,
+          "LABEL": "La Parada",
+          "TIPO_CAT": 5,
+          "URL_CAT": "https://animapas.maps.arcgis.com/sharing/rest/content/items/e5e096b63f854066b4d620a96c45bd28/data",
+          "ELEC_TXT": "Sí",
+          "COD_PR_IRE": "C-20",
+          "TRAFICO_UA": 14767.6356164
+        },
+        "geometria": {
+          "type": "Point",
+          "coordinates": [
+            -72.48424499968661,
+            7.867415999810469
+          ]
+        }
+      }
+    ]
+  }
+]

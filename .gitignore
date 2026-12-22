@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ATLAS ANI AVANZA - capas pesadas y copias no utilizadas
+/public/datos/ConcesionesCarreteras.geojson
+/public/datos/departamentos_colombia.min.geojson
+/public/datos/fuentes_ani/concesiones_carreteras_ani.geojson
+/public/datos/fuentes_ani/limites_municipales_igac.geojson
+/public/datos/fuentes_ani/unidades_funcionales_ani.geojson
+
+# Recursos reservados para transformacion del relieve por Arena IA
+/public/relieve_azul/
+
+# Archivos temporales y dañados
+/public/datos/estaciones_documentales.json.dañado
+__pycache__/
+*.pyc

@@ -1,0 +1,91 @@
+﻿PeajeConsultado;IdPea;MunicipioPeaje;DepartamentoPeaje;ProyectoPeaje;TipoCapa;DistanciaKm;OBJECTID;ID_MT;NOMBRE;PROYECTO;CODIGOUF;N_TRAMO;NOMB_TRAMO;GEN;ESTADO;CCNARIO;created_date;last_edited_date
+CHICORAL;2;Flandes;Tolima;IP Girardot - Cajamarca.;CONCESION;0.168323;13486;14;Honda - Puerto Salgar - Girardot;;;;;4G;Operación;;1704769423000;1704769423000
+CHICORAL;2;Flandes;Tolima;IP Girardot - Cajamarca.;CONCESION;4.589119;13493;19;IP Neiva - Espinal - Girardot.;;;;;4G;Construcción;;1704769423000;1704769423000
+CHICORAL;2;Flandes;Tolima;IP Girardot - Cajamarca.;CONCESION;6.333796;13497;26;IP - Ampliación a tercer carril doble calzada Bogotá - Girardot;;;;;4G;Construcción;;1704769423000;1704769423000
+CHICORAL;2;Flandes;Tolima;IP Girardot - Cajamarca.;CONCESION;29.629257;13477;15;APP IP - Cambao - Manizales.;;;;;4G;Construcción;;1704769423000;1704769423000
+CHICORAL;2;Flandes;Tolima;IP Girardot - Cajamarca.;CONCESION;37.533611;13501;30;IP Girardot - Cajamarca.;;;;;4G;Construcción;;1704769423000;1704769423000
+CHICORAL;2;Flandes;Tolima;IP Girardot - Cajamarca.;CONCESION;76.533711;13509;154;ALO Sur - Avenida Longitudinal de Occidente;;;;;5;Pre-construcción;;1704769423000;1704769423000
+CHICORAL;2;Flandes;Tolima;IP Girardot - Cajamarca.;CONCESION;84.544657;13482;38;Bogotá (Fontibón) - Faca - Los Alpes;;;;;1G;Operación;;1704769423000;1704769423000
+CHICORAL;2;Flandes;Tolima;IP Girardot - Cajamarca.;CONCESION;88.374937;13514;169;IP Conexión Centro;;;;;5G;Estructuración;;1704769423000;1704769423000
+CHICORAL;2;Flandes;Tolima;IP Girardot - Cajamarca.;CONCESION;89.271354;13506;32;Desarrollo Vial Armenia - Pereira - Manizales.;;;;;1G;Operación;;1704769423000;1704769423000
+CHICORAL;2;Flandes;Tolima;IP Girardot - Cajamarca.;CONCESION;94.462173;13505;33;Santafé de Bogotá (Puente el Cortijo)  - Siberia - La Punta - El Vino - La Vega - Villeta;;;;;1G;Construcción;;1704769423000;1704769423000
+GUALANDAY;60;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;16.790133;13477;15;APP IP - Cambao - Manizales.;;;;;4G;Construcción;;1704769423000;1704769423000
+GUALANDAY;60;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;18.396468;13501;30;IP Girardot - Cajamarca.;;;;;4G;Construcción;;1704769423000;1704769423000
+GUALANDAY;60;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;19.276414;13486;14;Honda - Puerto Salgar - Girardot;;;;;4G;Operación;;1704769423000;1704769423000
+GUALANDAY;60;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;20.998237;13493;19;IP Neiva - Espinal - Girardot.;;;;;4G;Construcción;;1704769423000;1704769423000
+GUALANDAY;60;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;25.546716;13497;26;IP - Ampliación a tercer carril doble calzada Bogotá - Girardot;;;;;4G;Construcción;;1704769423000;1704769423000
+GUALANDAY;60;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;68.622925;13514;169;IP Conexión Centro;;;;;5G;Estructuración;;1704769423000;1704769423000
+GUALANDAY;60;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;69.527058;13506;32;Desarrollo Vial Armenia - Pereira - Manizales.;;;;;1G;Operación;;1704769423000;1704769423000
+GUALANDAY;60;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;91.869376;13509;154;ALO Sur - Avenida Longitudinal de Occidente;;;;;5;Pre-construcción;;1704769423000;1704769423000
+GUALANDAY;60;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;92.887968;13482;38;Bogotá (Fontibón) - Faca - Los Alpes;;;;;1G;Operación;;1704769423000;1704769423000
+GUALANDAY;60;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;101.212773;13505;33;Santafé de Bogotá (Puente el Cortijo)  - Siberia - La Punta - El Vino - La Vega - Villeta;;;;;1G;Construcción;;1704769423000;1704769423000
+COCORA;110;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;0.001443;13501;30;IP Girardot - Cajamarca.;;;;;4G;Construcción;;1704769423000;1704769423000
+COCORA;110;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;16.223885;13477;15;APP IP - Cambao - Manizales.;;;;;4G;Construcción;;1704769423000;1704769423000
+COCORA;110;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;40.081927;13514;169;IP Conexión Centro;;;;;5G;Estructuración;;1704769423000;1704769423000
+COCORA;110;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;40.963898;13506;32;Desarrollo Vial Armenia - Pereira - Manizales.;;;;;1G;Operación;;1704769423000;1704769423000
+COCORA;110;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;47.229175;13486;14;Honda - Puerto Salgar - Girardot;;;;;4G;Operación;;1704769423000;1704769423000
+COCORA;110;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;48.742834;13493;19;IP Neiva - Espinal - Girardot.;;;;;4G;Construcción;;1704769423000;1704769423000
+COCORA;110;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;53.813786;13497;26;IP - Ampliación a tercer carril doble calzada Bogotá - Girardot;;;;;4G;Construcción;;1704769423000;1704769423000
+COCORA;110;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;80.635773;13474;5;Autopista Conexión Pacífico 3;;;;;4G;Construcción;;1704769423000;1704769423000
+COCORA;110;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;107.915612;13482;38;Bogotá (Fontibón) - Faca - Los Alpes;;;;;1G;Operación;;1704769423000;1704769423000
+COCORA;110;Ibagué;Tolima;IP Girardot - Cajamarca.;CONCESION;111.788293;13505;33;Santafé de Bogotá (Puente el Cortijo)  - Siberia - La Punta - El Vino - La Vega - Villeta;;;;;1G;Construcción;;1704769423000;1704769423000
+MORRISON;166;Río de Oro;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;0.002751;13517;156;Troncal del Magdalena Sabana de Torres - Curumaní C2.;;;;;5;Pre-construcción;;1704769423000;1704769423000
+MORRISON;166;Río de Oro;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;101.375827;13479;10;Bucaramanga - Barrancabermeja - Yondó;;;;;4G;Construcción;;1704769423000;1704769423000
+MORRISON;166;Río de Oro;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;103.697829;13516;155;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;;;;;5;Pre-construcción;;1704769423000;1704769423000
+MORRISON;166;Río de Oro;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;113.790745;13504;13;Pamplona - Cúcuta;;;;;4G;Construcción;;1704769423000;1704769423000
+MORRISON;166;Río de Oro;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;118.621285;13502;12;Bucaramanga - Pamplona;;;;;4G;Construcción;;1704769423000;1704769423000
+MORRISON;166;Río de Oro;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;133.033812;13472;52;Ruta del Sol - Sector 3;;;;;3G;Construcción;;1704769423000;1704769423000
+MORRISON;166;Río de Oro;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;151.982283;13475;9;APP - Conexión Norte.;;;;;4G;Construcción;;1704769423000;1704769423000
+MORRISON;166;Río de Oro;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;172.793083;13487;8;APP Autopista al Río Magdalena 2.;;;;;4G;Construcción;;1704769423000;1704769423000
+MORRISON;166;Río de Oro;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;184.316515;13499;2;IP - Antioquia - Bolívar;;;;;4G;Construcción;;1704769423000;1704769423000
+MORRISON;166;Río de Oro;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;218.249353;13513;185;IP Autovía Córdoba – Sucre;;;;;5G;Estructuración;;1704769423000;1704769423000
+PAILITAS;153;Pailitas;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;0.001081;13517;156;Troncal del Magdalena Sabana de Torres - Curumaní C2.;;;;;5;Pre-construcción;;1704769423000;1704769423000
+PAILITAS;153;Pailitas;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;51.408064;13472;52;Ruta del Sol - Sector 3;;;;;3G;Construcción;;1704769423000;1704769423000
+PAILITAS;153;Pailitas;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;172.22065;13504;13;Pamplona - Cúcuta;;;;;4G;Construcción;;1704769423000;1704769423000
+PAILITAS;153;Pailitas;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;180.808865;13475;9;APP - Conexión Norte.;;;;;4G;Construcción;;1704769423000;1704769423000
+PAILITAS;153;Pailitas;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;182.688929;13478;22;Puerta de Hierro - Palmar de Varela y Carreto - Cruz del Viso;;;;;4G;Operación;;1704769423000;1704769423000
+PAILITAS;153;Pailitas;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;183.3703;13500;46;Córdoba - Sucre;;;;;3G;Operación;;1704769423000;1704769423000
+PAILITAS;153;Pailitas;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;183.3703;13513;185;IP Autovía Córdoba – Sucre;;;;;5G;Estructuración;;1704769423000;1704769423000
+PAILITAS;153;Pailitas;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;186.634803;13479;10;Bucaramanga - Barrancabermeja - Yondó;;;;;4G;Construcción;;1704769423000;1704769423000
+PAILITAS;153;Pailitas;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;188.681713;13516;155;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;;;;;5;Pre-construcción;;1704769423000;1704769423000
+PAILITAS;153;Pailitas;Cesar;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;196.04935;13499;2;IP - Antioquia - Bolívar;;;;;4G;Construcción;;1704769423000;1704769423000
+LA GOMEZ;152;Sabana de Torres;Santander;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;0.002391;13517;156;Troncal del Magdalena Sabana de Torres - Curumaní C2.;;;;;5;Pre-construcción;;1704769423000;1704769423000
+LA GOMEZ;152;Sabana de Torres;Santander;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;26.409862;13516;155;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;;;;;5;Pre-construcción;;1704769423000;1704769423000
+LA GOMEZ;152;Sabana de Torres;Santander;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;28.852313;13479;10;Bucaramanga - Barrancabermeja - Yondó;;;;;4G;Construcción;;1704769423000;1704769423000
+LA GOMEZ;152;Sabana de Torres;Santander;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;57.817398;13502;12;Bucaramanga - Pamplona;;;;;4G;Construcción;;1704769423000;1704769423000
+LA GOMEZ;152;Sabana de Torres;Santander;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;98.778331;13504;13;Pamplona - Cúcuta;;;;;4G;Construcción;;1704769423000;1704769423000
+LA GOMEZ;152;Sabana de Torres;Santander;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;129.046642;13487;8;APP Autopista al Río Magdalena 2.;;;;;4G;Construcción;;1704769423000;1704769423000
+LA GOMEZ;152;Sabana de Torres;Santander;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;133.455179;13475;9;APP - Conexión Norte.;;;;;4G;Construcción;;1704769423000;1704769423000
+LA GOMEZ;152;Sabana de Torres;Santander;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;169.740544;13503;28;IP - Vías del Nus;;;;;4G;Operación;;1704769423000;1704769423000
+LA GOMEZ;152;Sabana de Torres;Santander;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;185.522831;13495;45;Briceño - Tunja - Sogamoso;;;;;3G;Operación;;1704769423000;1704769423000
+LA GOMEZ;152;Sabana de Torres;Santander;Troncal del Magdalena Sabana de Torres - Curumaní C2.;CONCESION;197.561117;13499;2;IP - Antioquia - Bolívar;;;;;4G;Construcción;;1704769423000;1704769423000
+LOBOGUERRERO;31;Dagua;Valle del Cauca;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;CONCESION;0.005435;13511;158;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;;;;;5;Pre-construcción;;1704769423000;1704769423000
+LOBOGUERRERO;31;Dagua;Valle del Cauca;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;CONCESION;0.457505;13492;18;APP Mulaló - Loboguerrero.;;;;;4G;Pre-construcción;;1704769423000;1704769423000
+LOBOGUERRERO;31;Dagua;Valle del Cauca;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;CONCESION;25.782536;13512;153;Nueva Malla Vial del Valle Accesos Cali y Palmira.;;;;;5;Construcción;;1704769423000;1704769423000
+LOBOGUERRERO;31;Dagua;Valle del Cauca;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;CONCESION;83.333236;13498;24;Popayán - Santander de Quilichao;;;;;4G;Construcción;;1704769423000;1704769423000
+LOBOGUERRERO;31;Dagua;Valle del Cauca;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;CONCESION;91.60475;13506;32;Desarrollo Vial Armenia - Pereira - Manizales.;;;;;1G;Operación;;1704769423000;1704769423000
+LOBOGUERRERO;31;Dagua;Valle del Cauca;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;CONCESION;91.641729;13514;169;IP Conexión Centro;;;;;5G;Estructuración;;1704769423000;1704769423000
+LOBOGUERRERO;31;Dagua;Valle del Cauca;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;CONCESION;152.250022;13474;5;Autopista Conexión Pacífico 3;;;;;4G;Construcción;;1704769423000;1704769423000
+LOBOGUERRERO;31;Dagua;Valle del Cauca;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;CONCESION;154.267023;13501;30;IP Girardot - Cajamarca.;;;;;4G;Construcción;;1704769423000;1704769423000
+LOBOGUERRERO;31;Dagua;Valle del Cauca;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;CONCESION;165.814574;13493;19;IP Neiva - Espinal - Girardot.;;;;;4G;Construcción;;1704769423000;1704769423000
+LOBOGUERRERO;31;Dagua;Valle del Cauca;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;CONCESION;181.365532;13490;23;Santana - Mocoa - Neiva;;;;;4G;Construcción;;1704769423000;1704769423000
+HONDA;4;Honda;Tolima;APP IP - Cambao - Manizales.;CONCESION;0.003344;13477;15;APP IP - Cambao - Manizales.;;;;;4G;Construcción;;1704769423000;1704769423000
+HONDA;4;Honda;Tolima;APP IP - Cambao - Manizales.;CONCESION;9.109925;13486;14;Honda - Puerto Salgar - Girardot;;;;;4G;Operación;;1704769423000;1704769423000
+HONDA;4;Honda;Tolima;APP IP - Cambao - Manizales.;CONCESION;34.241965;13516;155;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;;;;;5;Pre-construcción;;1704769423000;1704769423000
+HONDA;4;Honda;Tolima;APP IP - Cambao - Manizales.;CONCESION;42.892937;13505;33;Santafé de Bogotá (Puente el Cortijo)  - Siberia - La Punta - El Vino - La Vega - Villeta;;;;;1G;Construcción;;1704769423000;1704769423000
+HONDA;4;Honda;Tolima;APP IP - Cambao - Manizales.;CONCESION;58.594097;13482;38;Bogotá (Fontibón) - Faca - Los Alpes;;;;;1G;Operación;;1704769423000;1704769423000
+HONDA;4;Honda;Tolima;APP IP - Cambao - Manizales.;CONCESION;76.123457;13515;160;IP Santuario - Caño Alegre  Ruta del Agua;;;;;5G;Estructuración;;1704769423000;1704769423000
+HONDA;4;Honda;Tolima;APP IP - Cambao - Manizales.;CONCESION;76.177798;13481;37;Desarrollo Vial del Oriente de Medellín - DEVIMED;;;;;1G;Operación;;1704769423000;1704769423000
+HONDA;4;Honda;Tolima;APP IP - Cambao - Manizales.;CONCESION;80.25474;13514;169;IP Conexión Centro;;;;;5G;Estructuración;;1704769423000;1704769423000
+HONDA;4;Honda;Tolima;APP IP - Cambao - Manizales.;CONCESION;80.358885;13506;32;Desarrollo Vial Armenia - Pereira - Manizales.;;;;;1G;Operación;;1704769423000;1704769423000
+HONDA;4;Honda;Tolima;APP IP - Cambao - Manizales.;CONCESION;88.378286;13474;5;Autopista Conexión Pacífico 3;;;;;4G;Construcción;;1704769423000;1704769423000
+ALVARADO;1;Alvarado;Tolima;APP IP - Cambao - Manizales.;CONCESION;0.004832;13477;15;APP IP - Cambao - Manizales.;;;;;4G;Construcción;;1704769423000;1704769423000
+ALVARADO;1;Alvarado;Tolima;APP IP - Cambao - Manizales.;CONCESION;19.494582;13486;14;Honda - Puerto Salgar - Girardot;;;;;4G;Operación;;1704769423000;1704769423000
+ALVARADO;1;Alvarado;Tolima;APP IP - Cambao - Manizales.;CONCESION;23.74964;13501;30;IP Girardot - Cajamarca.;;;;;4G;Construcción;;1704769423000;1704769423000
+ALVARADO;1;Alvarado;Tolima;APP IP - Cambao - Manizales.;CONCESION;31.402469;13497;26;IP - Ampliación a tercer carril doble calzada Bogotá - Girardot;;;;;4G;Construcción;;1704769423000;1704769423000
+ALVARADO;1;Alvarado;Tolima;APP IP - Cambao - Manizales.;CONCESION;31.592397;13493;19;IP Neiva - Espinal - Girardot.;;;;;4G;Construcción;;1704769423000;1704769423000
+ALVARADO;1;Alvarado;Tolima;APP IP - Cambao - Manizales.;CONCESION;69.041894;13514;169;IP Conexión Centro;;;;;5G;Estructuración;;1704769423000;1704769423000
+ALVARADO;1;Alvarado;Tolima;APP IP - Cambao - Manizales.;CONCESION;69.046002;13506;32;Desarrollo Vial Armenia - Pereira - Manizales.;;;;;1G;Operación;;1704769423000;1704769423000
+ALVARADO;1;Alvarado;Tolima;APP IP - Cambao - Manizales.;CONCESION;73.939206;13482;38;Bogotá (Fontibón) - Faca - Los Alpes;;;;;1G;Operación;;1704769423000;1704769423000
+ALVARADO;1;Alvarado;Tolima;APP IP - Cambao - Manizales.;CONCESION;79.693808;13505;33;Santafé de Bogotá (Puente el Cortijo)  - Siberia - La Punta - El Vino - La Vega - Villeta;;;;;1G;Construcción;;1704769423000;1704769423000
+ALVARADO;1;Alvarado;Tolima;APP IP - Cambao - Manizales.;CONCESION;81.212683;13509;154;ALO Sur - Avenida Longitudinal de Occidente;;;;;5;Pre-construcción;;1704769423000;1704769423000

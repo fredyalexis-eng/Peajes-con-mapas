@@ -1,0 +1,126 @@
+﻿IdPea_ANI;Nombre_ANI;Estado_ANI;Proyecto_ANI;Departamento;Municipio;Nombre_101;Label_101;COD_PR_IRE;Concesionario;Distancia_km;Clasificacion
+3;CHINAUTA;Funcionamiento;IP - Ampliación a tercer carril doble calzada Bogotá - Girardot;Cundinamarca;Fusagasugá;CHINAUTA;Chinauta;C-58;VÍA 40 EXPRESS S.A.S.;0.037;COINCIDENCIA EXACTA POR NOMBRE
+8;CHUSACA;Funcionamiento;IP - Ampliación a tercer carril doble calzada Bogotá - Girardot;Cundinamarca;Sibaté;CHUSACA;Chusacá;C-58;VÍA 40 EXPRESS S.A.S.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+26;CISNEROS;Funcionamiento;IP - Vías del Nus;Antioquia;Cisneros;CISNEROS;CISNEROS;C-55;Concesión Vías del NUS - VINUS S.A.S.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+176;PANDEQUESO;Funcionamiento;IP - Vías del Nus;Antioquia;Don Matías;;;;;;SIN COINCIDENCIA EXACTA
+178;TRAPICHE;Funcionamiento;IP - Vías del Nus;Antioquia;Girardota;;;;;;SIN COINCIDENCIA EXACTA
+173;CABILDO;Funcionamiento;IP - Vías del Nus;Antioquia;Girardota;;;;;;SIN COINCIDENCIA EXACTA
+57;PUENTE AMARILLO;Funcionamiento;Villavicencio - Yopal;Meta;Villavicencio;PUENTE AMARILLO;Puente Amarillo;C-45;CONCESIONARIA VIAL DEL ORIENTE S.A.S. - COVIORIENTE S.A.S;0.0;COINCIDENCIA EXACTA POR NOMBRE
+22;VERACRUZ;Funcionamiento;Villavicencio - Yopal;Meta;Cumaral;VERACRUZ;Veracruz;C-45;CONCESIONARIA VIAL DEL ORIENTE S.A.S. - COVIORIENTE S.A.S;0.0;COINCIDENCIA EXACTA POR NOMBRE
+82;SAN PEDRO;Funcionamiento;Villavicencio - Yopal;Casanare;Villanueva;SAN PEDRO;San Pedro;C-45;CONCESIONARIA VIAL DEL ORIENTE S.A.S. - COVIORIENTE S.A.S;0.0;COINCIDENCIA EXACTA POR NOMBRE
+2;CHICORAL;Funcionamiento;IP Girardot - Cajamarca.;Tolima;Flandes;CHICORAL;Chicoral;C-39;APP GICA S.A;0.0;COINCIDENCIA EXACTA POR NOMBRE
+60;GUALANDAY;Funcionamiento;IP Girardot - Cajamarca.;Tolima;Ibagué;GUALANDAY;Gualanday;C-39;APP GICA S.A;0.0;COINCIDENCIA EXACTA POR NOMBRE
+110;COCORA;Funcionamiento;IP Girardot - Cajamarca.;Tolima;Ibagué;;;;;;SIN COINCIDENCIA EXACTA
+33;PAVAS;Funcionamiento;Desarrollo Vial Armenia - Pereira - Manizales.;Caldas;Manizales;PAVAS;Pavas;C-11;AUTOPISTAS DEL CAFE S.A;0.0;COINCIDENCIA EXACTA POR NOMBRE
+34;SANTÁGUEDA;Funcionamiento;Desarrollo Vial Armenia - Pereira - Manizales.;Caldas;Manizales;SANTÁGUEDA;Santagueda;C-11;AUTOPISTAS DEL CAFE S.A;0.0;COINCIDENCIA EXACTA POR NOMBRE
+35;SAN BERNARDO;Funcionamiento;Desarrollo Vial Armenia - Pereira - Manizales.;Caldas;Manizales;SAN BERNARDO;San Bernardo;C-11;AUTOPISTAS DEL CAFE S.A;0.0;COINCIDENCIA EXACTA POR NOMBRE
+77;CIRCASIA;Funcionamiento;Desarrollo Vial Armenia - Pereira - Manizales.;Quindío;Filandia;CIRCASIA;Circasia;C-11;AUTOPISTAS DEL CAFE S.A;0.0;COINCIDENCIA EXACTA POR NOMBRE
+80;TARAPACÁ I;Funcionamiento;Desarrollo Vial Armenia - Pereira - Manizales.;Caldas;Chinchiná;TARAPACÁ I;Tarapacá 1;C-11;AUTOPISTAS DEL CAFE S.A;0.048;COINCIDENCIA EXACTA POR NOMBRE
+76;COROZAL;Funcionamiento;Desarrollo Vial Armenia - Pereira - Manizales.;Valle del Cauca;Sevilla;COROZAL;Corozal;C-11;AUTOPISTAS DEL CAFE S.A;0.0;COINCIDENCIA EXACTA POR NOMBRE
+81;TARAPACÁ II;Funcionamiento;Desarrollo Vial Armenia - Pereira - Manizales.;Risaralda;Santa Rosa de Cabal;TARAPACÁ II;Tarapacá 2;C-11;AUTOPISTAS DEL CAFE S.A;0.042;COINCIDENCIA EXACTA POR NOMBRE
+14;CAIQUERO;Funcionamiento;Santafé de Bogotá (Puente el Cortijo)  - Siberia - La Punta - El Vino - La Vega - Villeta;Cundinamarca;Nocaima;CAIQUERO;Caiquero;C-02;CONCESION SABANA DE OCCIDENTE S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+15;SIBERIA;Funcionamiento;Santafé de Bogotá (Puente el Cortijo)  - Siberia - La Punta - El Vino - La Vega - Villeta;Cundinamarca;Tenjo;SIBERIA;Siberia;C-02;CONCESION SABANA DE OCCIDENTE S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+43;GUARNE;Funcionamiento;Desarrollo Vial del Oriente de Medellín - DEVIMED;Antioquia;Copacabana;GUARNE;Guarne;C-10;DEVIMED S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+40;LAS PALMAS;Funcionamiento;Desarrollo Vial del Oriente de Medellín - DEVIMED;Antioquia;Retiro;LAS PALMAS;Las Palmas;C-10;DEVIMED S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+11;RÍO BOGOTÁ;Funcionamiento;Bogotá (Fontibón) - Faca - Los Alpes;Cundinamarca;Mosquera;RÍO BOGOTÁ;Río Bogotá;C-08;CONCESIONES CCFC S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+13;CORZO;Funcionamiento;Bogotá (Fontibón) - Faca - Los Alpes;Cundinamarca;Madrid;CORZO;Corzo;C-08;CONCESIONES CCFC S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+108;NEGUANJE;Funcionamiento;Santa Marta - Riohacha - Paraguachón;Magdalena;Santa Marta;NEGUANJE;Neguanje;C-04;CONCESIÓN SANTA MARTA PARAGUACHON;0.0;COINCIDENCIA EXACTA POR NOMBRE
+62;EL EBANAL;Funcionamiento;Santa Marta - Riohacha - Paraguachón;La Guajira;Riohacha;EL EBANAL;El Ebanal;C-04;CONCESIÓN SANTA MARTA PARAGUACHON;0.0;COINCIDENCIA EXACTA POR NOMBRE
+63;ALTO PINO;Funcionamiento;Santa Marta - Riohacha - Paraguachón;La Guajira;Manaure;ALTO PINO;Alto Pino;C-04;CONCESIÓN SANTA MARTA PARAGUACHON;0.0;COINCIDENCIA EXACTA POR NOMBRE
+64;PARAGUACHÓN;Funcionamiento;Santa Marta - Riohacha - Paraguachón;La Guajira;Maicao;PARAGUACHÓN;Paraguachón;C-04;CONCESIÓN SANTA MARTA PARAGUACHON;0.0;COINCIDENCIA EXACTA POR NOMBRE
+23;EL ROBLE;Funcionamiento;Briceño - Tunja - Sogamoso;Cundinamarca;Sesquilé;EL ROBLE;El Roble;C-14;CSS CONSTRUCTORES S.A;0.0;COINCIDENCIA EXACTA POR NOMBRE
+25;ALBARRACÍN;Funcionamiento;Briceño - Tunja - Sogamoso;Cundinamarca;Villapinzón;ALBARRACÍN;Albarracín;C-14;CSS CONSTRUCTORES S.A;0.0;COINCIDENCIA EXACTA POR NOMBRE
+83;TUTA;Funcionamiento;Briceño - Tunja - Sogamoso;Boyacá;Cómbita;TUTA;Tuta;C-14;CSS CONSTRUCTORES S.A;0.0;COINCIDENCIA EXACTA POR NOMBRE
+47;LOS GARZONES 2;Funcionamiento;Córdoba - Sucre;Córdoba;Montería;LOS GARZONES 2;Los Garzones 2;C-19;AUTOPISTAS DE LA SABANA S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+24;MACHETÁ;Funcionamiento;Transversal del Sisga;Cundinamarca;Macheta;MACHETÁ;Machetá;C-44;CONCESIÓN TRANSVERSAL DEL SISGA S.A.S.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+67;ALTAMIRA;Funcionamiento;Santana - Mocoa - Neiva;Huila;Altamira;ALTAMIRA;Altamira;C-47;ALIADAS PARA EL PROGRESO S.A.S;0.0;COINCIDENCIA EXACTA POR NOMBRE
+51;LOS CAUCHOS;Funcionamiento;Santana - Mocoa - Neiva;Huila;Rivera;LOS CAUCHOS;Los Cauchos;C-47;ALIADAS PARA EL PROGRESO S.A.S;0.0;COINCIDENCIA EXACTA POR NOMBRE
+96;CALAMAR;Funcionamiento;Puerta de Hierro - Palmar de Varela y Carreto - Cruz del Viso;Bolívar;Calamar;CALAMAR;Calamar;C-42;SOCIEDAD CONCESIONARIA VIAL MONTES DE MARIA SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+91;EL CARMEN;Funcionamiento;Puerta de Hierro - Palmar de Varela y Carreto - Cruz del Viso;Bolívar;El Carmen de Bolívar;EL CARMEN;El Carmen;C-42;SOCIEDAD CONCESIONARIA VIAL MONTES DE MARIA SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+136;SOPÓ;Funcionamiento;Perimetral de Oriente de Cundinamarca;Cundinamarca;Sopó;;;;;;SIN COINCIDENCIA EXACTA
+18;LA CABAÑA;Funcionamiento;Perimetral de Oriente de Cundinamarca;Cundinamarca;Guasca;LA CABAÑA;La Cabaña;C-35;PERIMETRAL ORIENTAL DE BOGOTA S.A.S;0.0;COINCIDENCIA EXACTA POR NOMBRE
+12;LOS PATIOS;Funcionamiento;Perimetral de Oriente de Cundinamarca;Bogotá, D.C.;Bogotá, D.C.;;;;;;SIN COINCIDENCIA EXACTA
+30;EL PLACER;Funcionamiento;Rumichaca - Pasto;Nariño;Tangua;EL PLACER;El Placer;C-51;CONCESIONARIA VIAL UNION DEL SUR SAS;3.358;COINCIDENCIA EXACTA POR NOMBRE
+221;ETD 10+850;Suspendido;Rumichaca - Pasto;Nariño;Ipiales;;;;;;SIN COINCIDENCIA EXACTA
+216;EL CONTADERO;Suspendido;Rumichaca - Pasto;Nariño;Contadero;;;;;;SIN COINCIDENCIA EXACTA
+54;FLANDES;Funcionamiento;IP Neiva - Espinal - Girardot.;Tolima;Espinal;FLANDES;Flandes;C-52;AUTOVIA NEIVA GIRARDOT S.A.S;0.0;COINCIDENCIA EXACTA POR NOMBRE
+53;EL PATÁ;Funcionamiento;IP Neiva - Espinal - Girardot.;Huila;Aipe;EL PATÁ;El Patá;C-52;AUTOVIA NEIVA GIRARDOT S.A.S;0.0;COINCIDENCIA EXACTA POR NOMBRE
+52;NEIVA;Funcionamiento;IP Neiva - Espinal - Girardot.;Huila;Neiva;NEIVA;Neiva;C-52;AUTOVIA NEIVA GIRARDOT S.A.S;0.0;COINCIDENCIA EXACTA POR NOMBRE
+84;YUCAO;Funcionamiento;IP - Malla vial del Meta;Meta;Puerto López;YUCAO;Yucao;C-40;CONCESION VIAL DE LOS LLANOS SAS;9.637;COINCIDENCIA EXACTA POR NOMBRE
+59;CASETABLA;Funcionamiento;IP - Malla vial del Meta;Meta;Puerto López;CASETABLA;Casetabla;C-40;CONCESION VIAL DE LOS LLANOS SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+58;LA LIBERTAD;Funcionamiento;IP - Malla vial del Meta;Meta;Villavicencio;LA LIBERTAD;La Libertad;C-40;CONCESION VIAL DE LOS LLANOS SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+56;OCOA;Funcionamiento;IP - Malla vial del Meta;Meta;Acacías;OCOA;Ocoa;C-40;CONCESION VIAL DE LOS LLANOS SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+55;IRACÁ;Funcionamiento;IP - Malla vial del Meta;Meta;Granada;IRACÁ;Iracá;C-40;CONCESION VIAL DE LOS LLANOS SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+21;PIPIRAL;Funcionamiento;IP - Chirajara - Fundadores;Meta;Villavicencio;PIPIRAL;Pipiral;C-41;CONCESIONARIA VIAL ANDINA S.A.S. COVIANDINA SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+20;NARANJAL;Funcionamiento;IP - Chirajara - Fundadores;Cundinamarca;Quetame;NARANJAL;Naranjal;C-41;CONCESIONARIA VIAL ANDINA S.A.S. COVIANDINA SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+10;BOQUERÓN II;Funcionamiento;IP - Chirajara - Fundadores;Cundinamarca;Chipaque;BOQUERÓN II;Boquerón 2;C-41;CONCESIONARIA VIAL ANDINA S.A.S. COVIANDINA SAS;0.057;COINCIDENCIA EXACTA POR NOMBRE
+9;BOQUERÓN I;Funcionamiento;IP - Chirajara - Fundadores;Cundinamarca;Chipaque;BOQUERÓN I;Boquerón 1;C-41;CONCESIONARIA VIAL ANDINA S.A.S. COVIANDINA SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+111;ARMERO;Funcionamiento;APP IP - Cambao - Manizales.;Tolima;Lérida;;;;;;SIN COINCIDENCIA EXACTA
+4;HONDA;Funcionamiento;APP IP - Cambao - Manizales.;Tolima;Honda;HONDA;Honda;C-46;CONCESIONARIA ALTERNATIVAS VIALES SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+1;ALVARADO;Funcionamiento;APP IP - Cambao - Manizales.;Tolima;Alvarado;ALVARADO;Alvarado;C-46;CONCESIONARIA ALTERNATIVAS VIALES SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+126;BRISAS;Funcionamiento;Honda - Puerto Salgar - Girardot;Cundinamarca;Puerto Salgar;BRISAS;Brisas;C-32;CONCESIÓN ALTO MAGDALENA S.A.S;21.557;COINCIDENCIA EXACTA POR NOMBRE
+124;CAMBAO;Funcionamiento;Honda - Puerto Salgar - Girardot;Cundinamarca;San Juan de Río Seco;CAMBAO;Cambao;C-32;CONCESIÓN ALTO MAGDALENA S.A.S;0.031;COINCIDENCIA EXACTA POR NOMBRE
+135;GUATAQUÍ;Funcionamiento;Honda - Puerto Salgar - Girardot;Cundinamarca;Guataquí;GUATAQUÍ;Guataquí;C-32;CONCESIÓN ALTO MAGDALENA S.A.S;0.17;COINCIDENCIA EXACTA POR NOMBRE
+65;LOS ACACIOS;Funcionamiento;Pamplona - Cúcuta;Norte de Santander;Los Patios;LOS ACACIOS;Los Acacios;C-60;CONCESIONARIA SAN SIMÓN S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+144;PAMPLONITA;Funcionamiento;Pamplona - Cúcuta;Norte de Santander;Pamplonita;PAMPLONITA;Pamplonita;C-60;Unión Vial Río Pamplonita S.A.S.;0.119;COINCIDENCIA EXACTA POR NOMBRE
+85;EL PICACHO;Funcionamiento;Bucaramanga - Pamplona;Santander;Piedecuesta;EL PICACHO;El Picacho;C-56;AUTOVIA BUCARAMANGA PAMPLONA S.A.S.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+123;JUAN MINA;Funcionamiento;Cartagena - Barranquilla y Circunvalar de la Prosperidad;Atlántico;Galapa;JUAN MINA;CC Juan Mina;C-33;CONCESIÓN COSTERA - CARTAGENA BARRANQUILLA S.A.S;0.0;COINCIDENCIA EXACTA POR NOMBRE
+103;GALAPA 02;Funcionamiento;Cartagena - Barranquilla y Circunvalar de la Prosperidad;Atlántico;Galapa;GALAPA 02;Galapa (Cartagena - Barranquilla);C-33;CONCESIÓN COSTERA - CARTAGENA BARRANQUILLA S.A.S;0.963;COINCIDENCIA EXACTA POR NOMBRE
+106;PAPIROS;Funcionamiento;Cartagena - Barranquilla y Circunvalar de la Prosperidad;Atlántico;Puerto Colombia;PAPIROS;Papiros;C-33;CONCESIÓN COSTERA - CARTAGENA BARRANQUILLA S.A.S;0.05;COINCIDENCIA EXACTA POR NOMBRE
+104;PUERTO COLOMBIA;Funcionamiento;Cartagena - Barranquilla y Circunvalar de la Prosperidad;Atlántico;Tubará;PUERTO COLOMBIA;Puerto Colombia;C-33;CONCESIÓN COSTERA - CARTAGENA BARRANQUILLA S.A.S;0.045;COINCIDENCIA EXACTA POR NOMBRE
+101;MARAHUACO;Funcionamiento;Cartagena - Barranquilla y Circunvalar de la Prosperidad;Bolívar;Cartagena;MARAHUACO;Marahuaco;C-33;CONCESIÓN COSTERA - CARTAGENA BARRANQUILLA S.A.S;0.035;COINCIDENCIA EXACTA POR NOMBRE
+115;LA LIZAMA;Funcionamiento;Bucaramanga - Barrancabermeja - Yondó;Santander;Barrancabermeja;;;;;;SIN COINCIDENCIA EXACTA
+117;ZARAGOZA;Funcionamiento;APP - Conexión Norte.;Antioquia;Zaragoza;;;;;;SIN COINCIDENCIA EXACTA
+27;PUERTO BERRÍO;Funcionamiento;APP Autopista al Río Magdalena 2.;Antioquia;Puerto Berrío;PUERTO BERRÍO;Puerto Berrío;C-37;Autopista Río Magdalena S.A.S Grupo OHL;0.0;COINCIDENCIA EXACTA POR NOMBRE
+171;CIRILO;Suspendido;Autopista al Mar 2;Antioquia;Turbo;CIRILO;CIRILO;C-54;AUTOPISTAS URABA SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+185;ABURRÁ;Funcionamiento;Autopista al Mar 1;Antioquia;Medellín;ABURRÁ;Aburrá;C-49;;1.82;COINCIDENCIA EXACTA POR NOMBRE
+128;IRRA;Funcionamiento;Autopista Conexión Pacífico 3;Caldas;Neira;;;;;;SIN COINCIDENCIA EXACTA
+79;ACAPULCO;Funcionamiento;Autopista Conexión Pacífico 3;Caldas;Belalcázar;ACAPULCO;Acapulco;C-34;CONCESIÓN PACIFICO TRES S.A.S;0.0;COINCIDENCIA EXACTA POR NOMBRE
+36;SUPIA;Funcionamiento;Autopista Conexión Pacífico 3;Antioquia;Caramanta;SUPIA;Supía;C-34;CONCESIÓN PACIFICO TRES S.A.S;16.889;COINCIDENCIA EXACTA POR NOMBRE
+127;GUAICO;Funcionamiento;Autopista Conexión Pacífico 3;Caldas;Risaralda;;;;;;SIN COINCIDENCIA EXACTA
+37;LA PINTADA;Funcionamiento;Autopista Conexión Pacífico 2;Antioquia;Jericó;LA PINTADA;La Pintada;C-30;CONCESIÓN LA PINTADA S.A.S;9.026;COINCIDENCIA EXACTA POR NOMBRE
+38;PRIMAVERA;Funcionamiento;Autopista Conexión Pacífico 2;Antioquia;Santa Bárbara;PRIMAVERA;Primavera;C-30;CONCESIÓN LA PINTADA S.A.S;0.0;COINCIDENCIA EXACTA POR NOMBRE
+220;ANCÓN SUR;Suspendido;Autopista Conexión Pacífico 1;Antioquia;Caldas;;;;;;SIN COINCIDENCIA EXACTA
+39;AMAGÁ;Funcionamiento;Autopista Conexión Pacífico 1;Antioquia;Caldas;AMAGÁ;Amagá;C-31;Concesionaria Vial del Pacífico S.A.S - COVIPACÍFICO S.A.S;0.0;COINCIDENCIA EXACTA POR NOMBRE
+90;SAN ONOFRE;Funcionamiento;IP - Antioquia - Bolívar;Sucre;San Onofre;SAN ONOFRE;San Onofre;C-53;Concesión Ruta al Mar SAS CORUMA SAS;1.181;COINCIDENCIA EXACTA POR NOMBRE
+50;CAIMANERA;Funcionamiento;IP - Antioquia - Bolívar;Sucre;Coveñas;CAIMANERA;Caimanera;C-53;Concesión Ruta al Mar SAS CORUMA SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+49;MATA DE CAÑA;Funcionamiento;IP - Antioquia - Bolívar;Córdoba;Lorica;MATA DE CAÑA;Mata de Caña;C-53;Concesión Ruta al Mar SAS CORUMA SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+139;SAN CARLOS;Funcionamiento;IP - Antioquia - Bolívar;Córdoba;San Carlos;SAN CARLOS;San Carlos;C-53;Concesión Ruta al Mar SAS CORUMA SAS;0.3;COINCIDENCIA EXACTA POR NOMBRE
+46;CEDROS;Funcionamiento;IP - Antioquia - Bolívar;Córdoba;Montería;CEDROS;Cedros;C-53;Concesión Ruta al Mar SAS CORUMA SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+45;PURGATORIO;Funcionamiento;IP - Antioquia - Bolívar;Córdoba;Montería;PURGATORIO;Purgatorio;C-53;Concesión Ruta al Mar SAS CORUMA SAS;0.0;COINCIDENCIA EXACTA POR NOMBRE
+44;MANGUITOS;Funcionamiento;IP - Antioquia - Bolívar;Córdoba;Planeta Rica;MANGUITOS;Manguitos;C-53;Concesión Ruta al Mar SAS CORUMA SAS;0.059;COINCIDENCIA EXACTA POR NOMBRE
+28;LA APARTADA;Funcionamiento;IP - Antioquia - Bolívar;Córdoba;La Apartada;LA APARTADA;La Apartada;C-53;Concesión Ruta al Mar SAS CORUMA SAS;0.122;COINCIDENCIA EXACTA POR NOMBRE
+19;UNISABANA;Funcionamiento;IP - Accesos Norte a Bogotá;Cundinamarca;Chía;UNISABANA;Unisabana;C-59;ACCESOS NORTE DE BOGOTÁ S.A.S.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+16;ANDES;Funcionamiento;IP - Accesos Norte a Bogotá;Cundinamarca;Chía;ANDES;Andes;C-59;ACCESOS NORTE DE BOGOTÁ S.A.S.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+17;FUSCA;Funcionamiento;IP - Accesos Norte a Bogotá;Cundinamarca;Chía;FUSCA;Fusca;C-59;ACCESOS NORTE DE BOGOTÁ S.A.S.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+215;ARROYO DE PIEDRA;Suspendido;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Atlántico;Repelón;;;;;;SIN COINCIDENCIA EXACTA
+175;NIQUÍA;Suspendido;IP - Vías del Nus;Antioquia;Bello;;;;;;SIN COINCIDENCIA EXACTA
+166;MORRISON;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Cesar;Río de Oro;;;;;;SIN COINCIDENCIA EXACTA
+162;AGUAS NEGRAS;Funcionamiento;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;Santander;Puerto Parra;;;;;;SIN COINCIDENCIA EXACTA
+161;ZAMBITO;Funcionamiento;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;Santander;Cimitarra;;;;;;SIN COINCIDENCIA EXACTA
+153;PAILITAS;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Cesar;Pailitas;;;;;;SIN COINCIDENCIA EXACTA
+152;LA GÓMEZ;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Santander;Sabana de Torres;;;;;;SIN COINCIDENCIA EXACTA
+94;TURBACO;Suspendido;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Bolívar;Turbaco;TURBACO;Turbaco;C-21;AUTOPISTAS DEL SOL S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+122;GALAPA;Funcionamiento;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Atlántico;Baranoa;;;;;;SIN COINCIDENCIA EXACTA
+92;GAMBOTE;Funcionamiento;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Bolívar;Arjona;GAMBOTE;Gambote;C-21;AUTOPISTAS DEL SOL S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+102;BAYUNCA;Funcionamiento;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Bolívar;Clemencia;BAYUNCA;Bayunca;C-21;AUTOPISTAS DEL SOL S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+105;SABANAGRANDE;Funcionamiento;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Atlántico;Sabanagrande;SABANAGRANDE;Sabanagrande;C-21;AUTOPISTAS DEL SOL S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+93;PASACABALLOS;Funcionamiento;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Bolívar;Turbaná;PASACABALLOS;Pasacaballos;C-21;AUTOPISTAS DEL SOL S.A.;0.047;COINCIDENCIA EXACTA POR NOMBRE
+71;PASO LA TORRE;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Yumbo;;;;;;SIN COINCIDENCIA EXACTA
+68;VILLA RICA;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Cauca;Villa Rica;;;;;;SIN COINCIDENCIA EXACTA
+70;CENCAR;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;;;;;;SIN COINCIDENCIA EXACTA
+73;ROZO;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;;;;;;SIN COINCIDENCIA EXACTA
+75;CERRITO;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Ginebra;;;;;;SIN COINCIDENCIA EXACTA
+74;MEDIACANOA;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Yotoco;;;;;;SIN COINCIDENCIA EXACTA
+72;CIAT;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;;;;;;SIN COINCIDENCIA EXACTA
+69;ESTAMBUL;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;;;;;;SIN COINCIDENCIA EXACTA
+48;LOS GARZONES 1;Funcionamiento;Córdoba - Sucre;Córdoba;Cereté;LOS GARZONES 1;Los Garzones 1;C-19;AUTOPISTAS DE LA SABANA S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+89;LAS FLORES;Funcionamiento;Córdoba - Sucre;Sucre;Morroa;LAS FLORES;Las Flores;C-19;AUTOPISTAS DE LA SABANA S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+88;LA ESPERANZA;Funcionamiento;Córdoba - Sucre;Sucre;Tolú Viejo;;;;;;SIN COINCIDENCIA EXACTA
+66;LA LOMA;Funcionamiento;Ruta del Sol - Sector 3;Cesar;El Paso;LA LOMA;La Loma;C-25;CONCESIONARIA YUMA S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+99;EL COPEY;Funcionamiento;Ruta del Sol - Sector 3;Cesar;El Copey;EL COPEY;El Copey;C-25;CONCESIONARIA YUMA S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+107;TUCURINCA;Funcionamiento;Ruta del Sol - Sector 3;Magdalena;Aracataca;TUCURINCA;Tucurinca;C-25;CONCESIONARIA YUMA S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+100;VALENCIA;Funcionamiento;Ruta del Sol - Sector 3;Cesar;Valledupar;VALENCIA;Valencia;C-25;CONCESIONARIA YUMA S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+98;EL DIFÍCIL;Funcionamiento;Ruta del Sol - Sector 3;Magdalena;Nueva Granada;EL DIFÍCIL;El Difícil;C-25;CONCESIONARIA YUMA S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+95;PUENTE PLATO;Funcionamiento;Ruta del Sol - Sector 3;Magdalena;Plato;PUENTE PLATO;Puente Plato;C-25;CONCESIONARIA YUMA S.A.;0.0;COINCIDENCIA EXACTA POR NOMBRE
+31;LOBOGUERRERO;Funcionamiento;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;Valle del Cauca;Dagua;;;;;;SIN COINCIDENCIA EXACTA

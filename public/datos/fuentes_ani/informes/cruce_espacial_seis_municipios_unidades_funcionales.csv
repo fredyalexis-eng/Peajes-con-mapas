@@ -1,0 +1,13 @@
+﻿DIVIPOLA;Municipio;ID_MT;CODIGOUF;Proyecto_UF;Tramo_UF;Estado_UF;Tipo_geometria_UF;Tipo_interseccion;Longitud_interseccion_km;Area_interseccion_m2
+41349;Hobo;23;UF2;Santana - Mocoa - Neiva;UF 2 Campoalegre - Gigante;AC;MultiLineString;MultiLineString;23.2028;0.0
+05604;Remedios;8;UF1;Autopista al Río Magdalena 2;UF 1 Remedios  -  Vegachí;AC;MultiLineString;MultiLineString;40.8222;0.0
+05604;Remedios;9;UF1;Autopista Conexión Norte;UF 1 Remedios - Zaragoza;AC;MultiLineString;MultiLineString;28.2086;0.0
+05736;Segovia;9;UF1;Autopista Conexión Norte;UF 1 Remedios - Zaragoza;AC;MultiLineString;MultiLineString;39.3047;0.0
+05480;Mutatá;7;UF4;Autopista al Mar 2;Dabeiba-Mutata;AC;LineString;LineString;9.3774;0.0
+05480;Mutatá;7;UF5;Autopista al Mar 2;Mutatá - El Tigre;AC;LineString;LineString;34.7358;0.0
+05234;Dabeiba;7;UF3;Autopista al Mar 2;Túnel de Fuemia;AC;LineString;LineString;2.2294;0.0
+05234;Dabeiba;7;UF2;Autopista al Mar 2;Variante de Fuemia (Uramita - Dabeiba);AC;MultiLineString;MultiLineString;13.7273;0.0
+05234;Dabeiba;7;UF4;Autopista al Mar 2;Dabeiba-Mutata;AC;LineString;LineString;36.7031;0.0
+05890;Yolombó;28;UF3;IP - Vías del Nus;UF 3 Túnel de la Quiebra;AC;MultiLineString;MultiLineString;2.7914;0.0
+05890;Yolombó;28;UF2;IP - Vías del Nus;UF 2 Porcesito -Santiago;AC;MultiLineString;MultiLineString;1.2096;0.0
+05890;Yolombó;8;UF2;Autopista al Río Magdalena 2;UF 2 Vegachí - Alto de Dolores;AC;MultiLineString;MultiLineString;8.664;0.0

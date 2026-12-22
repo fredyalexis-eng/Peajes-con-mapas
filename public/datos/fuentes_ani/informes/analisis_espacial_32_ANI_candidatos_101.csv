@@ -1,0 +1,161 @@
+﻿IdPea_ANI;Nombre_ANI;Estado_ANI;Proyecto_ANI;Departamento;Municipio;Nombre_101;Label_101;COD_PR_IRE;Concesion;Concesionario;Distancia_km;Similitud_nombre_pct
+176;PANDEQUESO;Funcionamiento;IP - Vías del Nus;Antioquia;Don Matías;GUARNE;Guarne;C-10;Desarrollo Vial del Oriente de Medellín – DEVIMED;DEVIMED S.A.;22.523;37.5
+176;PANDEQUESO;Funcionamiento;IP - Vías del Nus;Antioquia;Don Matías;CISNEROS;CISNEROS;C-55;IP – Vías del Nus;Concesión Vías del NUS - VINUS S.A.S.;34.188;33.3
+176;PANDEQUESO;Funcionamiento;IP - Vías del Nus;Antioquia;Don Matías;ABURRÁ;Aburrá;C-49;Autopistas al Mar 1;;36.413;25.0
+176;PANDEQUESO;Funcionamiento;IP - Vías del Nus;Antioquia;Don Matías;LAS PALMAS;Las Palmas;C-10;Desarrollo Vial del Oriente de Medellín – DEVIMED;DEVIMED S.A.;40.122;30.0
+176;PANDEQUESO;Funcionamiento;IP - Vías del Nus;Antioquia;Don Matías;AMAGÁ;Amagá;C-31;Autopista Conexión Pacífico 1;Concesionaria Vial del Pacífico S.A.S - COVIPACÍFICO S.A.S;57.13;13.3
+178;TRAPICHE;Funcionamiento;IP - Vías del Nus;Antioquia;Girardota;GUARNE;Guarne;C-10;Desarrollo Vial del Oriente de Medellín – DEVIMED;DEVIMED S.A.;12.111;28.6
+178;TRAPICHE;Funcionamiento;IP - Vías del Nus;Antioquia;Girardota;ABURRÁ;Aburrá;C-49;Autopistas al Mar 1;;26.566;28.6
+178;TRAPICHE;Funcionamiento;IP - Vías del Nus;Antioquia;Girardota;LAS PALMAS;Las Palmas;C-10;Desarrollo Vial del Oriente de Medellín – DEVIMED;DEVIMED S.A.;29.742;22.2
+178;TRAPICHE;Funcionamiento;IP - Vías del Nus;Antioquia;Girardota;CISNEROS;CISNEROS;C-55;IP – Vías del Nus;Concesión Vías del NUS - VINUS S.A.S.;42.399;12.5
+178;TRAPICHE;Funcionamiento;IP - Vías del Nus;Antioquia;Girardota;AMAGÁ;Amagá;C-31;Autopista Conexión Pacífico 1;Concesionaria Vial del Pacífico S.A.S - COVIPACÍFICO S.A.S;46.549;15.4
+173;CABILDO;Funcionamiento;IP - Vías del Nus;Antioquia;Girardota;GUARNE;Guarne;C-10;Desarrollo Vial del Oriente de Medellín – DEVIMED;DEVIMED S.A.;12.649;15.4
+173;CABILDO;Funcionamiento;IP - Vías del Nus;Antioquia;Girardota;ABURRÁ;Aburrá;C-49;Autopistas al Mar 1;;27.262;30.8
+173;CABILDO;Funcionamiento;IP - Vías del Nus;Antioquia;Girardota;LAS PALMAS;Las Palmas;C-10;Desarrollo Vial del Oriente de Medellín – DEVIMED;DEVIMED S.A.;29.743;23.5
+173;CABILDO;Funcionamiento;IP - Vías del Nus;Antioquia;Girardota;CISNEROS;CISNEROS;C-55;IP – Vías del Nus;Concesión Vías del NUS - VINUS S.A.S.;41.594;40.0
+173;CABILDO;Funcionamiento;IP - Vías del Nus;Antioquia;Girardota;AMAGÁ;Amagá;C-31;Autopista Conexión Pacífico 1;Concesionaria Vial del Pacífico S.A.S - COVIPACÍFICO S.A.S;46.76;16.7
+110;COCORA;Funcionamiento;IP Girardot - Cajamarca.;Tolima;Ibagué;GUALANDAY;Gualanday;C-39;IP – GICA;APP GICA S.A;28.608;13.3
+110;COCORA;Funcionamiento;IP Girardot - Cajamarca.;Tolima;Ibagué;ALVARADO;Alvarado;C-46;IP - Cambao – Manizales;CONCESIONARIA ALTERNATIVAS VIALES SAS;34.488;28.6
+110;COCORA;Funcionamiento;IP Girardot - Cajamarca.;Tolima;Ibagué;CIRCASIA;Circasia;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;48.188;42.9
+110;COCORA;Funcionamiento;IP Girardot - Cajamarca.;Tolima;Ibagué;CHICORAL;Chicoral;C-39;IP – GICA;APP GICA S.A;48.309;71.4
+110;COCORA;Funcionamiento;IP Girardot - Cajamarca.;Tolima;Ibagué;FLANDES;Flandes;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;52.71;15.4
+136;SOPÓ;Funcionamiento;Perimetral de Oriente de Cundinamarca;Cundinamarca;Sopó;SOPO-SALITRE;Sopó - Salitre;C-35;Perimetral de Oriente de Cundinamarca;PERIMETRAL ORIENTAL DE BOGOTA S.A.S;0.223;50.0
+136;SOPÓ;Funcionamiento;Perimetral de Oriente de Cundinamarca;Cundinamarca;Sopó;LA CABAÑA;La Cabaña;C-35;Perimetral de Oriente de Cundinamarca;PERIMETRAL ORIENTAL DE BOGOTA S.A.S;3.732;0.0
+136;SOPÓ;Funcionamiento;Perimetral de Oriente de Cundinamarca;Cundinamarca;Sopó;FUSCA;Fusca;C-59;IP – Accesos Norte a Bogotá;ACCESOS NORTE DE BOGOTÁ S.A.S.;10.311;22.2
+136;SOPÓ;Funcionamiento;Perimetral de Oriente de Cundinamarca;Cundinamarca;Sopó;UNISABANA;Unisabana;C-59;IP – Accesos Norte a Bogotá;ACCESOS NORTE DE BOGOTÁ S.A.S.;10.678;15.4
+136;SOPÓ;Funcionamiento;Perimetral de Oriente de Cundinamarca;Cundinamarca;Sopó;ANDES;Andes;C-59;IP – Accesos Norte a Bogotá;ACCESOS NORTE DE BOGOTÁ S.A.S.;10.825;22.2
+12;LOS PATIOS;Funcionamiento;Perimetral de Oriente de Cundinamarca;Bogotá, D.C.;Bogotá, D.C.;PATIOS;Patios;C-35;Perimetral de Oriente de Cundinamarca;PERIMETRAL ORIENTAL DE BOGOTA S.A.S;0.04;75.0
+12;LOS PATIOS;Funcionamiento;Perimetral de Oriente de Cundinamarca;Bogotá, D.C.;Bogotá, D.C.;LA CABAÑA;La Cabaña;C-35;Perimetral de Oriente de Cundinamarca;PERIMETRAL ORIENTAL DE BOGOTA S.A.S;17.768;31.6
+12;LOS PATIOS;Funcionamiento;Perimetral de Oriente de Cundinamarca;Bogotá, D.C.;Bogotá, D.C.;ANDES;Andes;C-59;IP – Accesos Norte a Bogotá;ACCESOS NORTE DE BOGOTÁ S.A.S.;18.695;13.3
+12;LOS PATIOS;Funcionamiento;Perimetral de Oriente de Cundinamarca;Bogotá, D.C.;Bogotá, D.C.;RÍO BOGOTÁ;Río Bogotá;C-08;Bogotá (Fontibón) – Faca – Los Alpes;CONCESIONES CCFC S.A.;19.111;20.0
+12;LOS PATIOS;Funcionamiento;Perimetral de Oriente de Cundinamarca;Bogotá, D.C.;Bogotá, D.C.;FUSCA;Fusca;C-59;IP – Accesos Norte a Bogotá;ACCESOS NORTE DE BOGOTÁ S.A.S.;19.232;26.7
+221;ETD 10+850;Suspendido;Rumichaca - Pasto;Nariño;Ipiales;EL PLACER;El Placer;C-51;Rumichaca – Pasto;CONCESIONARIA VIAL UNION DEL SUR SAS;33.174;21.1
+221;ETD 10+850;Suspendido;Rumichaca - Pasto;Nariño;Ipiales;ALTAMIRA;Altamira;C-47;Santana - Mocoa - Neiva;ALIADAS PARA EL PROGRESO S.A.S;254.289;11.1
+221;ETD 10+850;Suspendido;Rumichaca - Pasto;Nariño;Ipiales;LOS CAUCHOS;Los Cauchos;C-47;Santana - Mocoa - Neiva;ALIADAS PARA EL PROGRESO S.A.S;332.977;9.5
+221;ETD 10+850;Suspendido;Rumichaca - Pasto;Nariño;Ipiales;NEIVA;Neiva;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;346.751;13.3
+221;ETD 10+850;Suspendido;Rumichaca - Pasto;Nariño;Ipiales;EL PATÁ;El Patá;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;387.591;23.5
+216;EL CONTADERO;Suspendido;Rumichaca - Pasto;Nariño;Contadero;EL PLACER;El Placer;C-51;Rumichaca – Pasto;CONCESIONARIA VIAL UNION DEL SUR SAS;20.687;57.1
+216;EL CONTADERO;Suspendido;Rumichaca - Pasto;Nariño;Contadero;ALTAMIRA;Altamira;C-47;Santana - Mocoa - Neiva;ALIADAS PARA EL PROGRESO S.A.S;242.224;40.0
+216;EL CONTADERO;Suspendido;Rumichaca - Pasto;Nariño;Contadero;LOS CAUCHOS;Los Cauchos;C-47;Santana - Mocoa - Neiva;ALIADAS PARA EL PROGRESO S.A.S;320.623;34.8
+216;EL CONTADERO;Suspendido;Rumichaca - Pasto;Nariño;Contadero;NEIVA;Neiva;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;334.309;23.5
+216;EL CONTADERO;Suspendido;Rumichaca - Pasto;Nariño;Contadero;EL PATÁ;El Patá;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;375.076;52.6
+111;ARMERO;Funcionamiento;APP IP - Cambao - Manizales.;Tolima;Lérida;CAMBAO;Cambao;C-32;Honda – Puerto Salgar – Girardot;CONCESIÓN ALTO MAGDALENA S.A.S;21.671;50.0
+111;ARMERO;Funcionamiento;APP IP - Cambao - Manizales.;Tolima;Lérida;HONDA;Honda;C-46;IP - Cambao – Manizales;CONCESIONARIA ALTERNATIVAS VIALES SAS;28.987;18.2
+111;ARMERO;Funcionamiento;APP IP - Cambao - Manizales.;Tolima;Lérida;BRISAS;Brisas;C-32;Honda – Puerto Salgar – Girardot;CONCESIÓN ALTO MAGDALENA S.A.S;41.925;16.7
+111;ARMERO;Funcionamiento;APP IP - Cambao - Manizales.;Tolima;Lérida;GUATAQUÍ;Guataquí;C-32;Honda – Puerto Salgar – Girardot;CONCESIÓN ALTO MAGDALENA S.A.S;45.591;14.3
+111;ARMERO;Funcionamiento;APP IP - Cambao - Manizales.;Tolima;Lérida;ALVARADO;Alvarado;C-46;IP - Cambao – Manizales;CONCESIONARIA ALTERNATIVAS VIALES SAS;50.846;42.9
+115;LA LIZAMA;Funcionamiento;Bucaramanga - Barrancabermeja - Yondó;Santander;Barrancabermeja;RIO SOGAMOSO;Río Sogamoso;C-50;Bucaramanga - Barranca - Yondó;CONCESIONARIA RUTA DEL CACAO S.A.S.;30.791;28.6
+115;LA LIZAMA;Funcionamiento;Bucaramanga - Barrancabermeja - Yondó;Santander;Barrancabermeja;EL PICACHO;El Picacho;C-56;Bucaramanga – Pamplona;AUTOVIA BUCARAMANGA PAMPLONA S.A.S.;82.627;21.1
+115;LA LIZAMA;Funcionamiento;Bucaramanga - Barrancabermeja - Yondó;Santander;Barrancabermeja;PUERTO BERRÍO;Puerto Berrío;C-37;Autopista al Río Magdalena;Autopista Río Magdalena S.A.S Grupo OHL;108.405;18.2
+115;LA LIZAMA;Funcionamiento;Bucaramanga - Barrancabermeja - Yondó;Santander;Barrancabermeja;PAMPLONITA;Pamplonita;C-60;Pamplona – Cúcuta;Unión Vial Río Pamplonita S.A.S.;126.857;31.6
+115;LA LIZAMA;Funcionamiento;Bucaramanga - Barrancabermeja - Yondó;Santander;Barrancabermeja;LOS ACACIOS;Los Acacios;C-60;Área Metropolitana de Cúcuta;CONCESIONARIA SAN SIMÓN S.A.;144.918;30.0
+117;ZARAGOZA;Funcionamiento;APP - Conexión Norte.;Antioquia;Zaragoza;LA APARTADA;La Apartada;C-53;IP – Antioquia – Bolívar;Concesión Ruta al Mar SAS CORUMA SAS;62.998;42.1
+117;ZARAGOZA;Funcionamiento;APP - Conexión Norte.;Antioquia;Zaragoza;MANGUITOS;Manguitos;C-53;IP – Antioquia – Bolívar;Concesión Ruta al Mar SAS CORUMA SAS;102.01;35.3
+117;ZARAGOZA;Funcionamiento;APP - Conexión Norte.;Antioquia;Zaragoza;CISNEROS;CISNEROS;C-55;IP – Vías del Nus;Concesión Vías del NUS - VINUS S.A.S.;123.584;25.0
+117;ZARAGOZA;Funcionamiento;APP - Conexión Norte.;Antioquia;Zaragoza;PUERTO BERRÍO;Puerto Berrío;C-37;Autopista al Río Magdalena;Autopista Río Magdalena S.A.S Grupo OHL;133.632;19.0
+117;ZARAGOZA;Funcionamiento;APP - Conexión Norte.;Antioquia;Zaragoza;PURGATORIO;Purgatorio;C-53;IP – Antioquia – Bolívar;Concesión Ruta al Mar SAS CORUMA SAS;146.462;33.3
+128;IRRA;Funcionamiento;Autopista Conexión Pacífico 3;Caldas;Neira;SUPIA;Supía;C-34;Autopista Conexión Pacífico 3;CONCESIÓN PACIFICO TRES S.A.S;16.183;44.4
+128;IRRA;Funcionamiento;Autopista Conexión Pacífico 3;Caldas;Neira;SAN BERNARDO;San Bernardo;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;23.892;25.0
+128;IRRA;Funcionamiento;Autopista Conexión Pacífico 3;Caldas;Neira;SANTÁGUEDA;Santagueda;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;24.137;14.3
+128;IRRA;Funcionamiento;Autopista Conexión Pacífico 3;Caldas;Neira;PAVAS;Pavas;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;26.797;22.2
+128;IRRA;Funcionamiento;Autopista Conexión Pacífico 3;Caldas;Neira;TARAPACÁ II;Tarapacá 2;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;34.515;26.7
+127;GUAICO;Funcionamiento;Autopista Conexión Pacífico 3;Caldas;Risaralda;ACAPULCO;Acapulco;C-34;Autopista Conexión Pacífico 3;CONCESIÓN PACIFICO TRES S.A.S;16.138;42.9
+127;GUAICO;Funcionamiento;Autopista Conexión Pacífico 3;Caldas;Risaralda;SANTÁGUEDA;Santagueda;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;18.98;37.5
+127;GUAICO;Funcionamiento;Autopista Conexión Pacífico 3;Caldas;Risaralda;SAN BERNARDO;San Bernardo;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;19.301;22.2
+127;GUAICO;Funcionamiento;Autopista Conexión Pacífico 3;Caldas;Risaralda;PAVAS;Pavas;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;21.058;18.2
+127;GUAICO;Funcionamiento;Autopista Conexión Pacífico 3;Caldas;Risaralda;TARAPACÁ II;Tarapacá 2;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;23.395;23.5
+220;ANCÓN SUR;Suspendido;Autopista Conexión Pacífico 1;Antioquia;Caldas;AMAGÁ;Amagá;C-31;Autopista Conexión Pacífico 1;Concesionaria Vial del Pacífico S.A.S - COVIPACÍFICO S.A.S;5.586;14.3
+220;ANCÓN SUR;Suspendido;Autopista Conexión Pacífico 1;Antioquia;Caldas;LAS PALMAS;Las Palmas;C-10;Desarrollo Vial del Oriente de Medellín – DEVIMED;DEVIMED S.A.;13.31;31.6
+220;ANCÓN SUR;Suspendido;Autopista Conexión Pacífico 1;Antioquia;Caldas;PRIMAVERA;Primavera;C-30;Autopista Conexión Pacífico 2;CONCESIÓN LA PINTADA S.A.S;14.355;22.2
+220;ANCÓN SUR;Suspendido;Autopista Conexión Pacífico 1;Antioquia;Caldas;ABURRÁ;Aburrá;C-49;Autopistas al Mar 1;;21.032;40.0
+220;ANCÓN SUR;Suspendido;Autopista Conexión Pacífico 1;Antioquia;Caldas;GUARNE;Guarne;C-10;Desarrollo Vial del Oriente de Medellín – DEVIMED;DEVIMED S.A.;29.501;26.7
+215;ARROYO DE PIEDRA;Suspendido;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Atlántico;Repelón;GALAPA 01;Galapa (Ruta Caribe);C-21;Ruta Caribe;AUTOPISTAS DEL SOL S.A.;27.529;16.0
+215;ARROYO DE PIEDRA;Suspendido;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Atlántico;Repelón;BAYUNCA;Bayunca;C-21;Ruta Caribe;AUTOPISTAS DEL SOL S.A.;34.56;26.1
+215;ARROYO DE PIEDRA;Suspendido;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Atlántico;Repelón;GALAPA 02;Galapa (Cartagena - Barranquilla);C-33;Cartagena – Barranquilla – “Circunvalar de la Prosperidad”;CONCESIÓN COSTERA - CARTAGENA BARRANQUILLA S.A.S;35.994;16.0
+215;ARROYO DE PIEDRA;Suspendido;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Atlántico;Repelón;JUAN MINA;CC Juan Mina;C-33;Cartagena – Barranquilla – “Circunvalar de la Prosperidad”;CONCESIÓN COSTERA - CARTAGENA BARRANQUILLA S.A.S;36.301;32.0
+215;ARROYO DE PIEDRA;Suspendido;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Atlántico;Repelón;PUERTO COLOMBIA;Puerto Colombia;C-33;Cartagena – Barranquilla – “Circunvalar de la Prosperidad”;CONCESIÓN COSTERA - CARTAGENA BARRANQUILLA S.A.S;37.26;32.3
+175;NIQUÍA;Suspendido;IP - Vías del Nus;Antioquia;Bello;GUARNE;Guarne;C-10;Desarrollo Vial del Oriente de Medellín – DEVIMED;DEVIMED S.A.;2.265;16.7
+175;NIQUÍA;Suspendido;IP - Vías del Nus;Antioquia;Bello;ABURRÁ;Aburrá;C-49;Autopistas al Mar 1;;14.578;33.3
+175;NIQUÍA;Suspendido;IP - Vías del Nus;Antioquia;Bello;LAS PALMAS;Las Palmas;C-10;Desarrollo Vial del Oriente de Medellín – DEVIMED;DEVIMED S.A.;21.63;12.5
+175;NIQUÍA;Suspendido;IP - Vías del Nus;Antioquia;Bello;AMAGÁ;Amagá;C-31;Autopista Conexión Pacífico 1;Concesionaria Vial del Pacífico S.A.S - COVIPACÍFICO S.A.S;36.279;18.2
+175;NIQUÍA;Suspendido;IP - Vías del Nus;Antioquia;Bello;PRIMAVERA;Primavera;C-30;Autopista Conexión Pacífico 2;CONCESIÓN LA PINTADA S.A.S;42.502;26.7
+166;MORRISON;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Cesar;Río de Oro;RIO SOGAMOSO;Río Sogamoso;C-50;Bucaramanga - Barranca - Yondó;CONCESIONARIA RUTA DEL CACAO S.A.S.;109.11;40.0
+166;MORRISON;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Cesar;Río de Oro;LOS ACACIOS;Los Acacios;C-60;Área Metropolitana de Cúcuta;CONCESIONARIA SAN SIMÓN S.A.;116.444;31.6
+166;MORRISON;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Cesar;Río de Oro;LA PARADA;La Parada;C-20;Área Metropolitana de Cúcuta;CONCESIONARIA SAN SIMÓN S.A.;121.074;11.8
+166;MORRISON;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Cesar;Río de Oro;EL ESCOBAL;El Escobal;C-20;Área Metropolitana de Cúcuta;CONCESIONARIA SAN SIMÓN S.A.;121.772;11.1
+166;MORRISON;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Cesar;Río de Oro;EL PICACHO;El Picacho;C-56;Bucaramanga – Pamplona;AUTOVIA BUCARAMANGA PAMPLONA S.A.S.;127.376;11.1
+162;AGUAS NEGRAS;Funcionamiento;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;Santander;Puerto Parra;PUERTO BERRÍO;Puerto Berrío;C-37;Autopista al Río Magdalena;Autopista Río Magdalena S.A.S Grupo OHL;62.849;32.0
+162;AGUAS NEGRAS;Funcionamiento;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;Santander;Puerto Parra;RIO SOGAMOSO;Río Sogamoso;C-50;Bucaramanga - Barranca - Yondó;CONCESIONARIA RUTA DEL CACAO S.A.S.;77.195;16.7
+162;AGUAS NEGRAS;Funcionamiento;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;Santander;Puerto Parra;EL PICACHO;El Picacho;C-56;Bucaramanga – Pamplona;AUTOVIA BUCARAMANGA PAMPLONA S.A.S.;120.142;9.1
+162;AGUAS NEGRAS;Funcionamiento;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;Santander;Puerto Parra;CISNEROS;CISNEROS;C-55;IP – Vías del Nus;Concesión Vías del NUS - VINUS S.A.S.;124.562;50.0
+162;AGUAS NEGRAS;Funcionamiento;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;Santander;Puerto Parra;TUTA;Tuta;C-14;Briceño – Tunja – Sogamoso;CSS CONSTRUCTORES S.A;132.786;12.5
+161;ZAMBITO;Funcionamiento;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;Santander;Cimitarra;PUERTO BERRÍO;Puerto Berrío;C-37;Autopista al Río Magdalena;Autopista Río Magdalena S.A.S Grupo OHL;22.985;20.0
+161;ZAMBITO;Funcionamiento;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;Santander;Cimitarra;CISNEROS;CISNEROS;C-55;IP – Vías del Nus;Concesión Vías del NUS - VINUS S.A.S.;73.361;26.7
+161;ZAMBITO;Funcionamiento;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;Santander;Cimitarra;EL KORÁN;El Korán;C-23;Ruta del Sol – Sector 1;CONSORCIO VIAL HELIOS;90.355;13.3
+161;ZAMBITO;Funcionamiento;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;Santander;Cimitarra;BRISAS;Brisas;C-32;Honda – Puerto Salgar – Girardot;CONCESIÓN ALTO MAGDALENA S.A.S;115.573;15.4
+161;ZAMBITO;Funcionamiento;Troncal del Magdalena Puerto Salgar - Barrancabermeja C1.;Santander;Cimitarra;GUARNE;Guarne;C-10;Desarrollo Vial del Oriente de Medellín – DEVIMED;DEVIMED S.A.;117.05;15.4
+153;PAILITAS;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Cesar;Pailitas;LA LOMA;La Loma;C-25;Ruta del Sol – Sector 3;CONCESIONARIA YUMA S.A.;87.374;40.0
+153;PAILITAS;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Cesar;Pailitas;EL DIFÍCIL;El Difícil;C-25;Ruta del Sol – Sector 3;CONCESIONARIA YUMA S.A.;127.045;22.2
+153;PAILITAS;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Cesar;Pailitas;EL COPEY;El Copey;C-25;Ruta del Sol – Sector 3;CONCESIONARIA YUMA S.A.;137.138;12.5
+153;PAILITAS;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Cesar;Pailitas;VALENCIA;Valencia;C-25;Ruta del Sol – Sector 3;CONCESIONARIA YUMA S.A.;158.62;37.5
+153;PAILITAS;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Cesar;Pailitas;PUENTE PLATO;Puente Plato;C-25;Ruta del Sol – Sector 3;CONCESIONARIA YUMA S.A.;162.845;30.0
+152;LA GÓMEZ;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Santander;Sabana de Torres;RIO SOGAMOSO;Río Sogamoso;C-50;Bucaramanga - Barranca - Yondó;CONCESIONARIA RUTA DEL CACAO S.A.S.;33.143;20.0
+152;LA GÓMEZ;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Santander;Sabana de Torres;EL PICACHO;El Picacho;C-56;Bucaramanga – Pamplona;AUTOVIA BUCARAMANGA PAMPLONA S.A.S.;71.362;33.3
+152;LA GÓMEZ;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Santander;Sabana de Torres;PAMPLONITA;Pamplonita;C-60;Pamplona – Cúcuta;Unión Vial Río Pamplonita S.A.S.;102.283;22.2
+152;LA GÓMEZ;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Santander;Sabana de Torres;LOS ACACIOS;Los Acacios;C-60;Área Metropolitana de Cúcuta;CONCESIONARIA SAN SIMÓN S.A.;113.378;31.6
+152;LA GÓMEZ;Funcionamiento;Troncal del Magdalena Sabana de Torres - Curumaní C2.;Santander;Sabana de Torres;LA PARADA;La Parada;C-20;Área Metropolitana de Cúcuta;CONCESIONARIA SAN SIMÓN S.A.;128.219;35.3
+122;GALAPA;Funcionamiento;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Atlántico;Baranoa;GALAPA 01;Galapa (Ruta Caribe);C-21;Ruta Caribe;AUTOPISTAS DEL SOL S.A.;0.0;80.0
+122;GALAPA;Funcionamiento;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Atlántico;Baranoa;GALAPA 02;Galapa (Cartagena - Barranquilla);C-33;Cartagena – Barranquilla – “Circunvalar de la Prosperidad”;CONCESIÓN COSTERA - CARTAGENA BARRANQUILLA S.A.S;8.667;80.0
+122;GALAPA;Funcionamiento;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Atlántico;Baranoa;JUAN MINA;CC Juan Mina;C-33;Cartagena – Barranquilla – “Circunvalar de la Prosperidad”;CONCESIÓN COSTERA - CARTAGENA BARRANQUILLA S.A.S;10.241;26.7
+122;GALAPA;Funcionamiento;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Atlántico;Baranoa;PUERTO COLOMBIA;Puerto Colombia;C-33;Cartagena – Barranquilla – “Circunvalar de la Prosperidad”;CONCESIÓN COSTERA - CARTAGENA BARRANQUILLA S.A.S;15.571;9.5
+122;GALAPA;Funcionamiento;IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla;Atlántico;Baranoa;SABANAGRANDE;Sabanagrande;C-21;Ruta Caribe;AUTOPISTAS DEL SOL S.A.;16.19;22.2
+71;PASO LA TORRE;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Yumbo;COROZAL;Corozal;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;106.567;20.0
+71;PASO LA TORRE;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Yumbo;EL PATÁ;El Patá;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;141.573;30.0
+71;PASO LA TORRE;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Yumbo;NEIVA;Neiva;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;146.728;11.1
+71;PASO LA TORRE;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Yumbo;CIRCASIA;Circasia;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;151.967;28.6
+71;PASO LA TORRE;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Yumbo;LOS CAUCHOS;Los Cauchos;C-47;Santana - Mocoa - Neiva;ALIADAS PARA EL PROGRESO S.A.S;158.835;16.7
+68;VILLA RICA;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Cauca;Villa Rica;NEIVA;Neiva;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;129.446;26.7
+68;VILLA RICA;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Cauca;Villa Rica;LOS CAUCHOS;Los Cauchos;C-47;Santana - Mocoa - Neiva;ALIADAS PARA EL PROGRESO S.A.S;134.877;38.1
+68;VILLA RICA;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Cauca;Villa Rica;ALTAMIRA;Altamira;C-47;Santana - Mocoa - Neiva;ALIADAS PARA EL PROGRESO S.A.S;140.31;22.2
+68;VILLA RICA;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Cauca;Villa Rica;EL PATÁ;El Patá;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;142.048;35.3
+68;VILLA RICA;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Cauca;Villa Rica;COROZAL;Corozal;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;152.932;11.8
+70;CENCAR;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;COROZAL;Corozal;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;113.328;30.8
+70;CENCAR;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;EL PATÁ;El Patá;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;140.907;30.8
+70;CENCAR;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;NEIVA;Neiva;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;143.546;36.4
+70;CENCAR;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;LOS CAUCHOS;Los Cauchos;C-47;Santana - Mocoa - Neiva;ALIADAS PARA EL PROGRESO S.A.S;154.827;23.5
+70;CENCAR;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;CIRCASIA;Circasia;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;158.5;42.9
+73;ROZO;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;COROZAL;Corozal;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;100.333;54.5
+73;ROZO;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;EL PATÁ;El Patá;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;133.594;0.0
+73;ROZO;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;NEIVA;Neiva;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;140.341;0.0
+73;ROZO;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;CIRCASIA;Circasia;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;145.376;16.7
+73;ROZO;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;LOS CAUCHOS;Los Cauchos;C-47;Santana - Mocoa - Neiva;ALIADAS PARA EL PROGRESO S.A.S;153.173;26.7
+75;CERRITO;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Ginebra;COROZAL;Corozal;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;90.187;42.9
+75;CERRITO;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Ginebra;EL PATÁ;El Patá;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;128.78;28.6
+75;CERRITO;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Ginebra;CIRCASIA;Circasia;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;135.12;40.0
+75;CERRITO;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Ginebra;NEIVA;Neiva;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;138.929;33.3
+75;CERRITO;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Ginebra;ACAPULCO;Acapulco;C-34;Autopista Conexión Pacífico 3;CONCESIÓN PACIFICO TRES S.A.S;151.835;26.7
+74;MEDIACANOA;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Yotoco;COROZAL;Corozal;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;91.706;11.8
+74;MEDIACANOA;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Yotoco;CIRCASIA;Circasia;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;137.338;22.2
+74;MEDIACANOA;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Yotoco;EL PATÁ;El Patá;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;140.061;35.3
+74;MEDIACANOA;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Yotoco;NEIVA;Neiva;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;150.275;40.0
+74;MEDIACANOA;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Yotoco;ACAPULCO;Acapulco;C-34;Autopista Conexión Pacífico 3;CONCESIÓN PACIFICO TRES S.A.S;150.787;44.4
+72;CIAT;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;COROZAL;Corozal;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;109.963;36.4
+72;CIAT;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;EL PATÁ;El Patá;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;127.297;36.4
+72;CIAT;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;NEIVA;Neiva;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;130.037;44.4
+72;CIAT;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;LOS CAUCHOS;Los Cauchos;C-47;Santana - Mocoa - Neiva;ALIADAS PARA EL PROGRESO S.A.S;141.769;26.7
+72;CIAT;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;CIRCASIA;Circasia;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;154.118;50.0
+69;ESTAMBUL;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;COROZAL;Corozal;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;117.501;26.7
+69;ESTAMBUL;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;EL PATÁ;El Patá;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;138.069;40.0
+69;ESTAMBUL;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;NEIVA;Neiva;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;138.855;30.8
+69;ESTAMBUL;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;LOS CAUCHOS;Los Cauchos;C-47;Santana - Mocoa - Neiva;ALIADAS PARA EL PROGRESO S.A.S;149.583;31.6
+69;ESTAMBUL;Funcionamiento;Nueva Malla Vial del Valle Accesos Cali y Palmira.;Valle del Cauca;Palmira;CIRCASIA;Circasia;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;162.329;25.0
+88;LA ESPERANZA;Funcionamiento;Córdoba - Sucre;Sucre;Tolú Viejo;LA ESPERANZA 01;La Esperanza (Córdoba - Sucre);C-19;Córdoba – Sucre;AUTOPISTAS DE LA SABANA S.A.;0.0;88.9
+88;LA ESPERANZA;Funcionamiento;Córdoba - Sucre;Sucre;Tolú Viejo;LAS FLORES;Las Flores;C-19;Córdoba – Sucre;AUTOPISTAS DE LA SABANA S.A.;17.787;45.5
+88;LA ESPERANZA;Funcionamiento;Córdoba - Sucre;Sucre;Tolú Viejo;CAIMANERA;Caimanera;C-53;IP – Antioquia – Bolívar;Concesión Ruta al Mar SAS CORUMA SAS;19.107;38.1
+88;LA ESPERANZA;Funcionamiento;Córdoba - Sucre;Sucre;Tolú Viejo;EL CARMEN;El Carmen;C-42;Puerta de Hierro – Palmar de Varela y Carreto – Cruz del Viso;SOCIEDAD CONCESIONARIA VIAL MONTES DE MARIA SAS;44.099;38.1
+88;LA ESPERANZA;Funcionamiento;Córdoba - Sucre;Sucre;Tolú Viejo;SAN ONOFRE;San Onofre;C-53;IP – Antioquia – Bolívar;Concesión Ruta al Mar SAS CORUMA SAS;48.29;27.3
+31;LOBOGUERRERO;Funcionamiento;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;Valle del Cauca;Dagua;COROZAL;Corozal;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;111.155;31.6
+31;LOBOGUERRERO;Funcionamiento;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;Valle del Cauca;Dagua;CIRCASIA;Circasia;C-11;Armenia – Pereira – Manizales;AUTOPISTAS DEL CAFE S.A;156.909;10.0
+31;LOBOGUERRERO;Funcionamiento;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;Valle del Cauca;Dagua;ACAPULCO;Acapulco;C-34;Autopista Conexión Pacífico 3;CONCESIÓN PACIFICO TRES S.A.S;163.982;20.0
+31;LOBOGUERRERO;Funcionamiento;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;Valle del Cauca;Dagua;EL PATÁ;El Patá;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;167.346;10.5
+31;LOBOGUERRERO;Funcionamiento;APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga.;Valle del Cauca;Dagua;NEIVA;Neiva;C-52;IP - Neiva – Girardot;AUTOVIA NEIVA GIRARDOT S.A.S;174.233;11.8

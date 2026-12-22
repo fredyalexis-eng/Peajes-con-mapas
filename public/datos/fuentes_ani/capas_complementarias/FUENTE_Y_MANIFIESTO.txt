@@ -1,0 +1,20 @@
+﻿ATLAS ANI AVANZA
+CAPAS COMPLEMENTARIAS DE INFRAESTRUCTURA VIAL
+
+Fuente oficial:
+https://sig.ani.gov.co/descargas/shpsiganidescargar/ShpSigAni.zip
+
+Paquete:
+ShpSigAni.zip
+
+Fecha de descarga:
+2026-12-19 16:43:57
+
+Carpeta de destino:
+C:\ATLAS_INFINITO\app\public\datos\fuentes_ani\capas_complementarias
+
+Capas solicitadas:
+ConcesionesCarreterasCalzadas
+ConcesionesCarreterasPuentes
+ConcesionesCarreterasTuneles
+ConcesionesCarreterasEstacionesPesaje

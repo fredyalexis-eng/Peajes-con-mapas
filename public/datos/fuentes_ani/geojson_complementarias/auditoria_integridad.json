@@ -1,0 +1,131 @@
+[
+  {
+    "capa": "ConcesionesCarreterasCalzadas",
+    "registros_originales": 76,
+    "registros_geojson": 76,
+    "diferencia_registros": 0,
+    "geometrias_nulas": 0,
+    "registros_sin_COD_PR_IRE": 0,
+    "codigos_concesion_distintos": 45,
+    "tipos_geometria": {
+      "MultiLineString": 68,
+      "LineString": 8
+    },
+    "coordenadas_invalidas": 0,
+    "puntos_coordenados": 1267874,
+    "codigos_muestra": {
+      "C-49": 3,
+      "C-58": 3,
+      "C-20": 2,
+      "C-47": 2,
+      "C-22": 2,
+      "C-45": 2,
+      "C-23": 2,
+      "C-30": 2,
+      "C-08": 2,
+      "C-10": 2,
+      "C-33": 2,
+      "C-54": 2,
+      "C-06": 2,
+      "C-32": 2,
+      "C-52": 2
+    },
+    "errores": []
+  },
+  {
+    "capa": "ConcesionesCarreterasEstacionesPesaje",
+    "registros_originales": 44,
+    "registros_geojson": 44,
+    "diferencia_registros": 0,
+    "geometrias_nulas": 4,
+    "registros_sin_COD_PR_IRE": 0,
+    "codigos_concesion_distintos": 23,
+    "tipos_geometria": {
+      "Point": 40
+    },
+    "coordenadas_invalidas": 0,
+    "puntos_coordenados": 40,
+    "codigos_muestra": {
+      "C-20": 4,
+      "C-02": 4,
+      "C-58": 4,
+      "C-14": 2,
+      "C-06": 2,
+      "C-19": 2,
+      "C-10": 2,
+      "C-08": 2,
+      "C-22": 2,
+      "C-40": 2,
+      "C-52": 2,
+      "C-23": 2,
+      "C-04": 2,
+      "C-45": 2,
+      "C-44": 2
+    },
+    "errores": []
+  },
+  {
+    "capa": "ConcesionesCarreterasPuentes",
+    "registros_originales": 850,
+    "registros_geojson": 850,
+    "diferencia_registros": 0,
+    "geometrias_nulas": 4,
+    "registros_sin_COD_PR_IRE": 0,
+    "codigos_concesion_distintos": 36,
+    "tipos_geometria": {
+      "Point": 846
+    },
+    "coordenadas_invalidas": 0,
+    "puntos_coordenados": 846,
+    "codigos_muestra": {
+      "C-52": 116,
+      "C-05": 91,
+      "C-23": 73,
+      "C-11": 69,
+      "C-49": 63,
+      "C-48": 44,
+      "C-44": 39,
+      "C-31": 31,
+      "C-56": 29,
+      "C-55": 29,
+      "C-39": 26,
+      "C-59": 22,
+      "C-14": 20,
+      "C-45": 20,
+      "C-33": 19
+    },
+    "errores": []
+  },
+  {
+    "capa": "ConcesionesCarreterasTuneles",
+    "registros_originales": 72,
+    "registros_geojson": 72,
+    "diferencia_registros": 0,
+    "geometrias_nulas": 0,
+    "registros_sin_COD_PR_IRE": 0,
+    "codigos_concesion_distintos": 18,
+    "tipos_geometria": {
+      "Point": 72
+    },
+    "coordenadas_invalidas": 0,
+    "puntos_coordenados": 72,
+    "codigos_muestra": {
+      "C-05": 23,
+      "C-44": 15,
+      "C-41": 7,
+      "C-38": 5,
+      "C-50": 4,
+      "C-23": 2,
+      "C-31": 2,
+      "C-34": 2,
+      "C-10": 2,
+      "C-49": 2,
+      "C-30": 1,
+      "C-02": 1,
+      "C-22": 1,
+      "C-33": 1,
+      "C-11": 1
+    },
+    "errores": []
+  }
+]

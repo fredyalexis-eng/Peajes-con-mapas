@@ -1,0 +1,24 @@
+ATLAS ANI AVANZA · Auditoría de capa de túnel · Escena 01
+
+Hallazgo confirmado en el código entregado:
+- La capa de relieve recibía un alpha dinámico para depuración y producción, pero una línea inmediatamente posterior volvía a fijar relieveElectricoLayer.alpha = 0.84. Esa asignación anulaba el valor de prueba y el valor de producción. Se eliminó la asignación duplicada.
+- Había reglas CSS antiguas con fondos sólidos para .atlas-shell y .atlas-map. Aunque existían overrides transparentes, se consolidó una regla final explícita para shell, wrapper Cesium, widget y canvas.
+- La viñeta previa tenía un oscurecimiento más intenso. Se suavizó el centro para no tapar la imagen.
+
+Cesium:
+- contextOptions.webgl.alpha = true ya estaba presente y se conserva.
+- scene.backgroundColor y globe.baseColor transparentes; showGroundAtmosphere=false.
+- Ahora también se apagan skyBox, sun y moon para evitar capas de cielo/luz sobre el clear color.
+
+Raster:
+- En producción alpha=0.90 para el raster esmeralda; el 10% restante permite que se perciba el fondo sin retirar el relieve.
+- Diagnóstico local: abrir http://localhost:5173/?atlasTunnelDebug=1. En ese modo la imagen sube a 0.42 y el raster baja a 0.66. Quitar el parámetro devuelve los valores sobrios de producción.
+- En desarrollo el navegador registra en consola la carga de bg-tunel-ani.jpg y sus dimensiones, o un error explícito si falla.
+
+Asset:
+- Está incluido en public/assets/bg-tunel-ani.jpg (41,910 bytes, JPEG 1920x1080).
+- Se probó la ruta equivalente con servidor HTTP local aislado: HTTP 200, image/jpeg, 41,910 bytes. Esto verifica el asset y la ruta /assets, pero no sustituye una comprobación dentro del Vite del usuario ni de Fabric.
+
+No se modificaron agregaciones, métricas, TPDM, cortes, meses, fuentes ni cobertura OETR. Tampoco se modificaron cabecera, pestañas, DANE, registradora, slider, scrubber o atribución.
+
+Validación: transpilación sintáctica TSX = 0 diagnósticos. No se ejecutó npm run build ni se probó el iframe de Fabric porque el paquete fuente no incluye package.json ni node_modules.

@@ -1,0 +1,230 @@
+﻿
+### PEAJES_101 | TOTAL: 101
+1 | ALVARADO | Alvarado | C-46 | CONCESIONARIA ALTERNATIVAS VIALES SAS
+2 | CHICORAL | Chicoral | C-39 | APP GICA S.A
+3 | CHINAUTA | Chinauta | C-58 | V├ìA 40 EXPRESS S.A.S.
+4 | HONDA | Honda | C-46 | CONCESIONARIA ALTERNATIVAS VIALES SAS
+5 | EL KOR├üN | El Kor├ín | C-23 | CONSORCIO VIAL HELIOS
+6 | CHUSACA | Chusac├í | C-58 | V├ìA 40 EXPRESS S.A.S.
+7 | BOQUER├ôN I | Boquer├│n 1 | C-41 | CONCESIONARIA VIAL ANDINA S.A.S. COVIANDINA SAS
+8 | BOQUER├ôN II | Boquer├│n 2 | C-41 | CONCESIONARIA VIAL ANDINA S.A.S. COVIANDINA SAS
+9 | R├ìO BOGOT├ü | R├¡o Bogot├í | C-08 | CONCESIONES CCFC S.A.
+10 | PATIOS | Patios | C-35 | PERIMETRAL ORIENTAL DE BOGOTA S.A.S
+11 | CORZO | Corzo | C-08 | CONCESIONES CCFC S.A.
+12 | CAIQUERO | Caiquero | C-02 | CONCESION SABANA DE OCCIDENTE S.A.
+13 | SIBERIA | Siberia | C-02 | CONCESION SABANA DE OCCIDENTE S.A.
+14 | ANDES | Andes | C-59 | ACCESOS NORTE DE BOGOT├ü S.A.S.
+15 | FUSCA | Fusca | C-59 | ACCESOS NORTE DE BOGOT├ü S.A.S.
+16 | LA CABA├æA | La Caba├▒a | C-35 | PERIMETRAL ORIENTAL DE BOGOTA S.A.S
+17 | UNISABANA | Unisabana | C-59 | ACCESOS NORTE DE BOGOT├ü S.A.S.
+18 | NARANJAL | Naranjal | C-41 | CONCESIONARIA VIAL ANDINA S.A.S. COVIANDINA SAS
+19 | PIPIRAL | Pipiral | C-41 | CONCESIONARIA VIAL ANDINA S.A.S. COVIANDINA SAS
+20 | VERACRUZ | Veracruz | C-45 | CONCESIONARIA VIAL DEL ORIENTE S.A.S. - COVIORIENTE S.A.S
+21 | EL ROBLE | El Roble | C-14 | CSS CONSTRUCTORES S.A
+22 | MACHET├ü | Machet├í | C-44 | CONCESI├ôN TRANSVERSAL DEL SISGA S.A.S.
+23 | ALBARRAC├ìN | Albarrac├¡n | C-14 | CSS CONSTRUCTORES S.A
+24 | PUERTO BERR├ìO | Puerto Berr├¡o | C-37 | Autopista R├¡o Magdalena S.A.S Grupo OHL
+25 | LA APARTADA | La Apartada | C-53 | Concesi├│n Ruta al Mar SAS CORUMA SAS
+26 | RIO SOGAMOSO | R├¡o Sogamoso | C-50 | CONCESIONARIA RUTA DEL CACAO S.A.S.
+27 | EL PLACER | El Placer | C-51 | CONCESIONARIA VIAL UNION DEL SUR SAS
+28 | PAVAS | Pavas | C-11 | AUTOPISTAS DEL CAFE S.A
+29 | SANT├üGUEDA | Santagueda | C-11 | AUTOPISTAS DEL CAFE S.A
+30 | SAN BERNARDO | San Bernardo | C-11 | AUTOPISTAS DEL CAFE S.A
+31 | SUPIA | Sup├¡a | C-34 | CONCESI├ôN PACIFICO TRES S.A.S
+32 | LA PINTADA | La Pintada | C-30 | CONCESI├ôN LA PINTADA S.A.S
+33 | PRIMAVERA | Primavera | C-30 | CONCESI├ôN LA PINTADA S.A.S
+34 | AMAG├ü | Amag├í | C-31 | Concesionaria Vial del Pac├¡fico S.A.S - COVIPAC├ìFICO S.A.S
+35 | LAS PALMAS | Las Palmas | C-10 | DEVIMED S.A.
+36 | GUARNE | Guarne | C-10 | DEVIMED S.A.
+37 | MANGUITOS | Manguitos | C-53 | Concesi├│n Ruta al Mar SAS CORUMA SAS
+38 | PURGATORIO | Purgatorio | C-53 | Concesi├│n Ruta al Mar SAS CORUMA SAS
+39 | CEDROS | Cedros | C-53 | Concesi├│n Ruta al Mar SAS CORUMA SAS
+40 | LOS GARZONES 2 | Los Garzones 2 | C-19 | AUTOPISTAS DE LA SABANA S.A.
+41 | LOS GARZONES 1 | Los Garzones 1 | C-19 | AUTOPISTAS DE LA SABANA S.A.
+42 | MATA DE CA├æA | Mata de Ca├▒a | C-53 | Concesi├│n Ruta al Mar SAS CORUMA SAS
+43 | CAIMANERA | Caimanera | C-53 | Concesi├│n Ruta al Mar SAS CORUMA SAS
+44 | LOS CAUCHOS | Los Cauchos | C-47 | ALIADAS PARA EL PROGRESO S.A.S
+45 | NEIVA | Neiva | C-52 | AUTOVIA NEIVA GIRARDOT S.A.S
+46 | EL PAT├ü | El Pat├í | C-52 | AUTOVIA NEIVA GIRARDOT S.A.S
+47 | FLANDES | Flandes | C-52 | AUTOVIA NEIVA GIRARDOT S.A.S
+48 | IRAC├ü | Irac├í | C-40 | CONCESION VIAL DE LOS LLANOS SAS
+49 | OCOA | Ocoa | C-40 | CONCESION VIAL DE LOS LLANOS SAS
+50 | PUENTE AMARILLO | Puente Amarillo | C-45 | CONCESIONARIA VIAL DEL ORIENTE S.A.S. - COVIORIENTE S.A.S
+51 | LA LIBERTAD | La Libertad | C-40 | CONCESION VIAL DE LOS LLANOS SAS
+52 | CASETABLA | Casetabla | C-40 | CONCESION VIAL DE LOS LLANOS SAS
+53 | GUALANDAY | Gualanday | C-39 | APP GICA S.A
+54 | EL EBANAL | El Ebanal | C-04 | CONCESI├ôN SANTA MARTA PARAGUACHON
+55 | ALTO PINO | Alto Pino | C-04 | CONCESI├ôN SANTA MARTA PARAGUACHON
+56 | PARAGUACH├ôN | Paraguach├│n | C-04 | CONCESI├ôN SANTA MARTA PARAGUACHON
+57 | LOS ACACIOS | Los Acacios | C-60 | CONCESIONARIA SAN SIM├ôN S.A.
+58 | LA LOMA | La Loma | C-25 | CONCESIONARIA YUMA S.A.
+59 | ALTAMIRA | Altamira | C-47 | ALIADAS PARA EL PROGRESO S.A.S
+60 | COROZAL | Corozal | C-11 | AUTOPISTAS DEL CAFE S.A
+61 | CIRCASIA | Circasia | C-11 | AUTOPISTAS DEL CAFE S.A
+62 | ACAPULCO | Acapulco | C-34 | CONCESI├ôN PACIFICO TRES S.A.S
+63 | TARAPAC├ü I | Tarapac├í 1 | C-11 | AUTOPISTAS DEL CAFE S.A
+64 | TARAPAC├ü II | Tarapac├í 2 | C-11 | AUTOPISTAS DEL CAFE S.A
+65 | SAN PEDRO | San Pedro | C-45 | CONCESIONARIA VIAL DEL ORIENTE S.A.S. - COVIORIENTE S.A.S
+66 | TUTA | Tuta | C-14 | CSS CONSTRUCTORES S.A
+67 | YUCAO | Yucao | C-40 | CONCESION VIAL DE LOS LLANOS SAS
+68 | EL PICACHO | El Picacho | C-56 | AUTOVIA BUCARAMANGA PAMPLONA S.A.S.
+69 | LA PARADA | La Parada | C-20 | CONCESIONARIA SAN SIM├ôN S.A.
+70 | EL ESCOBAL | El Escobal | C-20 | CONCESIONARIA SAN SIM├ôN S.A.
+71 | LA ESPERANZA 01 | La Esperanza (C├│rdoba - Sucre) | C-19 | AUTOPISTAS DE LA SABANA S.A.
+72 | LAS FLORES | Las Flores | C-19 | AUTOPISTAS DE LA SABANA S.A.
+73 | SAN ONOFRE | San Onofre | C-53 | Concesi├│n Ruta al Mar SAS CORUMA SAS
+74 | EL CARMEN | El Carmen | C-42 | SOCIEDAD CONCESIONARIA VIAL MONTES DE MARIA SAS
+75 | GAMBOTE | Gambote | C-21 | AUTOPISTAS DEL SOL S.A.
+76 | PASACABALLOS | Pasacaballos | C-21 | AUTOPISTAS DEL SOL S.A.
+77 | TURBACO | Turbaco | C-21 | AUTOPISTAS DEL SOL S.A.
+78 | PUENTE PLATO | Puente Plato | C-25 | CONCESIONARIA YUMA S.A.
+79 | CALAMAR | Calamar | C-42 | SOCIEDAD CONCESIONARIA VIAL MONTES DE MARIA SAS
+80 | EL DIF├ìCIL | El Dif├¡cil | C-25 | CONCESIONARIA YUMA S.A.
+81 | EL COPEY | El Copey | C-25 | CONCESIONARIA YUMA S.A.
+82 | VALENCIA | Valencia | C-25 | CONCESIONARIA YUMA S.A.
+83 | MARAHUACO | Marahuaco | C-33 | CONCESI├ôN COSTERA - CARTAGENA BARRANQUILLA S.A.S
+84 | BAYUNCA | Bayunca | C-21 | AUTOPISTAS DEL SOL S.A.
+85 | GALAPA 01 | Galapa (Ruta Caribe) | C-21 | AUTOPISTAS DEL SOL S.A.
+86 | PUERTO COLOMBIA | Puerto Colombia | C-33 | CONCESI├ôN COSTERA - CARTAGENA BARRANQUILLA S.A.S
+87 | SABANAGRANDE | Sabanagrande | C-21 | AUTOPISTAS DEL SOL S.A.
+88 | PAPIROS | Papiros | C-33 | CONCESI├ôN COSTERA - CARTAGENA BARRANQUILLA S.A.S
+89 | TUCURINCA | Tucurinca | C-25 | CONCESIONARIA YUMA S.A.
+90 | NEGUANJE | Neguanje | C-04 | CONCESI├ôN SANTA MARTA PARAGUACHON
+91 | GALAPA 02 | Galapa (Cartagena - Barranquilla) | C-33 | CONCESI├ôN COSTERA - CARTAGENA BARRANQUILLA S.A.S
+92 | JUAN MINA | CC Juan Mina | C-33 | CONCESI├ôN COSTERA - CARTAGENA BARRANQUILLA S.A.S
+93 | CAMBAO | Cambao | C-32 | CONCESI├ôN ALTO MAGDALENA S.A.S
+94 | BRISAS | Brisas | C-32 | CONCESI├ôN ALTO MAGDALENA S.A.S
+95 | GUATAQU├ì | Guataqu├¡ | C-32 | CONCESI├ôN ALTO MAGDALENA S.A.S
+96 | SOPO-SALITRE | Sop├│ - Salitre | C-35 | PERIMETRAL ORIENTAL DE BOGOTA S.A.S
+97 | SAN CARLOS | San Carlos | C-53 | Concesi├│n Ruta al Mar SAS CORUMA SAS
+98 | PAMPLONITA | Pamplonita | C-60 | Uni├│n Vial R├¡o Pamplonita S.A.S.
+99 | CISNEROS | CISNEROS | C-55 | Concesi├│n V├¡as del NUS - VINUS S.A.S.
+100 | CIRILO | CIRILO | C-54 | AUTOPISTAS URABA SAS
+101 | ABURR├ü | Aburr├í | C-49 | None
+
+### INVENTARIO_ANI_125 | TOTAL: 125
+1 | 3 | CHINAUTA | Funcionamiento | IP - Ampliaci├│n a tercer carril doble calzada Bogot├í - Girardot | Cundinamarca | Fusagasug├í
+2 | 8 | CHUSACA | Funcionamiento | IP - Ampliaci├│n a tercer carril doble calzada Bogot├í - Girardot | Cundinamarca | Sibat├®
+3 | 26 | CISNEROS | Funcionamiento | IP - V├¡as del Nus | Antioquia | Cisneros
+4 | 176 | PANDEQUESO | Funcionamiento | IP - V├¡as del Nus | Antioquia | Don Mat├¡as
+5 | 178 | TRAPICHE | Funcionamiento | IP - V├¡as del Nus | Antioquia | Girardota
+6 | 173 | CABILDO | Funcionamiento | IP - V├¡as del Nus | Antioquia | Girardota
+7 | 57 | PUENTE AMARILLO | Funcionamiento | Villavicencio - Yopal | Meta | Villavicencio
+8 | 22 | VERACRUZ | Funcionamiento | Villavicencio - Yopal | Meta | Cumaral
+9 | 82 | SAN PEDRO | Funcionamiento | Villavicencio - Yopal | Casanare | Villanueva
+10 | 2 | CHICORAL | Funcionamiento | IP Girardot - Cajamarca. | Tolima | Flandes
+11 | 60 | GUALANDAY | Funcionamiento | IP Girardot - Cajamarca. | Tolima | Ibagu├®
+12 | 110 | COCORA | Funcionamiento | IP Girardot - Cajamarca. | Tolima | Ibagu├®
+13 | 33 | PAVAS | Funcionamiento | Desarrollo Vial Armenia - Pereira - Manizales. | Caldas | Manizales
+14 | 34 | SANT├üGUEDA | Funcionamiento | Desarrollo Vial Armenia - Pereira - Manizales. | Caldas | Manizales
+15 | 35 | SAN BERNARDO | Funcionamiento | Desarrollo Vial Armenia - Pereira - Manizales. | Caldas | Manizales
+16 | 77 | CIRCASIA | Funcionamiento | Desarrollo Vial Armenia - Pereira - Manizales. | Quind├¡o | Filandia
+17 | 80 | TARAPAC├ü I | Funcionamiento | Desarrollo Vial Armenia - Pereira - Manizales. | Caldas | Chinchin├í
+18 | 76 | COROZAL | Funcionamiento | Desarrollo Vial Armenia - Pereira - Manizales. | Valle del Cauca | Sevilla
+19 | 81 | TARAPAC├ü II | Funcionamiento | Desarrollo Vial Armenia - Pereira - Manizales. | Risaralda | Santa Rosa de Cabal
+20 | 14 | CAIQUERO | Funcionamiento | Santaf├® de Bogot├í (Puente el Cortijo)  - Siberia - La Punta - El Vino - La Vega - Villeta | Cundinamarca | Nocaima
+21 | 15 | SIBERIA | Funcionamiento | Santaf├® de Bogot├í (Puente el Cortijo)  - Siberia - La Punta - El Vino - La Vega - Villeta | Cundinamarca | Tenjo
+22 | 43 | GUARNE | Funcionamiento | Desarrollo Vial del Oriente de Medell├¡n - DEVIMED | Antioquia | Copacabana
+23 | 40 | LAS PALMAS | Funcionamiento | Desarrollo Vial del Oriente de Medell├¡n - DEVIMED | Antioquia | Retiro
+24 | 11 | R├ìO BOGOT├ü | Funcionamiento | Bogot├í (Fontib├│n) - Faca - Los Alpes | Cundinamarca | Mosquera
+25 | 13 | CORZO | Funcionamiento | Bogot├í (Fontib├│n) - Faca - Los Alpes | Cundinamarca | Madrid
+26 | 108 | NEGUANJE | Funcionamiento | Santa Marta - Riohacha - Paraguach├│n | Magdalena | Santa Marta
+27 | 62 | EL EBANAL | Funcionamiento | Santa Marta - Riohacha - Paraguach├│n | La Guajira | Riohacha
+28 | 63 | ALTO PINO | Funcionamiento | Santa Marta - Riohacha - Paraguach├│n | La Guajira | Manaure
+29 | 64 | PARAGUACH├ôN | Funcionamiento | Santa Marta - Riohacha - Paraguach├│n | La Guajira | Maicao
+30 | 23 | EL ROBLE | Funcionamiento | Brice├▒o - Tunja - Sogamoso | Cundinamarca | Sesquil├®
+31 | 25 | ALBARRAC├ìN | Funcionamiento | Brice├▒o - Tunja - Sogamoso | Cundinamarca | Villapinz├│n
+32 | 83 | TUTA | Funcionamiento | Brice├▒o - Tunja - Sogamoso | Boyac├í | C├│mbita
+33 | 47 | LOS GARZONES 2 | Funcionamiento | C├│rdoba - Sucre | C├│rdoba | Monter├¡a
+34 | 24 | MACHET├ü | Funcionamiento | Transversal del Sisga | Cundinamarca | Macheta
+35 | 67 | ALTAMIRA | Funcionamiento | Santana - Mocoa - Neiva | Huila | Altamira
+36 | 51 | LOS CAUCHOS | Funcionamiento | Santana - Mocoa - Neiva | Huila | Rivera
+37 | 96 | CALAMAR | Funcionamiento | Puerta de Hierro - Palmar de Varela y Carreto - Cruz del Viso | Bol├¡var | Calamar
+38 | 91 | EL CARMEN | Funcionamiento | Puerta de Hierro - Palmar de Varela y Carreto - Cruz del Viso | Bol├¡var | El Carmen de Bol├¡var
+39 | 136 | SOP├ô | Funcionamiento | Perimetral de Oriente de Cundinamarca | Cundinamarca | Sop├│
+40 | 18 | LA CABA├æA | Funcionamiento | Perimetral de Oriente de Cundinamarca | Cundinamarca | Guasca
+41 | 12 | LOS PATIOS | Funcionamiento | Perimetral de Oriente de Cundinamarca | Bogot├í, D.C. | Bogot├í, D.C.
+42 | 30 | EL PLACER | Funcionamiento | Rumichaca - Pasto | Nari├▒o | Tangua
+43 | 221 | ETD 10+850 | Suspendido | Rumichaca - Pasto | Nari├▒o | Ipiales
+44 | 216 | EL CONTADERO | Suspendido | Rumichaca - Pasto | Nari├▒o | Contadero
+45 | 54 | FLANDES | Funcionamiento | IP Neiva - Espinal - Girardot. | Tolima | Espinal
+46 | 53 | EL PAT├ü | Funcionamiento | IP Neiva - Espinal - Girardot. | Huila | Aipe
+47 | 52 | NEIVA | Funcionamiento | IP Neiva - Espinal - Girardot. | Huila | Neiva
+48 | 84 | YUCAO | Funcionamiento | IP - Malla vial del Meta | Meta | Puerto L├│pez
+49 | 59 | CASETABLA | Funcionamiento | IP - Malla vial del Meta | Meta | Puerto L├│pez
+50 | 58 | LA LIBERTAD | Funcionamiento | IP - Malla vial del Meta | Meta | Villavicencio
+51 | 56 | OCOA | Funcionamiento | IP - Malla vial del Meta | Meta | Acac├¡as
+52 | 55 | IRAC├ü | Funcionamiento | IP - Malla vial del Meta | Meta | Granada
+53 | 21 | PIPIRAL | Funcionamiento | IP - Chirajara - Fundadores | Meta | Villavicencio
+54 | 20 | NARANJAL | Funcionamiento | IP - Chirajara - Fundadores | Cundinamarca | Quetame
+55 | 10 | BOQUER├ôN II | Funcionamiento | IP - Chirajara - Fundadores | Cundinamarca | Chipaque
+56 | 9 | BOQUER├ôN I | Funcionamiento | IP - Chirajara - Fundadores | Cundinamarca | Chipaque
+57 | 111 | ARMERO | Funcionamiento | APP IP - Cambao - Manizales. | Tolima | L├®rida
+58 | 4 | HONDA | Funcionamiento | APP IP - Cambao - Manizales. | Tolima | Honda
+59 | 1 | ALVARADO | Funcionamiento | APP IP - Cambao - Manizales. | Tolima | Alvarado
+60 | 126 | BRISAS | Funcionamiento | Honda - Puerto Salgar - Girardot | Cundinamarca | Puerto Salgar
+61 | 124 | CAMBAO | Funcionamiento | Honda - Puerto Salgar - Girardot | Cundinamarca | San Juan de R├¡o Seco
+62 | 135 | GUATAQU├ì | Funcionamiento | Honda - Puerto Salgar - Girardot | Cundinamarca | Guataqu├¡
+63 | 65 | LOS ACACIOS | Funcionamiento | Pamplona - C├║cuta | Norte de Santander | Los Patios
+64 | 144 | PAMPLONITA | Funcionamiento | Pamplona - C├║cuta | Norte de Santander | Pamplonita
+65 | 85 | EL PICACHO | Funcionamiento | Bucaramanga - Pamplona | Santander | Piedecuesta
+66 | 123 | JUAN MINA | Funcionamiento | Cartagena - Barranquilla y Circunvalar de la Prosperidad | Atl├íntico | Galapa
+67 | 103 | GALAPA 02 | Funcionamiento | Cartagena - Barranquilla y Circunvalar de la Prosperidad | Atl├íntico | Galapa
+68 | 106 | PAPIROS | Funcionamiento | Cartagena - Barranquilla y Circunvalar de la Prosperidad | Atl├íntico | Puerto Colombia
+69 | 104 | PUERTO COLOMBIA | Funcionamiento | Cartagena - Barranquilla y Circunvalar de la Prosperidad | Atl├íntico | Tubar├í
+70 | 101 | MARAHUACO | Funcionamiento | Cartagena - Barranquilla y Circunvalar de la Prosperidad | Bol├¡var | Cartagena
+71 | 115 | LA LIZAMA | Funcionamiento | Bucaramanga - Barrancabermeja - Yond├│ | Santander | Barrancabermeja
+72 | 117 | ZARAGOZA | Funcionamiento | APP - Conexi├│n Norte. | Antioquia | Zaragoza
+73 | 27 | PUERTO BERR├ìO | Funcionamiento | APP Autopista al R├¡o Magdalena 2. | Antioquia | Puerto Berr├¡o
+74 | 171 | CIRILO | Suspendido | Autopista al Mar 2 | Antioquia | Turbo
+75 | 185 | ABURR├ü | Funcionamiento | Autopista al Mar 1 | Antioquia | Medell├¡n
+76 | 128 | IRRA | Funcionamiento | Autopista Conexi├│n Pac├¡fico 3 | Caldas | Neira
+77 | 79 | ACAPULCO | Funcionamiento | Autopista Conexi├│n Pac├¡fico 3 | Caldas | Belalc├ízar
+78 | 36 | SUPIA | Funcionamiento | Autopista Conexi├│n Pac├¡fico 3 | Antioquia | Caramanta
+79 | 127 | GUAICO | Funcionamiento | Autopista Conexi├│n Pac├¡fico 3 | Caldas | Risaralda
+80 | 37 | LA PINTADA | Funcionamiento | Autopista Conexi├│n Pac├¡fico 2 | Antioquia | Jeric├│
+81 | 38 | PRIMAVERA | Funcionamiento | Autopista Conexi├│n Pac├¡fico 2 | Antioquia | Santa B├írbara
+82 | 220 | ANC├ôN SUR | Suspendido | Autopista Conexi├│n Pac├¡fico 1 | Antioquia | Caldas
+83 | 39 | AMAG├ü | Funcionamiento | Autopista Conexi├│n Pac├¡fico 1 | Antioquia | Caldas
+84 | 90 | SAN ONOFRE | Funcionamiento | IP - Antioquia - Bol├¡var | Sucre | San Onofre
+85 | 50 | CAIMANERA | Funcionamiento | IP - Antioquia - Bol├¡var | Sucre | Cove├▒as
+86 | 49 | MATA DE CA├æA | Funcionamiento | IP - Antioquia - Bol├¡var | C├│rdoba | Lorica
+87 | 139 | SAN CARLOS | Funcionamiento | IP - Antioquia - Bol├¡var | C├│rdoba | San Carlos
+88 | 46 | CEDROS | Funcionamiento | IP - Antioquia - Bol├¡var | C├│rdoba | Monter├¡a
+89 | 45 | PURGATORIO | Funcionamiento | IP - Antioquia - Bol├¡var | C├│rdoba | Monter├¡a
+90 | 44 | MANGUITOS | Funcionamiento | IP - Antioquia - Bol├¡var | C├│rdoba | Planeta Rica
+91 | 28 | LA APARTADA | Funcionamiento | IP - Antioquia - Bol├¡var | C├│rdoba | La Apartada
+92 | 19 | UNISABANA | Funcionamiento | IP - Accesos Norte a Bogot├í | Cundinamarca | Ch├¡a
+93 | 16 | ANDES | Funcionamiento | IP - Accesos Norte a Bogot├í | Cundinamarca | Ch├¡a
+94 | 17 | FUSCA | Funcionamiento | IP - Accesos Norte a Bogot├í | Cundinamarca | Ch├¡a
+95 | 215 | ARROYO DE PIEDRA | Suspendido | IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla | Atl├íntico | Repel├│n
+96 | 175 | NIQU├ìA | Suspendido | IP - V├¡as del Nus | Antioquia | Bello
+97 | 166 | MORRISON | Funcionamiento | Troncal del Magdalena Sabana de Torres - Curuman├¡ C2. | Cesar | R├¡o de Oro
+98 | 162 | AGUAS NEGRAS | Funcionamiento | Troncal del Magdalena Puerto Salgar - Barrancabermeja C1. | Santander | Puerto Parra
+99 | 161 | ZAMBITO | Funcionamiento | Troncal del Magdalena Puerto Salgar - Barrancabermeja C1. | Santander | Cimitarra
+100 | 153 | PAILITAS | Funcionamiento | Troncal del Magdalena Sabana de Torres - Curuman├¡ C2. | Cesar | Pailitas
+101 | 152 | LA G├ôMEZ | Funcionamiento | Troncal del Magdalena Sabana de Torres - Curuman├¡ C2. | Santander | Sabana de Torres
+102 | 94 | TURBACO | Suspendido | IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla | Bol├¡var | Turbaco
+103 | 122 | GALAPA | Funcionamiento | IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla | Atl├íntico | Baranoa
+104 | 92 | GAMBOTE | Funcionamiento | IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla | Bol├¡var | Arjona
+105 | 102 | BAYUNCA | Funcionamiento | IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla | Bol├¡var | Clemencia
+106 | 105 | SABANAGRANDE | Funcionamiento | IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla | Atl├íntico | Sabanagrande
+107 | 93 | PASACABALLOS | Funcionamiento | IP Autopistas del Caribe, corredor de carga Cartagena - Barranquilla | Bol├¡var | Turban├í
+108 | 71 | PASO LA TORRE | Funcionamiento | Nueva Malla Vial del Valle Accesos Cali y Palmira. | Valle del Cauca | Yumbo
+109 | 68 | VILLA RICA | Funcionamiento | Nueva Malla Vial del Valle Accesos Cali y Palmira. | Cauca | Villa Rica
+110 | 70 | CENCAR | Funcionamiento | Nueva Malla Vial del Valle Accesos Cali y Palmira. | Valle del Cauca | Palmira
+111 | 73 | ROZO | Funcionamiento | Nueva Malla Vial del Valle Accesos Cali y Palmira. | Valle del Cauca | Palmira
+112 | 75 | CERRITO | Funcionamiento | Nueva Malla Vial del Valle Accesos Cali y Palmira. | Valle del Cauca | Ginebra
+113 | 74 | MEDIACANOA | Funcionamiento | Nueva Malla Vial del Valle Accesos Cali y Palmira. | Valle del Cauca | Yotoco
+114 | 72 | CIAT | Funcionamiento | Nueva Malla Vial del Valle Accesos Cali y Palmira. | Valle del Cauca | Palmira
+115 | 69 | ESTAMBUL | Funcionamiento | Nueva Malla Vial del Valle Accesos Cali y Palmira. | Valle del Cauca | Palmira
+116 | 48 | LOS GARZONES 1 | Funcionamiento | C├│rdoba - Sucre | C├│rdoba | Ceret├®
+117 | 89 | LAS FLORES | Funcionamiento | C├│rdoba - Sucre | Sucre | Morroa
+118 | 88 | LA ESPERANZA | Funcionamiento | C├│rdoba - Sucre | Sucre | Tol├║ Viejo
+119 | 66 | LA LOMA | Funcionamiento | Ruta del Sol - Sector 3 | Cesar | El Paso
+120 | 99 | EL COPEY | Funcionamiento | Ruta del Sol - Sector 3 | Cesar | El Copey
+121 | 107 | TUCURINCA | Funcionamiento | Ruta del Sol - Sector 3 | Magdalena | Aracataca
+122 | 100 | VALENCIA | Funcionamiento | Ruta del Sol - Sector 3 | Cesar | Valledupar
+123 | 98 | EL DIF├ìCIL | Funcionamiento | Ruta del Sol - Sector 3 | Magdalena | Nueva Granada
+124 | 95 | PUENTE PLATO | Funcionamiento | Ruta del Sol - Sector 3 | Magdalena | Plato
+125 | 31 | LOBOGUERRERO | Funcionamiento | APP Nueva Malla vial del Valle del Cauca corredor: Buenaventura - Loboguerrero - Buga. | Valle del Cauca | Dagua

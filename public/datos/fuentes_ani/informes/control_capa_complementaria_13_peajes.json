@@ -1,0 +1,31 @@
+{
+  "estado": "GENERADO",
+  "total_registros": 13,
+  "puntos_geojson": 9,
+  "sin_coordenada_verificada": [
+    "FRAGUA",
+    "SAN LUIS DE GACENO",
+    "VILLALOBOS",
+    "LABERINTO"
+  ],
+  "con_coordenada_oficial": [
+    "SANTA ISABEL",
+    "VEGACHÍ",
+    "MUTATÁ",
+    "FUEMIA",
+    "RANCHO CAMACHO",
+    "LA RENTA",
+    "LA PAZ",
+    "RIO GRANDE",
+    "CHAPARRAL"
+  ],
+  "registros_sin_match_en_maestro": [],
+  "trafico_total_oetr_13": 9763950,
+  "recaudo_total_oetr_13": 145152205100.0,
+  "fuente_maestra": "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\informes\\registro_maestro_conciliacion_peajes.csv",
+  "archivos_generados": [
+    "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\informes\\inventario_complementario_13_peajes_oetr.csv",
+    "C:\\ATLAS_INFINITO\\app\\public\\datos\\fuentes_ani\\informes\\capa_complementaria_13_peajes_oetr.geojson"
+  ],
+  "nota": "Los datos del registro maestro se leen; el registro maestro y los GeoJSON originales no se modifican."
+}
