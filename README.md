@@ -1,17 +1,22 @@
 # ATLAS INFINITO · ANI AVANZA
 
-Plataforma geoespacial y analítica de la ANI para explorar la infraestructura de
-transporte de Colombia: tráfico, recaudo, TPDM y evolución histórica OETR (2014–2026),
-desde el panorama nacional hasta cada estación de peaje, en cinco escenas conectadas
-sobre CesiumJS. Pensada para publicarse como app en Microsoft Fabric.
+Plataforma geoespacial de inteligencia territorial de la ANI sobre CesiumJS, pensada
+para publicarse como app en Microsoft Fabric. La cartografía es protagonista: un único
+globo a pantalla completa y un **descenso continuo de escala** —país → departamento →
+corredor → estación de peaje— sin pantallas separadas, con vuelos de cámara, buscador
+de comando (Ctrl+K), línea de tiempo permanente (2014–2026) e inspector contextual con
+tráfico, recaudo, TPDM y relaciones reales del catálogo publicado.
 
-## Escenas
+## Exploración
 
-1. **Colombia** — panorama nacional, corredores y estaciones, selector de año y de métrica, reproducción temporal.
-2. **Departamento** — polígonos IGAC con resaltado del seleccionado (atribución solo por cruce `IdPea`).
-3. **Corredores viales** — trazado amarillo eléctrico `#FFD400`, estaciones y referencia de unidades funcionales.
-4. **Estación de peaje** — serie histórica por estación, con años/meses sin información explícitos.
-5. **Observatorio** — segmentadores combinables y rankings Top 10 (peajes, corredores, departamentos).
+- **Ruta territorial** (breadcrumb superior): asciende/descende entre niveles; clic en el mapa sobre estaciones, corredores y departamentos.
+- **Ctrl+K**: busca departamentos, corredores y las 163 estaciones del catálogo (incluidas las sin georreferenciar).
+- **Inspector**: KPIs del año, variación comparable (mismos meses si el año es parcial), gráfica 2014–2026, barras mensuales y comparación entre entidades.
+- **Capas**: corredores SIG ANI, estaciones validadas, departamentos IGAC (carga diferida) e intensidad del relieve esmeralda.
+- **Observatorio**: modo superpuesto sincronizado con la exploración (rankings y series por estación/corredor/departamento).
+- **Fuentes**: último informe, libro de versiones y reglas de lectura.
+
+Diseño, arquitectura y ruta de despliegue: `docs/REDISENO_ATLAS_NUEVA_GENERACION.md`.
 
 ## Desarrollo
 
