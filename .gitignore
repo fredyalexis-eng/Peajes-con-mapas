@@ -37,3 +37,7 @@ dist-ssr
 /public/datos/estaciones_documentales.json.dañado
 __pycache__/
 *.pyc
+
+# ATLAS ANI AVANZA - evidencia original de informes OETR recibidos por el motor
+# (se conservan en el archivo institucional; el libro de versiones guarda su SHA-256)
+/public/datos/oetr/recibidos/

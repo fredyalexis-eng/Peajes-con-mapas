@@ -7,13 +7,17 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "oetr": "python3 tools/oetr/oetr_motor.py",
+    "test:oetr:ts": "node --experimental-strip-types tools/oetr/test_equivalencia_ts.mjs",
+    "test:oetr:ts:real": "node --experimental-strip-types tools/oetr/test_equivalencia_ts.mjs --real"
   },
   "dependencies": {
     "cesium": "^1.148.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "vite-plugin-cesium": "^1.2.23"
+    "vite-plugin-cesium": "^1.2.23",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

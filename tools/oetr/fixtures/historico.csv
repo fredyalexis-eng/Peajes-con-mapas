@@ -1,0 +1,7 @@
+FilaExcelOrigen,Periodo,IdReporte,IdPeaje,Peaje,Departamento,Municipio,Divipola,Proyecto,FechaDesde,FechaHasta,IdCategoriaTarifa,Tarifa,Trafico,TraficoEvasores,TraficoExentos787,TraficoTotal,Recaudo,RecaudoEvasores,RecaudoTotal,TPDM,FechaCorte
+1,,100,1,PRUEBA,Tolima,Alvarado,73026,Proyecto Prueba,2025-01-01,2025-01-31,I,10000,1000,0,0,1000,10000000,0,10000000,0,2026-01-01
+1,,100,1,PRUEBA,Tolima,Alvarado,73026,Proyecto Prueba,2025-01-01,2025-01-31,II,9000,500,0,0,500,5000000,0,5000000,0,2026-01-01
+1,,101,2,PRUEBA 2,Tolima,Alvarado,73026,Proyecto Prueba,2025-01-01,2025-01-31,I,10000,2000,0,0,2000,20000000,0,20000000,0,2026-01-01
+1,,102,3,PRUEBA 3,Tolima,Alvarado,73026,Proyecto Prueba,2025-02-01,2025-02-28,I,10000,300,0,0,300,3000000,0,3000000,0,2026-01-01
+1,,103,4,PRUEBA 4,Tolima,Alvarado,73026,Proyecto Prueba,2025-03-01,2025-03-01,I,0,10,0,0,10,0,0,0,0,2026-01-01
+1,,103,4,PRUEBA 4,Tolima,Alvarado,73026,Proyecto Prueba,2025-03-01,2025-03-31,I,0,900,0,0,900,0,0,0,0,2026-01-01

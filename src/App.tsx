@@ -32,6 +32,12 @@ import {
 
 import 'cesium/Build/Cesium/Widgets/widgets.css'
 import './App.css'
+import ObservatorioEscena from './atlas/ObservatorioEscena'
+import AdminOETR from './atlas/AdminOETR'
+import {
+  parsearCSV,
+  type EstadoOETRActual,
+} from './atlas/oetrReconciliation'
 
 const recurso = (ruta: string) =>
   `${import.meta.env.BASE_URL}${ruta.replace(/^\/+/, '')}`
@@ -330,6 +336,12 @@ function App() {
   const entidadesPorCodigo = useRef<Map<string, Entity[]>>(new Map())
   const peajesPorCodigo = useRef<Map<string, Entity[]>>(new Map())
 
+  // Límites departamentales IGAC: carga diferida (solo al entrar a la Escena 02)
+  // para no descargar ~35 MB en el arranque de la escena nacional.
+  const fuenteDepartamentos = useRef<GeoJsonDataSource | null>(null)
+  const cargaLimitesPromesa = useRef<Promise<void> | null>(null)
+  const [limitesListos, setLimitesListos] = useState(0)
+
   const [relieve, setRelieve] = useState(EXAGERACION_RELIEVE_INICIAL)
   const [intensidadRelieve, setIntensidadRelieve] = useState(INTENSIDAD_RELIEVE_ESMERALDA_INICIAL)
   const intensidadRelieveRef = useRef(INTENSIDAD_RELIEVE_ESMERALDA_INICIAL)
@@ -356,6 +368,14 @@ function App() {
   const [relatoActivo, setRelatoActivo] = useState<'trafico' | 'recaudo'>('trafico')
   const [departamentoSeleccionado, setDepartamentoSeleccionado] = useState('')
   const [peajeIdSeleccionado, setPeajeIdSeleccionado] = useState<number | null>(null)
+  const [observatorioAbierto, setObservatorioAbierto] = useState(false)
+  const [adminOETRAbierto, setAdminOETRAbierto] = useState(false)
+  const [estadoOETR, setEstadoOETR] = useState<EstadoOETRActual | null>(null)
+  // Unidades funcionales: referencia espacial de auditoría ANI por peaje
+  // (UF más cercana), etiquetada como tal; no es la capa oficial SIG de UF.
+  const [ufPorPeaje, setUfPorPeaje] = useState<
+    Map<number, { codigo: string; tramo: string; distancia: string; proyecto: string }>
+  >(new Map())
 
   const [panelExplorador, setPanelExplorador] = useState(false)
   const [panelCapas, setPanelCapas] = useState(false)
@@ -412,6 +432,7 @@ function App() {
           obtenerJSON('datos/catalogo_peajes_integrado.json'),
           obtenerJSON('datos/estaciones_documentales.json'),
           obtenerJSON('datos/fuentes_ani/peajes_ani.geojson'),
+          obtenerJSON('datos/oetr/oetr_estado_actual.json'),
         ])
 
         if (cancelado) return
@@ -610,6 +631,49 @@ function App() {
           }
           if (!cancelado) setErrorPeajesANI(true)
         }
+        // 4. ESTADO DEL MOTOR OETR (versión vigente y último informe recibido)
+        const estadoRes = resultados[4]
+        if (!cancelado && estadoRes.status === 'fulfilled') {
+          setEstadoOETR(estadoRes.value as EstadoOETRActual)
+        }
+
+        // 5. UNIDADES FUNCIONALES — referencia espacial de la auditoría ANI
+        // (UF más cercana por peaje). No es la capa oficial SIG de UF.
+        try {
+          const respUF = await fetch(
+            recurso('datos/fuentes_ani/resumen_geografico_125_peajes.csv'),
+          )
+          if (respUF.ok && !cancelado) {
+            const textoUF = await respUF.text()
+            const matrizUF = parsearCSV(textoUF, ';')
+            if (matrizUF.length > 1) {
+              const indiceColumna = (nombre: string) =>
+                matrizUF[0].findIndex((c) => c.trim() === nombre)
+              const iId = indiceColumna('IdPea')
+              const iCod = indiceColumna('CodigoUFMasCercana')
+              const iTramo = indiceColumna('TramoUFMasCercano')
+              const iDist = indiceColumna('DistanciaUFMasCercanaKm')
+              const iProy = indiceColumna('ProyectoUFMasCercana')
+              const mapaUF = new Map<
+                number,
+                { codigo: string; tramo: string; distancia: string; proyecto: string }
+              >()
+              matrizUF.slice(1).forEach((filaUF) => {
+                const id = Number(filaUF[iId])
+                if (!Number.isInteger(id)) return
+                mapaUF.set(id, {
+                  codigo: filaUF[iCod] ?? '',
+                  tramo: filaUF[iTramo] ?? '',
+                  distancia: filaUF[iDist] ?? '',
+                  proyecto: filaUF[iProy] ?? '',
+                })
+              })
+              if (!cancelado) setUfPorPeaje(mapaUF)
+            }
+          }
+        } catch (errorUF) {
+          console.debug('ATLAS: referencia de unidades funcionales no disponible.', errorUF)
+        }
       } catch (error) {
         console.error('Error cargando datos institucionales:', error)
         if (!cancelado) setErrorDatosOETR(true)
@@ -676,7 +740,7 @@ function App() {
         // ATLAS_RELIEVE_ELECTRICO
 
         const relieveElectricoProvider = new UrlTemplateImageryProvider({
-          url: recurso('relieve_esmeralda/{z}/{x}/{y}.png'),
+          url: recurso('relieve_diamante/{z}/{x}/{y}.png'),
           rectangle: Rectangle.fromDegrees(-82.0, -5.5, -66.0, 14.5),
           minimumLevel: 5,
           maximumLevel: 9,
@@ -725,26 +789,9 @@ function App() {
           setEstadoTerreno('Relieve no disponible')
         }
 
-        // ATLAS_LIMITES_DEPARTAMENTALES
-        try {
-          const limitesDepartamentales = await GeoJsonDataSource.load(
-            recurso('datos/departamentos_colombia.geojson'),
-            {
-              stroke: Color.fromCssColorString('#65dfff').withAlpha(0.88),
-              fill: Color.fromCssColorString('#082f52').withAlpha(0.035),
-              strokeWidth: 1.35,
-              clampToGround: true,
-            },
-          )
-
-          if (cancelado || !viewer || viewer.isDestroyed()) return
-
-          limitesDepartamentales.name = 'Límites departamentales · fuente IGAC'
-          viewer.dataSources.add(limitesDepartamentales)
-        } catch (error) {
-          if (esErrorAutorizacion(error)) console.debug('ATLAS: límites departamentales opcionales sin autorización.', error)
-          else console.warn('ATLAS: límites departamentales no disponibles.', error)
-        }
+        // ATLAS_LIMITES_DEPARTAMENTALES · carga diferida: los polígonos IGAC
+        // (~35 MB) solo se descargan al entrar a la Escena 02 Departamento,
+        // mediante cargarLimitesDepartamentales().
         // Carreteras ANI: lectura GeoJSON explícita para conservar
         // LineString y cada componente de MultiLineString.
         try {
@@ -883,7 +930,7 @@ function App() {
                   positions: posiciones,
                   clampToGround: true,
                   width: esTransversalAmericas ? 1.2 : 3.0,
-                  material: Color.fromCssColorString(esTransversalAmericas ? '#B77C43' : '#F4BD55').withAlpha(esTransversalAmericas ? 0.42 : 0.96),
+                  material: Color.fromCssColorString(esTransversalAmericas ? '#B77C43' : '#FFD400').withAlpha(esTransversalAmericas ? 0.42 : 0.92),
                 },
               })
 
@@ -1037,6 +1084,8 @@ function App() {
       fuenteCarreteras.current = null
       fuentePeajes.current = null
       capaCalor.current = null
+      fuenteDepartamentos.current = null
+      cargaLimitesPromesa.current = null
     }
   }, [])
 
@@ -1057,6 +1106,41 @@ function App() {
 
     viewer.scene.verticalExaggeration = relieve
   }, [relieve])
+
+  // Escena 02: resaltado del polígono departamental seleccionado y atenuación
+  // del resto. Bogotá D.C. llega rotulada CUNDINAMARCA con cod_depart 11; su
+  // polígono es el de área menor (0,13 frente a 1,82), caso verificado en el archivo.
+  useEffect(() => {
+    const fuente = fuenteDepartamentos.current
+    if (!fuente) return
+    const buscado = normalizarClave(departamentoSeleccionado)
+    fuente.entities.values.forEach((entidad) => {
+      if (!entidad.polygon) return
+      const nombrePoligono = normalizarClave(propiedad(entidad, 'departamen'))
+      const codPoligono = String(propiedad(entidad, 'cod_depart'))
+      const area = Number(propiedad(entidad, 'Shape__Area'))
+      const poligonoBogota = codPoligono === '11' && Number.isFinite(area) && area < 0.5
+      const activa = !!departamentoSeleccionado && (
+        (buscado === 'BOGOTADC' && poligonoBogota) ||
+        (nombrePoligono === buscado && !(buscado === 'CUNDINAMARCA' && poligonoBogota))
+      )
+      entidad.polygon.material = new ColorMaterialProperty(
+        activa
+          ? Color.fromCssColorString('#FFD400').withAlpha(0.16)
+          : Color.fromCssColorString('#082f52').withAlpha(departamentoSeleccionado ? 0.02 : 0.035),
+      )
+      entidad.polygon.outlineColor = new ConstantProperty(
+        activa
+          ? Color.fromCssColorString('#FFD400').withAlpha(0.95)
+          : Color.fromCssColorString('#65dfff').withAlpha(departamentoSeleccionado ? 0.22 : 0.88),
+      )
+      entidad.polygon.outlineWidth = new ConstantProperty(activa ? 2.4 : 1.35)
+    })
+  }, [departamentoSeleccionado, limitesListos])
+
+  useEffect(() => {
+    if (nivelVista === 'departamento') void cargarLimitesDepartamentales()
+  }, [nivelVista])
 
   // ---------------------------------------------------------
   // VISIBILIDAD DE CAPAS
@@ -1337,6 +1421,30 @@ function App() {
     aniosDisponibles[aniosDisponibles.length - 1] ??
     null
 
+  // Escena 04: lectura explícita de periodos sin información de la estación.
+  // «Sin información» nunca se presenta como cero.
+  const aniosSinInfoPeaje = peajeSeleccionado && aniosDisponibles.length > 0
+    ? aniosDisponibles.filter((a) => !peajeSeleccionado.anios[String(a)])
+    : []
+  const mesesConDatoPeaje = useMemo(() => {
+    if (!peajeSeleccionado || anioTemporalActivo === null) return [] as number[]
+    const meses = new Set<number>()
+    peajeSeleccionado.mensual.forEach((f) => {
+      const ym = extraerAnioMes(f.periodo)
+      if (ym && ym.anio === anioTemporalActivo) meses.add(ym.mes)
+    })
+    return [...meses].sort((a, b) => a - b)
+  }, [peajeSeleccionado, anioTemporalActivo])
+  const mesesSinInfoPeaje = peajeSeleccionado && anioTemporalActivo !== null
+    ? [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].filter((m) => !mesesConDatoPeaje.includes(m))
+    : []
+  const ufPeajeSeleccionado = peajeSeleccionado
+    ? ufPorPeaje.get(peajeSeleccionado.idPeaje)
+    : undefined
+  const peajesCorredorUF = seleccion
+    ? registrosHistoricos.filter((r) => r.cod === seleccion)
+    : []
+
   const resumenTemporal = useMemo(() => {
     const porPeaje = new Map<string, { trafico: number; recaudo: number }>()
     let trafico = 0
@@ -1503,7 +1611,7 @@ function App() {
           if (halo) {
             entidad.polyline.material = new PolylineGlowMaterialProperty({
               color: activa
-                ? Color.fromCssColorString('#D89A38').withAlpha(0.34)
+                ? Color.fromCssColorString('#FFD400').withAlpha(0.38)
                 : colorContexto,
               glowPower: activa ? 0.07 : 0.015,
             })
@@ -1513,7 +1621,7 @@ function App() {
           } else {
             entidad.polyline.material = new ColorMaterialProperty(
               activa
-                ? Color.fromCssColorString('#F4BD55').withAlpha(0.98)
+                ? Color.fromCssColorString('#FFD400').withAlpha(0.98)
                 : colorContexto,
             )
             entidad.polyline.width = new ConstantProperty(
@@ -1530,7 +1638,12 @@ function App() {
           entidad.billboard.color = new ConstantProperty(activa ? Color.WHITE : Color.fromCssColorString('#AFC5CF').withAlpha(seleccion ? 0.20 : 0.92))
           entidad.billboard.scale = new ConstantProperty(activa ? 1.7 : (seleccion ? 0.65 : 1))
         }
-        if (entidad.label) entidad.label.show = new ConstantProperty(activa)
+        if (entidad.label) {
+          entidad.label.show = new ConstantProperty(activa)
+          entidad.label.font = new ConstantProperty(
+            activa ? '600 12px Segoe UI, sans-serif' : '11px sans-serif',
+          )
+        }
       })
     })
   }, [anioTemporalActivo, ocultarDuplicadosYSinEstacion, registrosHistoricos, seleccion])
@@ -1611,9 +1724,41 @@ function App() {
         ? 'Año base de la serie'
         : 'Sin pares comparables con dato'
 
+  async function cargarLimitesDepartamentales() {
+    if (fuenteDepartamentos.current || cargaLimitesPromesa.current) {
+      return cargaLimitesPromesa.current
+    }
+    cargaLimitesPromesa.current = (async () => {
+      const viewer = visor.current
+      if (!viewer || viewer.isDestroyed()) return
+      try {
+        const fuente = await GeoJsonDataSource.load(
+          recurso('datos/departamentos_colombia.geojson'),
+          {
+            stroke: Color.fromCssColorString('#65dfff').withAlpha(0.88),
+            fill: Color.fromCssColorString('#082f52').withAlpha(0.035),
+            strokeWidth: 1.35,
+            clampToGround: true,
+          },
+        )
+        if (viewer.isDestroyed()) return
+        fuente.name = 'Límites departamentales · fuente IGAC'
+        viewer.dataSources.add(fuente)
+        fuenteDepartamentos.current = fuente
+        setLimitesListos((cantidad) => cantidad + 1)
+      } catch (error) {
+        if (esErrorAutorizacion(error)) console.debug('ATLAS: límites departamentales opcionales sin autorización.', error)
+        else console.warn('ATLAS: límites departamentales no disponibles.', error)
+      }
+    })()
+    return cargaLimitesPromesa.current
+  }
+
   function enfocarDepartamento(departamento: string) {
     const viewer = visor.current
     if (!viewer || viewer.isDestroyed()) return
+
+    if (departamento) void cargarLimitesDepartamentales()
 
     if (!departamento) {
       viewer.camera.cancelFlight()
@@ -2019,6 +2164,72 @@ function App() {
                   <div className="atlas-detail-field">
                     <span>Concesionario</span>
                     <strong>{ficha.concesionario}</strong>
+                    <small>
+                      Relación peaje–corredor por código de catálogo anterior OETR:
+                      referencia histórica (validación temporal pendiente en el catálogo integrado),
+                      no asignación contractual vigente.
+                    </small>
+                  </div>
+                )}
+
+                {peajeSeleccionado && (
+                  <div className="atlas-detail-field">
+                    <span>Serie anual · tráfico · recaudo</span>
+                    <div style={{ maxHeight: 132, overflowY: 'auto', fontSize: 11, lineHeight: 1.65 }}>
+                      {aniosDisponibles.map((a) => {
+                        const entrada = peajeSeleccionado.anios[String(a)]
+                        return (
+                          <div key={a}>
+                            <strong>{a}</strong>
+                            {entrada ? ` · ${fmtCompacto.format(entrada.t)} veh. · $ ${fmtCompacto.format(entrada.r)}` : ' · sin información en el año'}
+                          </div>
+                        )
+                      })}
+                    </div>
+                    <small>
+                      Años sin información: {aniosSinInfoPeaje.length ? aniosSinInfoPeaje.join(', ') : 'ninguno en la serie publicada'}.
+                    </small>
+                    {anioTemporalActivo !== null && (
+                      <small>
+                        En {anioTemporalActivo}: meses con información {mesesConDatoPeaje.length ? mesesConDatoPeaje.map((m) => ['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO','SEP','OCT','NOV','DIC'][m - 1]).join(', ') : 'ninguno'}
+                        {' · '}sin información: {mesesSinInfoPeaje.length ? mesesSinInfoPeaje.map((m) => ['ENE','FEB','MAR','ABR','MAY','JUN','JUL','AGO','SEP','OCT','NOV','DIC'][m - 1]).join(', ') : 'ninguno'}.
+                      </small>
+                    )}
+                    {ufPeajeSeleccionado && (
+                      <small>
+                        Unidad funcional más cercana (auditoría espacial ANI):{' '}
+                        <strong>{ufPeajeSeleccionado.codigo || 'sin código'}</strong>
+                        {ufPeajeSeleccionado.tramo ? ` — ${ufPeajeSeleccionado.tramo}` : ''}
+                        {ufPeajeSeleccionado.distancia
+                          ? ` · a ${Number(ufPeajeSeleccionado.distancia).toLocaleString('es-CO', { maximumFractionDigits: 2 })} km`
+                          : ''}
+                      </small>
+                    )}
+                  </div>
+                )}
+
+                {ficha && !peajeSeleccionado && (
+                  <div className="atlas-detail-field">
+                    <span>Unidades funcionales · referencia espacial (auditoría ANI)</span>
+                    {peajesCorredorUF.some((r) => ufPorPeaje.has(r.idPeaje)) ? (
+                      <div style={{ maxHeight: 120, overflowY: 'auto', fontSize: 11, lineHeight: 1.6 }}>
+                        {peajesCorredorUF.flatMap((r) => {
+                          const uf = ufPorPeaje.get(r.idPeaje)
+                          return uf ? (
+                            <div key={r.idPeaje}>
+                              {r.nombre}: <strong>{uf.codigo || 'UF sin código'}</strong>
+                              {uf.distancia ? ` · a ${Number(uf.distancia).toLocaleString('es-CO', { maximumFractionDigits: 2 })} km` : ''}
+                            </div>
+                          ) : []
+                        })}
+                      </div>
+                    ) : (
+                      <small>Sin referencia de UF en la auditoría espacial para las estaciones de este corredor.</small>
+                    )}
+                    <small>
+                      La capa oficial SIG de unidades funcionales está inventariada en las fuentes ANI
+                      y pendiente de publicación web; no se presenta como integrada.
+                    </small>
                   </div>
                 )}
               </div>
@@ -2179,6 +2390,19 @@ function App() {
             <span aria-hidden="true">ⓘ</span>
             <span>Fuentes</span>
           </button>
+          <button
+            onClick={() => {
+              const abrir = !adminOETRAbierto
+              setAdminOETRAbierto(abrir)
+              if (abrir) { setPanelCapas(false); setPanelExplorador(false); setPanelIndicadores(false); setPanelMetodologia(false) }
+            }}
+            className={adminOETRAbierto ? 'active' : ''}
+            aria-expanded={adminOETRAbierto}
+            type="button"
+          >
+            <span aria-hidden="true">⇪</span>
+            <span>Actualizar OETR</span>
+          </button>
         </div>
       </>
     )
@@ -2227,6 +2451,12 @@ function App() {
           <button type="button" className={nivelVista === 'colombia' || nivelVista === 'aproximacion' ? "atlas-nav-item atlas-nav-active" : "atlas-nav-item"} onClick={volarColombia}>
             Colombia
           </button>
+          <button type="button" className={nivelVista === 'departamento' ? "atlas-nav-item atlas-nav-active" : "atlas-nav-item"} onClick={() => {
+            if (departamentoSeleccionado) enfocarDepartamento(departamentoSeleccionado)
+            else setNivelVista('departamento')
+          }}>
+            Departamento
+          </button>
           <button type="button" className={nivelVista === 'proyecto' ? "atlas-nav-item atlas-nav-active" : "atlas-nav-item"} onClick={() => {
             if (seleccion) seleccionar(seleccion)
             else {
@@ -2239,32 +2469,28 @@ function App() {
               }, 280)
             }
           }}>
-            Concesión
-          </button>
-          <button type="button" className={nivelVista === 'departamento' ? "atlas-nav-item atlas-nav-active" : "atlas-nav-item"} onClick={() => {
-            if (departamentoSeleccionado) enfocarDepartamento(departamentoSeleccionado)
-            else setNivelVista('departamento')
-          }}>
-            Departamento
+            Corredores
           </button>
           <button type="button" className={nivelVista === 'peaje' ? "atlas-nav-item atlas-nav-active" : "atlas-nav-item"} onClick={() => {
             const registro = registrosHistoricos.find(
               (item) => item.idPeaje === peajeIdSeleccionado
             )
             if (!registro) return
-            const coordenadas = coordenadasGeometriaPeaje(registro.nombre, registro.cod)
+            const coordenadas = registro.ani
+              ? { lat: registro.ani.lat, lon: registro.ani.lon }
+              : coordenadasGeometriaPeaje(registro.nombre, registro.cod)
             seleccionar(registro.cod, coordenadas || undefined)
             setNivelVista('peaje')
             setEstadoMapa(`Peaje seleccionado · ${registro.nombre}`)
           }}>
-            Peaje
+            Estación de peaje
           </button>
           <button
             type="button"
-            className="atlas-nav-item atlas-nav-planned"
-            disabled
-            aria-disabled="true"
-            title="Escena 05 · Observatorio — preparada para una fase posterior"
+            className={observatorioAbierto ? "atlas-nav-item atlas-nav-active" : "atlas-nav-item"}
+            aria-pressed={observatorioAbierto}
+            onClick={() => setObservatorioAbierto(true)}
+            title="Escena 05 · Observatorio de tráfico y recaudo"
           >
             Observatorio
           </button>
@@ -2284,9 +2510,9 @@ function App() {
       <section className="atlas-map-story" aria-label="Relatos del histórico OETR" style={{ maxHeight: 'calc(100dvh - 126px)', overflowY: 'auto', overflowX: 'hidden', overscrollBehavior: 'contain', boxSizing: 'border-box', opacity: faseTransicion === 'fadeOutContext' || faseTransicion === 'cameraFlight' ? 0.12 : 1, transform: faseTransicion === 'fadeOutContext' || faseTransicion === 'cameraFlight' ? 'translateX(-10px) scale(0.985)' : 'translateX(0) scale(1)', transition: 'opacity 420ms ease, transform 420ms cubic-bezier(.2,.75,.25,1)', willChange: 'opacity, transform' }}>
           <span className="atlas-eyebrow">
             {nivelVista === 'peaje' ? 'ESCENA 04 · ESTACIÓN DE PEAJE' :
-             nivelVista === 'departamento' ? 'ESCENA 03 · TERRITORIO' :
-             nivelVista === 'proyecto' ? 'ESCENA 02 · CORREDOR CONCESIONADO' :
-             'ATLAS ANI AVANZA · COLOMBIA'}
+             nivelVista === 'departamento' ? 'ESCENA 02 · DEPARTAMENTO' :
+             nivelVista === 'proyecto' ? 'ESCENA 03 · CORREDORES VIALES' :
+             'ESCENA 01 · COLOMBIA'}
           </span>
           <h1>
             {nivelVista === 'peaje' ? (
@@ -2479,6 +2705,34 @@ function App() {
 
       {panelTerritorio()}
 
+      {observatorioAbierto && (
+        <ObservatorioEscena
+          onCerrar={() => setObservatorioAbierto(false)}
+          registros={registrosHistoricos}
+          anios={aniosDisponibles}
+          anioActivo={anioTemporalActivo}
+          departamento={departamentoSeleccionado}
+          alCambiarDepartamento={(d) => { setDepartamentoSeleccionado(d); setPeajeIdSeleccionado(null) }}
+          corredor={seleccion}
+          alCambiarCorredor={(c) => { setSeleccion(c); setPeajeIdSeleccionado(null) }}
+          peajeId={peajeIdSeleccionado}
+          alCambiarPeaje={(id) => setPeajeIdSeleccionado(id)}
+          relato={relatoActivo}
+          alCambiarRelato={(r) => setRelatoActivo(r)}
+          concesiones={concesiones}
+          departamentosDisponibles={departamentosDisponibles}
+          estadoOETR={estadoOETR}
+        />
+      )}
+
+      {adminOETRAbierto && (
+        <AdminOETR
+          onCerrar={() => setAdminOETRAbierto(false)}
+          recurso={recurso}
+          estadoActual={estadoOETR}
+        />
+      )}
+
       {panelMetodologia && (
         <aside className="atlas-panel atlas-methodology-drawer" aria-label="Fuentes y metodología">
           <div className="atlas-panel-heading">
@@ -2497,6 +2751,8 @@ function App() {
             <div><span>FECHA DE CIERRE DE BASE DE DATOS · TABLERO OPERATIVO OETR</span><strong>22 de abril de 2026</strong><small>Fecha de cierre informada por separado del último periodo actualizado.</small></div>
             <div><span>CORTE DE LA SERIE INTEGRADA ATLAS</span><strong>2026 · {etiquetaMesesCorte}</strong><small>Serie OETR integrada en esta escena; el rango y número de meses se derivan del detalle mensual disponible. Periodo parcial distinto de las fechas de control del tablero operativo.</small></div>
             <div><span>METODOLOGÍA TPDM</span><strong>Promedio diario mensual</strong><small>Tráfico de cada mes dividido por sus días calendario; se promedian los meses con dato del corte. No se imputan meses faltantes.</small></div>
+            <div><span>MOTOR DE ACTUALIZACIÓN OETR</span><strong>{estadoOETR?.consolidado?.periodo_final ? `Corte ${estadoOETR.consolidado.periodo_final}` : 'Corte 2026-09'}</strong><small>Último informe: {estadoOETR?.ultimo_informe?.nombre_archivo ?? '9. Resumen Mensual por estación de Peaje Tráfico y Recaudo 2014 a sep 2026.xlsx'} · Recepción: {estadoOETR?.ultimo_informe?.fecha_recepcion ?? 'no registrada en la versión base'} · SHA-256: {estadoOETR?.ultimo_informe?.sha256 ? `${estadoOETR.ultimo_informe.sha256.slice(0, 16)}…` : '—'}. Cada entrega mensual trae el histórico acumulado: el motor concilia sin sumar informes, conserva versiones y deja los ambiguos en revisión.</small><button type="button" onClick={() => { setPanelMetodologia(false); setAdminOETRAbierto(true) }} style={{ marginTop: 8, padding: '7px 11px', border: '1px solid rgba(88,212,220,.45)', borderRadius: 7, background: 'rgba(88,212,220,.13)', color: '#eaf7f9', fontSize: 11, fontWeight: 700, cursor: 'pointer' }}>Administrar actualización mensual OETR</button></div>
+            <div><span>UNIDADES FUNCIONALES</span><strong>Referencia espacial · auditoría ANI</strong><small>La capa SIG oficial de UF no está publicada en esta web. Se muestra únicamente la UF más cercana por estación según la auditoría espacial de las fuentes ANI, claramente etiquetada; no es una asignación contractual.</small></div>
             <div><span>CONCILIACIÓN DE COBERTURA</span><strong>Universos distintos</strong><small>Referencia operativa: 37 proyectos, 127 peajes y 11 estaciones de conteo. Radar histórico: 60 proyectos, 162 estaciones, 3,4 mil millones de vehículos y 44,8 billones COP acumulados (cifras de referencia del radar). No son denominadores intercambiables: operación activa, estaciones de conteo e inventario histórico responden a coberturas diferentes.</small></div>
           </div>
         </aside>
