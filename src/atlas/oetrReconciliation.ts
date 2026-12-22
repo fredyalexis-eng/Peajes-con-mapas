@@ -157,20 +157,41 @@ const NIVELES: Array<{ nombre: string; clave: string[]; subclave?: string[] }> =
 // ── Normalización ────────────────────────────────────────────────────────────
 
 export function normalizarNumero(valor: unknown): string {
+  // Normalización decimal por texto (sin pasar por Number cuando el valor
+  // viene como texto), para equivaler a la normalización Decimal del motor
+  // canónico en Python ante enteros grandes o decimales con ceros finales.
   if (valor === null || valor === undefined) return ''
   if (typeof valor === 'boolean') throw new Error('booleano no numérico')
+  if (typeof valor === 'bigint') return valor.toString()
+  let txt: string
   if (typeof valor === 'number') {
     if (!Number.isFinite(valor)) throw new Error('número no finito')
-    return Number.isInteger(valor) ? String(valor) : String(valor)
+    txt = String(valor)
+    if (/[eE]/.test(txt)) {
+      // Notación exponencial (fuera del dominio OETR): vía Number.
+      return String(valor)
+    }
+  } else {
+    txt = String(valor).trim().replace(/[\s\u00a0]/g, '')
+    if (txt === '') return ''
+    if (txt.includes(',') && txt.includes('.')) txt = txt.replace(/\./g, '').replace(',', '.')
+    else if (txt.includes(',')) txt = txt.replace(',', '.')
+    if (/[eE]/.test(txt)) {
+      const num = Number(txt)
+      if (Number.isNaN(num)) throw new Error(`no numérico: ${String(valor)}`)
+      txt = String(num)
+      if (/[eE]/.test(txt)) throw new Error(`fuera de rango decimal: ${String(valor)}`)
+    }
   }
-  if (typeof valor === 'bigint') return valor.toString()
-  let txt = String(valor).trim().replace(/[\s\u00a0]/g, '')
-  if (txt === '') return ''
-  if (txt.includes(',') && txt.includes('.')) txt = txt.replace(/\./g, '').replace(',', '.')
-  else if (txt.includes(',')) txt = txt.replace(',', '.')
-  const num = Number(txt)
-  if (Number.isNaN(num)) throw new Error(`no numérico: ${String(valor)}`)
-  return Number.isInteger(num) ? String(num) : String(num)
+  const coincidencia = txt.match(/^(-?)(\d+)(?:\.(\d+))?$/)
+  if (!coincidencia) throw new Error(`no numérico: ${String(valor)}`)
+  const signo = coincidencia[1] === '-' ? '-' : ''
+  const entero = coincidencia[2].replace(/^0+(?=\d)/, '')
+  const fraccion = (coincidencia[3] ?? '').replace(/0+$/, '')
+  if (fraccion === '') {
+    return entero === '0' ? '0' : `${signo}${entero}`
+  }
+  return `${signo}${entero}.${fraccion}`
 }
 
 export function normalizarFecha(valor: unknown): string {

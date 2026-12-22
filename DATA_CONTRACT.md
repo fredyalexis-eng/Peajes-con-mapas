@@ -81,8 +81,16 @@ FechaCorte`.
 
 ## 5. Motor de actualización (implementaciones equivalentes)
 
-- CLI: `tools/oetr/oetr_motor.py` (Python + openpyxl) — `conciliar | aplicar | verificar | reconstruir`.
-- Navegador: `src/atlas/oetrReconciliation.ts` (lógica), `src/atlas/oetrExcel.ts`
-  (lectura Excel con carga diferida), `src/atlas/oetrStore.ts` (respaldo local),
-  `src/atlas/AdminOETR.tsx` (administración). Ambas verificadas contra el
-  consolidado real: reprocesarlo produce 173.806 idénticos y 0 cambios.
+- CLI canónico: `tools/oetr/oetr_motor.py` (Python + openpyxl) —
+  `conciliar | aplicar | verificar | exportar | verificar-paquete | reconstruir`.
+  `aplicar` es transaccional (staging verificado → respaldo → promoción con
+  reversión ante fallo; el libro solo registra al final, sin duplicados).
+- Navegador (solo vista previa en sesión): `src/atlas/oetrReconciliation.ts`
+  (réplica de la lógica canónica; equivalencia probada sobre el fixture dorado
+  compartido `tools/oetr/fixtures/`), `src/atlas/oetrExcel.ts` (lectura Excel
+  con carga diferida) y `src/atlas/AdminOETR.tsx` (conciliación en memoria y
+  descarga de paquete de promoción **sin publicar**). El navegador **no
+  persiste** trabajo entre sesiones (sin IndexedDB ni almacenamiento local) y
+  **no escribe** en Fabric ni en los archivos publicados: la promoción es un
+  paso explícito del operador (CLI `aplicar` recomendado, o copia del paquete
+  verificado). Especificación: `docs/MOTOR_OETR_CANONICO.md`.

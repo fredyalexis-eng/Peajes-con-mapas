@@ -88,8 +88,14 @@ Línea base verificada antes de modificar: `npm run build` OK y `npm run lint` (
    multiconjunto contra el detalle consolidado vigente, clasificación idénticos/nuevos/modificados/
    ausentes/ambiguos/inconsistentes, respaldo previo, aplicación con compuertas de validación,
    regeneración de los agregados web, libro de versiones y reconstrucción de versiones anteriores.
-   Implementación doble y equivalente: CLI Python (`tools/oetr/oetr_motor.py`) y motor en el navegador
-   (`src/atlas/`), para operar en el entorno Fabric sin servidor.
+   Implementación canónica en el CLI Python (`tools/oetr/oetr_motor.py`), transaccional, con
+   reversión ante fallos de promoción; réplica en el navegador (`src/atlas/`) solo para vista previa
+   en memoria de sesión y preparación de paquetes de promoción descargables. La equivalencia entre
+   ambas se prueba sobre un fixture dorado compartido (`tools/oetr/fixtures/`). La corrección de
+   ronda posterior endureció la promoción (respaldo de los ocho archivos publicados, libro sin
+   duplicados, paquete verificado) y retiró la persistencia en navegador (antes IndexedDB) por no
+   ser publicación institucional: ver `docs/MOTOR_OETR_CANONICO.md` y
+   `docs/ACTUALIZACION_MENSUAL_OETR.md`.
 6. **Relieve**: la capa de imagen apunta ahora a las teselas `relieve_diamante/` realmente presentes
    (niveles 5–9); el control de intensidad esmeralda se conserva.
 7. **Contrato de datos**: se crea `DATA_CONTRACT.md` en la raíz (no existía), consolidando rutas, claves
@@ -101,8 +107,10 @@ Línea base verificada antes de modificar: `npm run build` OK y `npm run lint` (
   (están en `.gitignore`); no se muestran como integrados.
 - El terreno 3D (`terreno/`) y el relieve original `relieve_esmeralda/` no están en el repositorio; la app
   degrada sin romper la navegación.
-- La persistencia del motor en navegador usa IndexedDB cuando el entorno lo permite; en contextos que lo
-  bloqueen (p. ej., ciertos iframes), el flujo completo sigue disponible vía descarga de archivos y vía CLI.
+- El navegador no persiste nada entre sesiones ni escribe en Fabric: la aplicación institucional es
+  el CLI `aplicar` sobre el sistema de archivos versionado; el panel solo prepara paquetes de
+  promoción verificables. La publicación en Fabric exige un paso explícito posterior (publicar la
+  app), nunca es automática desde el navegador.
 - La relación corredor↔peaje del catálogo sigue `PENDIENTE_VALIDACION_TEMPORAL`; la plataforma la etiqueta
   como referencia histórica y no la convierte en asignación vigente.
 - Los informes por categoría (`IdCategoriaTarifa`/tarifas) no cambiaron su significado en esta evolución.

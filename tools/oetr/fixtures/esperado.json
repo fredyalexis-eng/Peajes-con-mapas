@@ -1,0 +1,20 @@
+{
+  "descripcion": "Fixture dorado compartido CLI Python (canonico) y motor del navegador. Generado por tools/oetr/oetr_motor.py; verificado por test_oetr_motor.py y test_equivalencia_ts.mjs.",
+  "resumen": {
+    "identicos": 1,
+    "nuevos": 1,
+    "modificados": 2,
+    "ausentesConservados": 3,
+    "ambiguos": 1
+  },
+  "idsReporteNuevos": [
+    "200"
+  ],
+  "huellas": {
+    "nuevos": "c5d9c338b836fdb58716b95d094878d81ea305dd69cbe8d3c90b0f528b64ca2f",
+    "ausentes": "ce36e65919ea2c93091d77c86f54ee49b1034afa2f8d42bd47d508e214f1cd8d",
+    "ambiguos": "98f40ef59f2a49053dff48f43d4cb4a57ab416fef0df97151fe3b37b3707c8b9",
+    "modificadosAntes": "bc4d3bd84eb5ee81fcbeb405e2cbabc8624395698be0599eb4302c19e809f72d",
+    "modificadosDespues": "350a30250cafaf4d5b300f32eaee75bca942e3eeed2104e640db984087cf9224"
+  }
+}

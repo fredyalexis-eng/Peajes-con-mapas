@@ -29,7 +29,9 @@ Requisitos: Node 20+. Sin claves ni servicios pagos: todos los datos viajan en
 
 Cada Excel mensual es acumulado (trae todo el histórico + el mes nuevo): la plataforma
 incluye un **motor de conciliación** que identifica idénticos, nuevos, modificados,
-ausentes conservados y ambiguos, con versionado, respaldo y reconstrucción histórica.
+ausentes conservados y ambiguos, con versionado, respaldo y reconstrucción histórica. La aplicación
+institucional es el CLI Python (transaccional, con reversión); el panel del navegador solo prepara
+la conciliación en sesión y paquetes de promoción descargables, sin publicar nada en Fabric.
 Desde la app: panel **Actualizar OETR**. Por CLI:
 
 ```bash

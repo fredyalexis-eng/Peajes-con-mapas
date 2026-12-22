@@ -36,7 +36,6 @@ import ObservatorioEscena from './atlas/ObservatorioEscena'
 import AdminOETR from './atlas/AdminOETR'
 import {
   parsearCSV,
-  type AgregadoPeaje,
   type EstadoOETRActual,
 } from './atlas/oetrReconciliation'
 
@@ -2731,38 +2730,6 @@ function App() {
           onCerrar={() => setAdminOETRAbierto(false)}
           recurso={recurso}
           estadoActual={estadoOETR}
-          alAplicarAgregadoPeaje={(filas) => {
-            setDatos((previo) => {
-              if (!previo) return previo
-              const porId = new Map<string, AgregadoPeaje[]>()
-              filas.forEach((f) => {
-                const lista = porId.get(f.id_peaje) ?? []
-                lista.push(f)
-                porId.set(f.id_peaje, lista)
-              })
-              const peajes: DatosTR['peajes'] = {}
-              porId.forEach((lista, id) => {
-                const previoPeaje = previo.peajes[id]
-                const aniosMap: Serie = {}
-                lista.forEach((f) => {
-                  const anio = f.periodo.slice(0, 4)
-                  aniosMap[anio] = {
-                    t: (aniosMap[anio]?.t ?? 0) + f.trafico_total,
-                    r: (aniosMap[anio]?.r ?? 0) + f.recaudo_total,
-                  }
-                })
-                peajes[id] = {
-                  nombre: lista[0]?.peaje || previoPeaje?.nombre || `Peaje ${id}`,
-                  idPeaje: Number(id),
-                  cod: previoPeaje?.cod ?? '',
-                  anios: aniosMap,
-                  mensual: lista as unknown as OETRMensual[],
-                }
-              })
-              return { peajes }
-            })
-          }}
-          alActualizarEstado={(estado) => setEstadoOETR(estado)}
         />
       )}
 

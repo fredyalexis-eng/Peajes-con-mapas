@@ -46,7 +46,9 @@ import argparse
 import collections
 import csv
 import hashlib
+import io
 import json
+import os
 import re
 import shutil
 import sys
@@ -662,6 +664,266 @@ def construir_estado(ruta_hash: str, manifiesto: dict, carpeta_oetr: Path, libro
         'nota': manifiesto.get('nota', ''),
     }
 
+# --------------------------------------------------------------------------
+# Utilidades de promoción controlada, libro de versiones y paquetes
+# --------------------------------------------------------------------------
+ARCHIVOS_PUBLICADOS = [
+    'oetr_mensual_nacional.json',
+    'oetr_mensual_peaje.json',
+    'oetr_mensual_proyecto.json',
+    'oetr_mensual_categoria.json',
+    'oetr_manifiesto.json',
+    'oetr_detalle_historico.csv',
+    'oetr_historico_versiones.csv',
+    'oetr_estado_actual.json',
+]
+NOMBRES_AGREGADOS = {
+    'nacional': 'oetr_mensual_nacional.json',
+    'peaje': 'oetr_mensual_peaje.json',
+    'proyecto': 'oetr_mensual_proyecto.json',
+    'categoria': 'oetr_mensual_categoria.json',
+}
+
+
+def _fsync_ruta(ruta: Path):
+    try:
+        with open(ruta, 'r+b') as fh:
+            fh.flush()
+            os.fsync(fh.fileno())
+    except OSError:
+        pass
+
+
+def _linea_libro(entrada: dict) -> str:
+    salida = io.StringIO()
+    w = csv.DictWriter(salida, fieldnames=CAMPOS_LIBRO, extrasaction='ignore',
+                       lineterminator='\n')
+    w.writerow({c: entrada.get(c, '') for c in CAMPOS_LIBRO})
+    return salida.getvalue()
+
+
+def _texto_libro_con_entrada(carpeta_oetr: Path, entrada: dict) -> str:
+    ruta = carpeta_oetr / 'oetr_historico_versiones.csv'
+    if ruta.exists():
+        actual = ruta.read_text(encoding='utf-8-sig')
+        if actual and not actual.endswith('\n'):
+            actual += '\n'
+    else:
+        actual = ','.join(CAMPOS_LIBRO) + '\n'
+    return actual + _linea_libro(entrada)
+
+
+def verificar_libro(carpeta_oetr: Path) -> dict:
+    libro = leer_libro(carpeta_oetr)
+    versiones = [e.get('VersionInforme', '') for e in libro]
+    dup_versiones = sorted(v for v, c in collections.Counter(versiones).items() if c > 1)
+    shas_aplicados = [e.get('Sha256Archivo', '') for e in libro
+                      if e.get('Estado') == 'APLICADO' and e.get('Sha256Archivo')]
+    dup_shas = sorted(s for s, c in collections.Counter(shas_aplicados).items() if c > 1)
+    sin_carpeta = []
+    for e in libro:
+        if e.get('Estado') != 'APLICADO':
+            continue
+        carpeta_rel = e.get('CarpetaVersion', '')
+        if not carpeta_rel or not (carpeta_oetr / carpeta_rel).exists():
+            sin_carpeta.append(e.get('VersionInforme', ''))
+    errores = []
+    if dup_versiones:
+        errores.append(f'Versiones duplicadas en el libro: {dup_versiones}')
+    if dup_shas:
+        errores.append(f'SHA-256 aplicados duplicados en el libro: {dup_shas}')
+    if sin_carpeta:
+        errores.append(f'Versiones APLICADO sin carpeta de evidencia: {sin_carpeta}')
+    manifiesto_ruta = carpeta_oetr / 'oetr_manifiesto.json'
+    estado_ruta = carpeta_oetr / 'oetr_estado_actual.json'
+    detalle_ruta = carpeta_oetr / 'oetr_detalle_historico.csv'
+    if manifiesto_ruta.exists() and estado_ruta.exists():
+        try:
+            manifiesto = json.loads(manifiesto_ruta.read_text(encoding='utf-8-sig'))
+            estado = json.loads(estado_ruta.read_text(encoding='utf-8-sig'))
+            if estado.get('ultimo_informe', {}).get('sha256') != manifiesto.get('sha256_fuente'):
+                errores.append('El estado actual no coincide con el manifiesto (SHA-256 del informe).')
+            if estado.get('consolidado', {}).get('periodo_final') != manifiesto.get('periodo_final'):
+                errores.append('El estado actual no coincide con el manifiesto (periodo final).')
+            if detalle_ruta.exists() and estado.get('consolidado', {}).get('sha256_detalle'):
+                if estado['consolidado']['sha256_detalle'] != sha256_archivo(detalle_ruta):
+                    errores.append('El estado actual no coincide con el detalle publicado (SHA-256).')
+        except (ValueError, OSError) as exc:
+            errores.append(f'No se pudieron contrastar manifiesto/estado: {exc}')
+    return {
+        'registros_libro': len(libro),
+        'versiones_duplicadas': dup_versiones,
+        'sha_aplicados_duplicados': dup_shas,
+        'aplicados_sin_carpeta': sin_carpeta,
+        'errores': errores,
+        'todo_ok': not errores,
+    }
+
+
+def _construir_salida(proc: dict, manifiesto: dict, libro_previo: list[dict],
+                      ruta_informe: Path, fecha_recepcion: str,
+                      fecha_aplicacion: str, sha_detalle: str) -> dict:
+    resultado = proc['resultado']
+    resumen = proc['resumen']
+    historico = proc['historico']
+    filas = list(historico)
+    for m in resultado['modificados']:
+        filas[m['idx_historico']] = {c: m['despues'][c] for c in CAMPOS}
+    filas.extend({c: f[c] for c in CAMPOS} for f in resultado['nuevos'])
+    agregados = generar_agregados(filas)
+    periodos = sorted({f['Periodo'] for f in filas})
+    version = proc['version_informe']
+    manifiesto_actualizado = dict(manifiesto)
+    manifiesto_actualizado.update({
+        'fuente': ruta_informe.name,
+        'sha256_fuente': proc['sha256'],
+        'periodo_inicial': periodos[0] if periodos else '',
+        'periodo_final': periodos[-1] if periodos else '',
+        'cantidad_periodos': len(periodos),
+        'cantidad_reportes': len({f['IdReporte'] for f in filas}),
+        'cantidad_registros_detalle': len(filas),
+        'version_informe': version,
+        'fecha_ultima_actualizacion': fecha_aplicacion,
+        'libro_versiones': 'oetr_historico_versiones.csv',
+        'ultima_conciliacion': {
+            'version': version, 'periodo_corte': resumen['periodo_corte'],
+            'identicos': resumen['identicos'], 'nuevos': resumen['nuevos'],
+            'modificados': resumen['modificados'],
+            'ausentes_conservados': resumen['ausentes_conservados'],
+            'ambiguos': resumen['ambiguos'], 'inconsistentes': resumen['inconsistentes'],
+            'contraste_encabezado': resumen['contraste_encabezado'],
+            'carpeta_version': f'versiones/{version}',
+        },
+    })
+    resultado_validaciones = ('APLICADA_CON_OBSERVACIONES'
+                              if any(v['estado'] != 'OK' for v in proc['validaciones'])
+                              else 'APLICADA')
+    entrada_libro = {
+        'VersionInforme': version, 'ArchivoNombre': ruta_informe.name,
+        'Sha256Archivo': proc['sha256'], 'BytesArchivo': resumen['bytes_archivo'],
+        'FechaRecepcion': fecha_recepcion, 'PeriodoCorte': resumen['periodo_corte'],
+        'Estado': 'APLICADO', 'RegistrosRecibidos': resumen['registros_recibidos'],
+        'RegistrosIdenticos': resumen['identicos'], 'RegistrosNuevos': resumen['nuevos'],
+        'RegistrosModificados': resumen['modificados'],
+        'RegistrosAusentes': resumen['ausentes_conservados'],
+        'RegistrosAmbiguos': resumen['ambiguos'],
+        'RegistrosInconsistentes': resumen['inconsistentes'],
+        'ResultadoValidaciones': resultado_validaciones,
+        'FechaAplicacion': fecha_aplicacion, 'CarpetaVersion': f'versiones/{version}',
+        'Nota': ('Ambiguos e inconsistentes quedan fuera del consolidado y '
+                 'pendientes de revisión; ausentes conservados en el histórico.')
+        if (resumen['ambiguos'] or resumen['inconsistentes']) else '',
+    }
+    estado = construir_estado(
+        sha_detalle, manifiesto_actualizado,
+        Path('.'), libro_previo + [entrada_libro])
+    return {
+        'filas': filas,
+        'agregados': agregados,
+        'manifiesto_actualizado': manifiesto_actualizado,
+        'entrada_libro': entrada_libro,
+        'estado': estado,
+    }
+
+
+def _escribir_evidencia(carpeta_destino: Path, proc: dict):
+    resultado = proc['resultado']
+    escribir_csv(carpeta_destino / 'novedades.csv', resultado['nuevos'], CAMPOS)
+    escribir_csv(carpeta_destino / 'modificados_antes.csv',
+                 [m['antes'] for m in resultado['modificados']], CAMPOS)
+    escribir_csv(carpeta_destino / 'modificados_despues.csv',
+                 [m['despues'] for m in resultado['modificados']], CAMPOS)
+    campos_largos = []
+    for m in resultado['modificados']:
+        for d in m['campos']:
+            campos_largos.append({
+                'NivelConciliacion': m['nivel'], 'IdReporte': m['despues']['IdReporte'],
+                'IdPeaje': m['despues']['IdPeaje'],
+                'IdCategoriaTarifa': m['despues']['IdCategoriaTarifa'],
+                'FechaDesde': m['despues']['FechaDesde'], 'Campo': d['campo'],
+                'ValorAntes': d['antes'], 'ValorDespues': d['despues'],
+            })
+    escribir_csv(carpeta_destino / 'modificados_campos.csv', campos_largos,
+                 ['NivelConciliacion', 'IdReporte', 'IdPeaje', 'IdCategoriaTarifa',
+                  'FechaDesde', 'Campo', 'ValorAntes', 'ValorDespues'])
+    escribir_csv(carpeta_destino / 'ausentes.csv', resultado['ausentes'], CAMPOS)
+    amb_filas = []
+    for a in resultado['ambiguos']:
+        fila = dict(a['fila'])
+        fila['MotivoAmbiguity'] = a['motivo']
+        fila['NivelConciliacion'] = a['nivel']
+        fila['CandidatasHistoricas'] = a['candidatas']
+        amb_filas.append(fila)
+    escribir_csv(carpeta_destino / 'ambiguos.csv', amb_filas,
+                 CAMPOS + ['MotivoAmbiguity', 'NivelConciliacion', 'CandidatasHistoricas'])
+    inc_filas = []
+    for inc in proc['inconsistencias']:
+        fila = dict(inc['fila'])
+        fila['MotivoInconsistencia'] = inc['motivo']
+        fila['FilaRecepcion'] = inc['origen']
+        inc_filas.append(fila)
+    escribir_csv(carpeta_destino / 'inconsistencias.csv', inc_filas,
+                 CAMPOS + ['MotivoInconsistencia', 'FilaRecepcion'])
+
+
+def _texto_promocion_md(version: str, sha_archivo: str, periodo_corte: str) -> str:
+    return (
+        '# Promoción controlada de la versión OETR ' + version + '\n\n'
+        'Este paquete fue **preparado**, no publicado. La publicación institucional '
+        'requiere un paso explícito del operador:\n\n'
+        '1. Archive el Excel original del informe (SHA-256 `' + sha_archivo + '`, '
+        'corte `' + periodo_corte + '`) como evidencia de recepción.\n'
+        '2. Verifique el paquete: `python3 tools/oetr/oetr_motor.py verificar-paquete '
+        '--paquete <esta_carpeta>` debe terminar con `"ok": true`.\n'
+        '3. **Promoción recomendada:** ejecute en el repositorio/correspondencia '
+        'institucional `python3 tools/oetr/oetr_motor.py aplicar --informe <Excel original>`; '
+        'el motor vuelve a conciliar, hace respaldo y promueve atómicamente, o revierte '
+        'si algo falla.\n'
+        '4. **Promoción por copia de archivos (alternativa):** respalde primero los '
+        'archivos publicados actuales, copie los archivos de este paquete a '
+        '`public/datos/oetr/` y vuelva a ejecutar `verificar-paquete` sobre la carpeta '
+        'publicada; luego versione en Git y publique la app en Fabric.\n'
+        '5. Reconstruir versiones anteriores: `python3 tools/oetr/oetr_motor.py '
+        'reconstruir --version <versión> --salida <ruta>.csv`.\n\n'
+        'La aplicación publicada en Fabric (iframe) **no escribe** estos archivos: '
+        'lee la versión institucional ya promovida.\n'
+    )
+
+
+def _comprobar_puertas_aplicacion(proc: dict, carpeta_oetr: Path,
+                                  confirmar_corte_anterior: bool,
+                                  ruta_informe: Path | None = None,
+                                  conservar_original: bool = False) -> dict:
+    if proc['bloqueante']:
+        raise ErrorEstructura('Hay validaciones bloqueantes: no se aplica la actualización.')
+    resumen = proc['resumen']
+    if (resumen['periodo_corte'] < resumen['periodo_max_consolidado']
+            and not confirmar_corte_anterior):
+        raise ErrorEstructura(
+            'El periodo de corte del informe es anterior al consolidado; '
+            'revíselo o use --confirmar-corte-anterior.')
+    version = proc['version_informe']
+    libro_previo = leer_libro(carpeta_oetr)
+    if any(e.get('VersionInforme') == version for e in libro_previo):
+        raise ErrorEstructura(
+            f'La versión {version} ya está registrada en el libro histórico. '
+            'Reprocesarla no duplica registros ni entradas (idempotencia).')
+    if any(e.get('Sha256Archivo') == proc['sha256'] and e.get('Estado') == 'APLICADO'
+           for e in libro_previo):
+        raise ErrorEstructura(
+            'Este mismo archivo (SHA-256) ya fue aplicado; no se duplica la versión.')
+    if (carpeta_oetr / 'versiones' / version).exists():
+        raise ErrorEstructura(
+            f'La versión {version} ya tiene carpeta de evidencia. '
+            'El proceso es idempotente: no se duplica nada.')
+    if ruta_informe is not None and conservar_original:
+        destino = (carpeta_oetr / 'recibidos'
+                   / f'{version}_{ruta_informe.name}')
+        if destino.exists() and sha256_archivo(destino) != proc['sha256']:
+            raise ErrorEstructura(
+                f'Ya existe evidencia distinta para {destino.name}; no se sobrescribe.')
+    return {'version': version, 'libro_previo': libro_previo}
+
 
 # --------------------------------------------------------------------------
 # Orquestación
@@ -757,211 +1019,418 @@ def procesar(ruta_informe: Path, carpeta_oetr: Path, fecha_recepcion: str) -> di
 
 def aplicar(proc: dict, carpeta_oetr: Path, ruta_informe: Path,
             fecha_recepcion: str, conservar_original: bool,
-            confirmar_corte_anterior: bool = False) -> dict:
-    if proc['bloqueante']:
-        raise ErrorEstructura('Hay validaciones bloqueantes: no se aplica la actualización.')
-    resumen = proc['resumen']
-    if (resumen['periodo_corte'] < resumen['periodo_max_consolidado']
-            and not confirmar_corte_anterior):
-        raise ErrorEstructura(
-            'El periodo de corte del informe es anterior al consolidado; '
-            'revíselo o use --confirmar-corte-anterior.')
-    version = proc['version_informe']
-    carpeta_version = carpeta_oetr / 'versiones' / version
-    if carpeta_version.exists():
-        raise ErrorEstructura(f'La versión {version} ya fue aplicada (carpeta existente). '
-                              'El proceso es idempotente: no se duplica nada.')
+            confirmar_corte_anterior: bool = False,
+            _fallar_en_promocion: int | None = None) -> dict:
+    # Promoción transaccional sobre el sistema de archivos institucional:
+    # 1) se prepara TODO en staging y se verifica; 2) se respalda lo publicado;
+    # 3) se promueve con reemplazos atómicos por archivo; 4) si algo falla, se
+    # revierte desde el respaldo y no se registra la versión en el libro.
+    puertas = _comprobar_puertas_aplicacion(
+        proc, carpeta_oetr, confirmar_corte_anterior,
+        ruta_informe=ruta_informe, conservar_original=conservar_original)
+    version = puertas['version']
+    libro_previo = puertas['libro_previo']
     resultado = proc['resultado']
-    historico = proc['historico']
-    detalle_ruta = carpeta_oetr / 'oetr_detalle_historico.csv'
+    resumen = proc['resumen']
     manifiesto_ruta = carpeta_oetr / 'oetr_manifiesto.json'
     manifiesto = json.loads(manifiesto_ruta.read_text(encoding='utf-8-sig')) if manifiesto_ruta.exists() else {}
 
     ahora = datetime.now(timezone.utc).astimezone().isoformat(timespec='seconds')
-    carpeta_version.mkdir(parents=True, exist_ok=True)
+    carpeta_version = carpeta_oetr / 'versiones' / version
+    staging = carpeta_oetr / '.staging' / version
+    destino_original = (carpeta_oetr / 'recibidos'
+                        / f'{version}_{ruta_informe.name}')
+    original_ya_presente = destino_original.exists()
 
-    # 1) Respaldo del estado anterior (antes de tocar nada)
-    respaldo = {
-        'version_nueva': version,
-        'fecha_respaldo': ahora,
-        'detalle_anterior': {
-            'archivo': 'oetr_detalle_historico.csv',
-            'sha256': sha256_archivo(detalle_ruta),
-            'registros': len(historico),
-            'periodo_maximo': resumen['periodo_max_consolidado'],
-        },
-        'manifiesto_anterior_sha256': sha256_archivo(manifiesto_ruta) if manifiesto_ruta.exists() else None,
-        'libro_versiones_hasta': (leer_libro(carpeta_oetr)[-1]['VersionInforme']
-                                  if leer_libro(carpeta_oetr) else None),
-        'conteos_antes': {'registros': len(historico)},
+    promovidos: list[str] = []
+    original_creado = False
+    carpeta_creada = False
+    try:
+        # --- Preparación en staging (no toca lo publicado) ---
+        if staging.exists():
+            shutil.rmtree(staging)
+        staging.mkdir(parents=True)
+        evidencia_stage = staging / 'evidencia'
+        evidencia_stage.mkdir()
+        _escribir_evidencia(evidencia_stage, proc)
+
+        # Detalle primero en staging para conocer su huella real; el estado
+        # se construye con esa huella. El resto de la salida no depende de ella.
+        salida = _construir_salida(proc, manifiesto, libro_previo,
+                                   ruta_informe, fecha_recepcion, ahora,
+                                   sha_detalle='')
+        escribir_csv(staging / 'oetr_detalle_historico.csv',
+                     salida['filas'], CAMPOS)
+        _fsync_ruta(staging / 'oetr_detalle_historico.csv')
+        sha_detalle = sha256_archivo(staging / 'oetr_detalle_historico.csv')
+        salida['estado'] = construir_estado(
+            sha_detalle, salida['manifiesto_actualizado'], carpeta_oetr,
+            libro_previo + [salida['entrada_libro']])
+        for dim, nombre in NOMBRES_AGREGADOS.items():
+            escribir_json(staging / nombre, salida['agregados'][dim])
+            _fsync_ruta(staging / nombre)
+        escribir_json(staging / 'oetr_manifiesto.json', salida['manifiesto_actualizado'])
+        _fsync_ruta(staging / 'oetr_manifiesto.json')
+        escribir_json(staging / 'oetr_estado_actual.json', salida['estado'])
+        _fsync_ruta(staging / 'oetr_estado_actual.json')
+        (staging / 'oetr_historico_versiones.csv').write_text(
+            _texto_libro_con_entrada(carpeta_oetr, salida['entrada_libro']),
+            encoding='utf-8')
+        _fsync_ruta(staging / 'oetr_historico_versiones.csv')
+        if conservar_original:
+            shutil.copyfile(ruta_informe, staging / f'original__{ruta_informe.name}')
+
+        # Verificación del staging ANTES de promover: el detalle staged debe
+        # regenerar exactamente los agregados staged.
+        filas_stage = [{c: f.get(c, '') for c in CAMPOS}
+                       for f in leer_detalle_consolidado(
+                           staging / 'oetr_detalle_historico.csv')]
+        gen_stage = generar_agregados(filas_stage)
+        for dim, nombre in NOMBRES_AGREGADOS.items():
+            staged_json = json.loads((staging / nombre).read_text(encoding='utf-8-sig'))
+            if staged_json != gen_stage[dim]:
+                raise ErrorEstructura(
+                    f'La verificación previa a la promoción falló para {nombre}.')
+
+        # --- Respaldo de lo publicado dentro de la carpeta de versión ---
+        carpeta_version.mkdir(parents=True)
+        carpeta_creada = True
+        respaldo_dir = carpeta_version / 'respaldo'
+        respaldo_dir.mkdir()
+        respaldo_info = []
+        for nombre in ARCHIVOS_PUBLICADOS:
+            origen = carpeta_oetr / nombre
+            if origen.exists():
+                shutil.copyfile(origen, respaldo_dir / nombre)
+                respaldo_info.append({
+                    'archivo': nombre, 'existia': True,
+                    'sha256': sha256_archivo(origen),
+                    'bytes': origen.stat().st_size,
+                })
+            else:
+                respaldo_info.append({'archivo': nombre, 'existia': False})
+        shutil.copytree(evidencia_stage, carpeta_version, dirs_exist_ok=True)
+        respaldo = {
+            'version_nueva': version,
+            'fecha_respaldo': ahora,
+            'promocion': 'transaccional con reversión desde esta carpeta',
+            'archivos_respaldados': respaldo_info,
+            'conteos_antes': {'registros': len(proc['historico'])},
+            'libro_versiones_hasta': (libro_previo[-1]['VersionInforme']
+                                      if libro_previo else None),
+        }
+        escribir_json(carpeta_version / 'respaldo.json', respaldo)
+        escribir_json(carpeta_version / 'resumen_conciliacion.json', {
+            'version_informe': version,
+            'archivo': ruta_informe.name,
+            'sha256': proc['sha256'],
+            'bytes': resumen['bytes_archivo'],
+            'fecha_recepcion': fecha_recepcion,
+            'fecha_aplicacion': ahora,
+            'estado_aplicacion': 'EN_PROMOCION',
+            'formato': proc['meta'],
+            'resumen': resumen,
+            'validaciones': proc['validaciones'],
+            'respaldo': 'respaldo.json',
+            'promocion': {
+                'mecanismo': 'staging + os.replace por archivo + reversión desde respaldo/',
+                'archivos_publicados': ARCHIVOS_PUBLICADOS,
+            },
+        })
+
+        # --- Promoción atómica por archivo (estado actual al final) ---
+        for indice, nombre in enumerate(ARCHIVOS_PUBLICADOS, start=1):
+            if _fallar_en_promocion is not None and indice == _fallar_en_promocion:
+                raise OSError(
+                    f'Fallo simulado de escritura al promover {nombre} '
+                    f'(archivo {indice} de {len(ARCHIVOS_PUBLICADOS)})')
+            os.replace(staging / nombre, carpeta_oetr / nombre)
+            promovidos.append(nombre)
+        if conservar_original and not original_ya_presente:
+            destino_original.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(staging / f'original__{ruta_informe.name}',
+                            destino_original)
+            original_creado = True
+
+        # --- Verificación posterior sobre lo publicado ---
+        verificacion = verificar_agregados(salida['filas'], carpeta_oetr)
+        if not verificacion.get('todo_identico'):
+            raise ErrorEstructura(
+                'La verificación posterior a la promoción detectó diferencias '
+                'entre el detalle y los agregados publicados.')
+        verif_libro = verificar_libro(carpeta_oetr)
+        if not verif_libro['todo_ok']:
+            raise ErrorEstructura(
+                f"El libro de versiones quedó inconsistente: {verif_libro['errores']}")
+        resumen_final = json.loads(
+            (carpeta_version / 'resumen_conciliacion.json').read_text(encoding='utf-8-sig'))
+        resumen_final['estado_aplicacion'] = 'APLICADO'
+        resumen_final['verificacion_agregados'] = verificacion
+        resumen_final['verificacion_libro'] = verif_libro
+        escribir_json(carpeta_version / 'resumen_conciliacion.json', resumen_final)
+    except Exception as exc:
+        # --- Reversión completa desde el respaldo ---
+        errores_rb: list[str] = []
+        if carpeta_creada:
+            for nombre in ARCHIVOS_PUBLICADOS:
+                respaldo_archivo = carpeta_version / 'respaldo' / nombre
+                destino = carpeta_oetr / nombre
+                try:
+                    if respaldo_archivo.exists():
+                        os.replace(respaldo_archivo, destino)
+                    elif nombre in promovidos and destino.exists():
+                        destino.unlink()
+                except OSError as exc_rb:
+                    errores_rb.append(f'{nombre}: {exc_rb}')
+            if original_creado and destino_original.exists():
+                try:
+                    destino_original.unlink()
+                except OSError as exc_rb:
+                    errores_rb.append(f'original recibido: {exc_rb}')
+        shutil.rmtree(staging, ignore_errors=True)
+        if errores_rb:
+            raise ErrorEstructura(
+                f'Falló la promoción ({exc}) y la reversión tuvo errores '
+                f'({errores_rb}). El respaldo recuperable quedó en '
+                f'{carpeta_version}/respaldo; no se registró la versión en el libro.'
+            ) from exc
+        if carpeta_creada:
+            shutil.rmtree(carpeta_version, ignore_errors=True)
+        raise ErrorEstructura(
+            f'Falló la promoción ({exc}); se restauraron los archivos publicados '
+            'desde el respaldo, no se creó carpeta de versión y el libro histórico '
+            'no registró la actualización. Puede reintentar.'
+        ) from exc
+
+    shutil.rmtree(staging, ignore_errors=True)
+    try:
+        (carpeta_oetr / '.staging').rmdir()
+    except OSError:
+        pass
+    return {
+        'version': version,
+        'carpeta_version': str(carpeta_version),
+        'registros_consolidado': len(salida['filas']),
+        'verificacion_agregados': verificacion,
+        'verificacion_libro': verif_libro,
+        'promocion': 'transaccional: staging verificado + os.replace por archivo',
+        'archivos_promovidos': promovidos,
+        'respaldo': respaldo,
     }
-    escribir_json(carpeta_version / 'respaldo.json', respaldo)
-    if manifiesto_ruta.exists():
-        shutil.copyfile(manifiesto_ruta, carpeta_version / 'manifiesto_anterior.json')
 
-    # 2) Archivos de la conciliación
-    escribir_csv(carpeta_version / 'novedades.csv', resultado['nuevos'], CAMPOS)
-    escribir_csv(carpeta_version / 'modificados_antes.csv',
-                 [m['antes'] for m in resultado['modificados']], CAMPOS)
-    escribir_csv(carpeta_version / 'modificados_despues.csv',
-                 [m['despues'] for m in resultado['modificados']], CAMPOS)
-    campos_largos = []
-    for m in resultado['modificados']:
-        for d in m['campos']:
-            campos_largos.append({
-                'NivelConciliacion': m['nivel'], 'IdReporte': m['despues']['IdReporte'],
-                'IdPeaje': m['despues']['IdPeaje'],
-                'IdCategoriaTarifa': m['despues']['IdCategoriaTarifa'],
-                'FechaDesde': m['despues']['FechaDesde'], 'Campo': d['campo'],
-                'ValorAntes': d['antes'], 'ValorDespues': d['despues'],
-            })
-    escribir_csv(carpeta_version / 'modificados_campos.csv', campos_largos,
-                 ['NivelConciliacion', 'IdReporte', 'IdPeaje', 'IdCategoriaTarifa',
-                  'FechaDesde', 'Campo', 'ValorAntes', 'ValorDespues'])
-    escribir_csv(carpeta_version / 'ausentes.csv', resultado['ausentes'], CAMPOS)
-    amb_filas = []
-    for a in resultado['ambiguos']:
-        fila = dict(a['fila'])
-        fila['MotivoAmbiguity'] = a['motivo']
-        fila['NivelConciliacion'] = a['nivel']
-        fila['CandidatasHistoricas'] = a['candidatas']
-        amb_filas.append(fila)
-    escribir_csv(carpeta_version / 'ambiguos.csv', amb_filas,
-                 CAMPOS + ['MotivoAmbiguity', 'NivelConciliacion', 'CandidatasHistoricas'])
-    inc_filas = []
-    for inc in proc['inconsistencias']:
-        fila = dict(inc['fila'])
-        fila['MotivoInconsistencia'] = inc['motivo']
-        fila['FilaRecepcion'] = inc['origen']
-        inc_filas.append(fila)
-    escribir_csv(carpeta_version / 'inconsistencias.csv', inc_filas,
-                 CAMPOS + ['MotivoInconsistencia', 'FilaRecepcion'])
-    escribir_json(carpeta_version / 'resumen_conciliacion.json', {
+
+def exportar(proc: dict, carpeta_oetr: Path, ruta_informe: Path,
+             fecha_recepcion: str, carpeta_salida: Path,
+             confirmar_corte_anterior: bool = False) -> dict:
+    # Prepara un paquete de promoción completo SIN publicar nada: sirve para
+    # inspeccionar en Fabric/navegador y promover luego de forma controlada
+    # (copia de archivos verificada o reaplicación con el CLI).
+    puertas = _comprobar_puertas_aplicacion(
+        proc, carpeta_oetr, confirmar_corte_anterior)
+    version = puertas['version']
+    libro_previo = puertas['libro_previo']
+    resumen = proc['resumen']
+    manifiesto_ruta = carpeta_oetr / 'oetr_manifiesto.json'
+    manifiesto = json.loads(manifiesto_ruta.read_text(encoding='utf-8-sig')) if manifiesto_ruta.exists() else {}
+    ahora = datetime.now(timezone.utc).astimezone().isoformat(timespec='seconds')
+
+    carpeta_salida.mkdir(parents=True, exist_ok=True)
+    salida = _construir_salida(proc, manifiesto, libro_previo, ruta_informe,
+                               fecha_recepcion, ahora, sha_detalle='')
+    escribir_csv(carpeta_salida / 'oetr_detalle_historico.csv',
+                 salida['filas'], CAMPOS)
+    sha_detalle = sha256_archivo(carpeta_salida / 'oetr_detalle_historico.csv')
+    salida['estado'] = construir_estado(
+        sha_detalle, salida['manifiesto_actualizado'], carpeta_oetr,
+        libro_previo + [salida['entrada_libro']])
+    for dim, nombre in NOMBRES_AGREGADOS.items():
+        escribir_json(carpeta_salida / nombre, salida['agregados'][dim])
+    escribir_json(carpeta_salida / 'oetr_manifiesto.json',
+                  salida['manifiesto_actualizado'])
+    escribir_json(carpeta_salida / 'oetr_estado_actual.json', salida['estado'])
+    (carpeta_salida / 'oetr_historico_versiones.csv').write_text(
+        _texto_libro_con_entrada(carpeta_oetr, salida['entrada_libro']),
+        encoding='utf-8')
+    _escribir_evidencia(carpeta_salida, proc)
+    escribir_json(carpeta_salida / 'resumen_conciliacion.json', {
         'version_informe': version,
         'archivo': ruta_informe.name,
         'sha256': proc['sha256'],
         'bytes': resumen['bytes_archivo'],
         'fecha_recepcion': fecha_recepcion,
-        'fecha_aplicacion': ahora,
+        'fecha_preparacion': ahora,
+        'estado_aplicacion': 'PAQUETE_PREPARADO_NO_PUBLICADO',
         'formato': proc['meta'],
         'resumen': resumen,
         'validaciones': proc['validaciones'],
-        'respaldo': 'respaldo.json',
     })
-
-    # 3) Nuevo consolidado vigente: reemplaza modificados, anexa nuevos,
-    #    conserva ausentes y deja fuera ambiguos/inconsistentes.
-    filas = list(historico)
-    for m in resultado['modificados']:
-        filas[m['idx_historico']] = {c: m['despues'][c] for c in CAMPOS}
-    filas.extend({c: f[c] for c in CAMPOS} for f in resultado['nuevos'])
-    escribir_csv(detalle_ruta, filas, CAMPOS)
-
-    # 4) Agregados web regenerados desde el nuevo detalle
-    agregados = generar_agregados(filas)
-    nombres = {'nacional': 'oetr_mensual_nacional.json', 'peaje': 'oetr_mensual_peaje.json',
-               'proyecto': 'oetr_mensual_proyecto.json', 'categoria': 'oetr_mensual_categoria.json'}
-    for dim, nombre in nombres.items():
-        escribir_json(carpeta_oetr / nombre, agregados[dim])
-
-    # 5) Manifiesto y estado actual
-    periodos = sorted({f['Periodo'] for f in filas})
-    manifiesto_actualizado = dict(manifiesto)
-    manifiesto_actualizado.update({
-        'fuente': ruta_informe.name,
-        'sha256_fuente': proc['sha256'],
-        'periodo_inicial': periodos[0] if periodos else '',
-        'periodo_final': periodos[-1] if periodos else '',
-        'cantidad_periodos': len(periodos),
-        'cantidad_reportes': len({f['IdReporte'] for f in filas}),
-        'cantidad_registros_detalle': len(filas),
+    (carpeta_salida / 'PROMOCION.md').write_text(
+        _texto_promocion_md(version, proc['sha256'], resumen['periodo_corte']),
+        encoding='utf-8')
+    entradas = []
+    for ruta in sorted(carpeta_salida.iterdir()):
+        if ruta.is_file() and ruta.name != 'paquete_manifest.json':
+            entradas.append({
+                'archivo': ruta.name,
+                'sha256': sha256_archivo(ruta),
+                'bytes': ruta.stat().st_size,
+            })
+    escribir_json(carpeta_salida / 'paquete_manifest.json', {
+        'producto': 'ATLAS ANI AVANZA - Paquete de promoción OETR (no publicado)',
         'version_informe': version,
-        'fecha_ultima_actualizacion': ahora,
-        'libro_versiones': 'oetr_historico_versiones.csv',
-        'ultima_conciliacion': {
-            'version': version, 'periodo_corte': resumen['periodo_corte'],
-            'identicos': resumen['identicos'], 'nuevos': resumen['nuevos'],
-            'modificados': resumen['modificados'],
-            'ausentes_conservados': resumen['ausentes_conservados'],
-            'ambiguos': resumen['ambiguos'], 'inconsistentes': resumen['inconsistentes'],
-            'contraste_encabezado': resumen['contraste_encabezado'],
-            'carpeta_version': f'versiones/{version}',
-        },
+        'sha256_archivo': proc['sha256'],
+        'periodo_corte': resumen['periodo_corte'],
+        'fecha_preparacion': ahora,
+        'archivos': entradas,
+        'nota': ('Verifique con: python3 tools/oetr/oetr_motor.py '
+                 'verificar-paquete --paquete <carpeta>'),
     })
-    escribir_json(manifiesto_ruta, manifiesto_actualizado)
+    return {
+        'version': version,
+        'carpeta_salida': str(carpeta_salida),
+        'registros_consolidado': len(salida['filas']),
+        'archivos': entradas,
+        'estado_aplicacion': 'PAQUETE_PREPARADO_NO_PUBLICADO',
+    }
 
-    # 6) Libro de versiones (append-only) y estado actual
-    resultado_validaciones = ('BLOQUEANTE' if proc['bloqueante'] else
-                              'APLICADA_CON_OBSERVACIONES' if any(v['estado'] != 'OK' for v in proc['validaciones'])
-                              else 'APLICADA')
-    anexar_libro(carpeta_oetr, {
-        'VersionInforme': version, 'ArchivoNombre': ruta_informe.name,
-        'Sha256Archivo': proc['sha256'], 'BytesArchivo': resumen['bytes_archivo'],
-        'FechaRecepcion': fecha_recepcion, 'PeriodoCorte': resumen['periodo_corte'],
-        'Estado': 'APLICADO', 'RegistrosRecibidos': resumen['registros_recibidos'],
-        'RegistrosIdenticos': resumen['identicos'], 'RegistrosNuevos': resumen['nuevos'],
-        'RegistrosModificados': resumen['modificados'],
-        'RegistrosAusentes': resumen['ausentes_conservados'],
-        'RegistrosAmbiguos': resumen['ambiguos'],
-        'RegistrosInconsistentes': resumen['inconsistentes'],
-        'ResultadoValidaciones': resultado_validaciones,
-        'FechaAplicacion': ahora, 'CarpetaVersion': f'versiones/{version}',
-        'Nota': 'Ambiguos e inconsistentes quedan fuera del consolidado y pendientes de revisión.' if (resumen['ambiguos'] or resumen['inconsistentes']) else '',
-    })
-    libro = leer_libro(carpeta_oetr)
-    escribir_json(carpeta_oetr / 'oetr_estado_actual.json',
-                  construir_estado(sha256_archivo(detalle_ruta), manifiesto_actualizado, carpeta_oetr, libro))
 
-    # 7) Evidencia del archivo original recibido
-    if conservar_original:
-        recibidos = carpeta_oetr / 'recibidos'
-        recibidos.mkdir(parents=True, exist_ok=True)
-        destino = recibidos / f'{version}_{ruta_informe.name}'
-        if not destino.exists():
-            shutil.copyfile(ruta_informe, destino)
-
-    verificacion = verificar_agregados(filas, carpeta_oetr)
-    return {'version': version, 'carpeta_version': str(carpeta_version),
-            'registros_consolidado': len(filas), 'verificacion_agregados': verificacion,
-            'respaldo': respaldo}
-
+def verificar_paquete(carpeta: Path) -> dict:
+    errores: list[str] = []
+    manifiesto_paquete_ruta = carpeta / 'paquete_manifest.json'
+    if not manifiesto_paquete_ruta.exists():
+        return {'ok': False, 'errores': ['Falta paquete_manifest.json en la carpeta.'],
+                'archivos_verificados': 0, 'version_informe': None}
+    try:
+        manifiesto_paquete = json.loads(
+            manifiesto_paquete_ruta.read_text(encoding='utf-8-sig'))
+    except ValueError as exc:
+        return {'ok': False, 'errores': [f'paquete_manifest.json ilegible: {exc}'],
+                'archivos_verificados': 0, 'version_informe': None}
+    entradas = manifiesto_paquete.get('archivos', [])
+    version = manifiesto_paquete.get('version_informe', '')
+    for entrada in entradas:
+        ruta = carpeta / entrada.get('archivo', '')
+        if not ruta.exists():
+            errores.append(f"Falta el archivo del paquete {entrada.get('archivo')}")
+            continue
+        if sha256_archivo(ruta) != entrada.get('sha256'):
+            errores.append(f"SHA-256 no coincide en {entrada.get('archivo')}")
+        if ruta.stat().st_size != entrada.get('bytes'):
+            errores.append(f"Tamaño no coincide en {entrada.get('archivo')}")
+    # El detalle del paquete debe regenerar exactamente sus agregados.
+    detalle_ruta = carpeta / 'oetr_detalle_historico.csv'
+    if detalle_ruta.exists():
+        try:
+            filas = [{c: f.get(c, '') for c in CAMPOS}
+                     for f in leer_detalle_consolidado(detalle_ruta)]
+            gen = generar_agregados(filas)
+            for dim, nombre in NOMBRES_AGREGADOS.items():
+                ruta_json = carpeta / nombre
+                if not ruta_json.exists():
+                    errores.append(f'Falta el agregado {nombre}')
+                elif json.loads(ruta_json.read_text(encoding='utf-8-sig')) != gen[dim]:
+                    errores.append(f'El agregado {nombre} no coincide con el detalle del paquete.')
+        except (ValueError, OSError) as exc:
+            errores.append(f'No se pudo regenerar desde el detalle del paquete: {exc}')
+    # Libro sin duplicados y con la versión del paquete exactamente una vez aplicada.
+    libro = leer_libro(carpeta)
+    versiones_libro = [e.get('VersionInforme', '') for e in libro]
+    if len(versiones_libro) != len(set(versiones_libro)):
+        errores.append('El libro del paquete contiene versiones duplicadas.')
+    coincidencias = [e for e in libro
+                     if e.get('VersionInforme') == version and e.get('Estado') == 'APLICADO']
+    if len(coincidencias) != 1:
+        errores.append(
+            f'La versión {version} debe aparecer una sola vez como APLICADO en '
+            f'el libro del paquete (aparece {len(coincidencias)}).')
+    # Consistencia manifiesto/estado/detalle.
+    try:
+        manifiesto = json.loads((carpeta / 'oetr_manifiesto.json').read_text(encoding='utf-8-sig'))
+        estado = json.loads((carpeta / 'oetr_estado_actual.json').read_text(encoding='utf-8-sig'))
+        if manifiesto.get('version_informe') != version:
+            errores.append('El manifiesto no corresponde a la versión del paquete.')
+        if estado.get('ultimo_informe', {}).get('sha256') != manifiesto.get('sha256_fuente'):
+            errores.append('El estado no coincide con el manifiesto (SHA-256 del informe).')
+        if detalle_ruta.exists() and estado.get('consolidado', {}).get('sha256_detalle') != sha256_archivo(detalle_ruta):
+            errores.append('El estado no coincide con el detalle del paquete (SHA-256).')
+    except (ValueError, OSError, AttributeError) as exc:
+        errores.append(f'No se pudieron contrastar manifiesto/estado del paquete: {exc}')
+    return {
+        'ok': not errores,
+        'errores': errores,
+        'archivos_verificados': len(entradas),
+        'version_informe': version,
+    }
 
 def reconstruir(carpeta_oetr: Path, version_objetivo: str, ruta_salida: Path) -> dict:
-    """Reconstruye el detalle vigente tal como estaba en ``version_objetivo``."""
+    # Reconstruye el detalle vigente tal como estaba en version_objetivo,
+    # deshaciendo en orden inverso cada versión APLICADO posterior con los
+    # archivos de evidencia de su carpeta. Falla si falta evidencia o si una
+    # firma esperada no está: nunca reconstruye en silencio ante inconsistencias.
     libro = leer_libro(carpeta_oetr)
-    versiones = [e['VersionInforme'] for e in libro if e.get('Estado') == 'APLICADO']
-    if version_objetivo not in [e['VersionInforme'] for e in libro]:
+    versiones_libro = [e.get('VersionInforme', '') for e in libro]
+    duplicadas = sorted(v for v, c in collections.Counter(versiones_libro).items() if c > 1)
+    if duplicadas:
+        raise ErrorEstructura(
+            f'El libro histórico tiene versiones duplicadas {duplicadas}; '
+            'corríjalo antes de reconstruir.')
+    if version_objetivo not in versiones_libro:
         raise ErrorEstructura(f'Versión no registrada en el libro: {version_objetivo}')
-    idx = [e['VersionInforme'] for e in libro].index(version_objetivo)
+    idx = versiones_libro.index(version_objetivo)
     posteriores = [e for e in libro[idx + 1:] if e.get('Estado') == 'APLICADO']
     detalle_ruta = carpeta_oetr / 'oetr_detalle_historico.csv'
     filas = [{c: f.get(c, '') for c in CAMPOS} for f in leer_detalle_consolidado(detalle_ruta)]
 
-    def retirar(filas_actuales, buscada):
+    def buscar_indice(filas_actuales, buscada, contexto):
         sig = firma(buscada)
         for i, f in enumerate(filas_actuales):
             if firma(f) == sig:
-                del filas_actuales[i]
-                return True
-        return False
+                return i
+        raise ErrorEstructura(
+            f'Reconstrucción inconsistente en {contexto}: firma no encontrada '
+            f'(IdReporte={buscada.get("IdReporte")} IdPeaje={buscada.get("IdPeaje")} '
+            f'Periodo={buscada.get("Periodo")}).')
 
     for entrada in reversed(posteriores):
-        carpeta_version = carpeta_oetr / entrada.get('CarpetaVersion', f"versiones/{entrada['VersionInforme']}")
+        version_post = entrada['VersionInforme']
+        carpeta_version = (carpeta_oetr / entrada.get('CarpetaVersion', '')
+                           if entrada.get('CarpetaVersion')
+                           else carpeta_oetr / 'versiones' / version_post)
         ruta_nov = carpeta_version / 'novedades.csv'
-        if ruta_nov.exists():
-            for fila in leer_detalle_consolidado(ruta_nov):
-                retirar(filas, {c: fila.get(c, '') for c in CAMPOS})
         ruta_antes = carpeta_version / 'modificados_antes.csv'
         ruta_despues = carpeta_version / 'modificados_despues.csv'
-        if ruta_antes.exists() and ruta_despues.exists():
-            antes = leer_detalle_consolidado(ruta_antes)
-            despues = leer_detalle_consolidado(ruta_despues)
-            for f_antes, f_despues in zip(antes, despues):
-                sig = firma({c: f_despues.get(c, '') for c in CAMPOS})
-                for i, f in enumerate(filas):
-                    if firma(f) == sig:
-                        filas[i] = {c: f_antes.get(c, '') for c in CAMPOS}
-                        break
+        for requerida in (ruta_nov, ruta_antes, ruta_despues):
+            if not requerida.exists():
+                raise ErrorEstructura(
+                    f'Falta evidencia de la versión {version_post} ({requerida.name}); '
+                    'no se puede reconstruir sin pérdida de información.')
+        for fila in leer_detalle_consolidado(ruta_nov):
+            # Multiconjunto: cada novedad retira exactamente una ocurrencia.
+            i = buscar_indice(filas, {c: fila.get(c, '') for c in CAMPOS},
+                              f'novedades de {version_post}')
+            del filas[i]
+        antes = [{c: f.get(c, '') for c in CAMPOS}
+                 for f in leer_detalle_consolidado(ruta_antes)]
+        despues = [{c: f.get(c, '') for c in CAMPOS}
+                   for f in leer_detalle_consolidado(ruta_despues)]
+        if len(antes) != len(despues):
+            raise ErrorEstructura(
+                f'Evidencia inconsistente en {version_post}: modificados_antes '
+                f'tiene {len(antes)} filas y modificados_despues {len(despues)}.')
+        # Emparejar por firma_despues (multiconjunto), sin depender del orden.
+        cola_por_firma: dict[str, list[dict]] = collections.defaultdict(list)
+        for f_antes, f_despues in zip(antes, despues):
+            cola_por_firma[firma(f_despues)].append(f_antes)
+        for i in range(len(filas)):
+            sig = firma(filas[i])
+            if sig in cola_por_firma and cola_por_firma[sig]:
+                filas[i] = cola_por_firma[sig].pop(0)
+        restantes = {s: len(v) for s, v in cola_por_firma.items() if v}
+        if restantes:
+            raise ErrorEstructura(
+                f'Reconstrucción inconsistente en {version_post}: quedan '
+                f'{sum(restantes.values())} firmas modificadas sin correspondencia '
+                'en el detalle vigente.')
     escribir_csv(ruta_salida, filas, CAMPOS)
     return {'version_objetivo': version_objetivo, 'versiones_revertidas': len(posteriores),
             'registros': len(filas), 'salida': str(ruta_salida)}
@@ -984,6 +1453,9 @@ def main(argv=None) -> int:
     p_app.add_argument('--no-conservar-original', action='store_true',
                        help='No copiar el archivo original a recibidos/')
     p_app.add_argument('--confirmar-corte-anterior', action='store_true')
+    p_app.add_argument('--simular-fallo-en-promocion', type=int, default=None,
+                       help='SOLO PRUEBAS: falla al promover el archivo N (verifica la reversión)',
+                       metavar='N')
 
     p_ver = sub.add_parser('verificar', help='Regenera agregados desde el detalle y los compara con los JSON vigentes')
     p_ver.add_argument('--oetr-dir', default=None)
@@ -993,19 +1465,33 @@ def main(argv=None) -> int:
     p_rec.add_argument('--salida', required=True)
     p_rec.add_argument('--oetr-dir', default=None)
 
+    p_exp = sub.add_parser('exportar', help='Prepara un paquete de promoción verificado SIN publicar')
+    p_exp.add_argument('--informe', required=True)
+    p_exp.add_argument('--salida', required=True, help='Carpeta destino del paquete')
+    p_exp.add_argument('--fecha-recepcion', default=None)
+    p_exp.add_argument('--oetr-dir', default=None)
+    p_exp.add_argument('--confirmar-corte-anterior', action='store_true')
+
+    p_vp = sub.add_parser('verificar-paquete', help='Verifica un paquete de promoción (SHA-256, agregados, libro, estado)')
+    p_vp.add_argument('--paquete', required=True, help='Carpeta del paquete')
+
     args = parser.parse_args(argv)
-    carpeta_oetr = Path(getattr(args, 'oetr_dir', None) or parser.parse_args(argv).oetr_dir
-                        if False else (getattr(args, 'oetr_dir', None) or 'public/datos/oetr'))
-    # La carpeta puede venir en el parser global o en el subcomando.
-    if getattr(args, 'oetr_dir', None):
-        carpeta_oetr = Path(args.oetr_dir)
+    carpeta_oetr = Path(getattr(args, 'oetr_dir', None) or 'public/datos/oetr')
+
+    if args.comando == 'verificar-paquete':
+        resultado_paq = verificar_paquete(Path(args.paquete))
+        print(json.dumps(resultado_paq, ensure_ascii=False, indent=2))
+        return 0 if resultado_paq.get('ok') else 3
 
     if args.comando == 'verificar':
         filas = [{c: f.get(c, '') for c in CAMPOS}
                  for f in leer_detalle_consolidado(carpeta_oetr / 'oetr_detalle_historico.csv')]
         verif = verificar_agregados(filas, carpeta_oetr)
+        verif_libro = verificar_libro(carpeta_oetr)
+        verif['libro'] = verif_libro
+        verif['todo_ok'] = bool(verif.get('todo_identico')) and verif_libro['todo_ok']
         print(json.dumps(verif, ensure_ascii=False, indent=2))
-        return 0 if verif.get('todo_identico') else 3
+        return 0 if verif.get('todo_ok') else 3
 
     if args.comando == 'reconstruir':
         salida = reconstruir(carpeta_oetr, args.version, Path(args.salida))
@@ -1032,11 +1518,24 @@ def main(argv=None) -> int:
               file=sys.stderr)
         return 2 if proc['bloqueante'] else 0
 
+    if args.comando == 'exportar':
+        try:
+            salida_exp = exportar(proc, carpeta_oetr, ruta_informe, fecha_recepcion,
+                                  Path(args.salida),
+                                  confirmar_corte_anterior=args.confirmar_corte_anterior)
+        except ErrorEstructura as exc:
+            print(f'NO EXPORTADO: {exc}', file=sys.stderr)
+            return 2
+        print(json.dumps(salida_exp, ensure_ascii=False, indent=2))
+        return 0
+
     # aplicar
     try:
         salida = aplicar(proc, carpeta_oetr, ruta_informe, fecha_recepcion,
                          conservar_original=not args.no_conservar_original,
-                         confirmar_corte_anterior=args.confirmar_corte_anterior)
+                         confirmar_corte_anterior=args.confirmar_corte_anterior,
+                         _fallar_en_promocion=getattr(
+                             args, 'simular_fallo_en_promocion', None))
     except ErrorEstructura as exc:
         print(f'NO APLICADO: {exc}', file=sys.stderr)
         return 2

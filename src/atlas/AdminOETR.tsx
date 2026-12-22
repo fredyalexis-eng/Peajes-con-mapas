@@ -1,13 +1,24 @@
-// Administración de fuentes OETR · Motor de actualización mensual
+// Administración de fuentes OETR · Preparación de paquetes de promoción
 // ATLAS INFINITO · ANI AVANZA
 //
-// Flujo: recibir Excel acumulado → huella SHA-256 y fecha de recepción →
-// validar estructura → conciliar contra el detalle consolidado vigente →
-// revisar novedades/correcciones/ambiguos → respaldo → aplicar (idempotente)
-// → descargar los archivos resultantes para publicar la nueva versión.
-// Nada se aplica en silencio: las compuertas de validación bloquean si hay
-// errores y todo cambio queda registrado en el libro de versiones.
-
+// MODELO DE PERSISTENCIA (sin simulaciones):
+// · Este panel trabaja SOLO en memoria de sesión: carga el consolidado
+//   publicado, concilia en vista previa y prepara un paquete de archivos
+//   descargable. No escribe en Microsoft Fabric ni en los archivos
+//   publicados, y no usa IndexedDB como mecanismo definitivo.
+// · La publicación institucional es un paso explícito y controlado del
+//   operador: (a) promoción recomendada con el CLI canónico
+//   `tools/oetr/oetr_motor.py aplicar` (respaldo + promoción atómica +
+//   reversión ante fallos), o (b) copia verificada de los archivos del
+//   paquete validada con `verificar-paquete`.
+// · La app publicada en Fabric (iframe) solo LEE la versión institucional
+//   ya promovida en `public/datos/oetr/`.
+//
+// Flujo: recibir Excel acumulado → SHA-256 y fecha de recepción → validar
+// estructura → conciliar contra el consolidado → revisar novedades,
+// correcciones y ambiguos → preparar paquete (descargas) → promover fuera
+// del navegador. Nada se afirma como publicado desde esta pantalla.
+//
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
   CAMPOS_DETALLE,
@@ -22,10 +33,6 @@ import {
   serializarCSV,
   sha256DeBuffer,
   sha256DeTexto,
-  type AgregadoCategoria,
-  type AgregadoNacional,
-  type AgregadoPeaje,
-  type AgregadoProyecto,
   type EstadoOETRActual,
   type FilaDetalle,
   type Inconsistencia,
@@ -33,14 +40,6 @@ import {
   type ValidacionConciliacion,
 } from './oetrReconciliation'
 import { leerInformeExcel } from './oetrExcel'
-import {
-  guardarArchivoOriginal,
-  guardarRespaldoTexto,
-  guardarVersion,
-  listarVersiones,
-  persistenciaDisponible,
-  type VersionRegistrada,
-} from './oetrStore'
 
 const fmt = new Intl.NumberFormat('es-CO', { maximumFractionDigits: 0 })
 const numero = (v: number) => fmt.format(v || 0)
@@ -52,27 +51,26 @@ interface ArchivoMeta {
   fechaRecepcion: string
 }
 
-interface AplicacionRealizada {
+interface ArchivoPaquete {
+  nombre: string
+  contenido: string
+  tipo: string
+  sha256: string
+  bytes: number
+}
+
+interface PaquetePreparado {
   version: string
-  fechaAplicacion: string
-  agregados: {
-    nacional: AgregadoNacional[]
-    peaje: AgregadoPeaje[]
-    proyecto: AgregadoProyecto[]
-    categoria: AgregadoCategoria[]
-  }
-  estadoNuevo: EstadoOETRActual
-  lineaLibro: string
+  fechaPreparacion: string
   shaDetalleAnterior: string | null
   registrosDetalleAnterior: number
+  archivos: ArchivoPaquete[]
 }
 
 interface Props {
   onCerrar: () => void
   recurso: (ruta: string) => string
   estadoActual: EstadoOETRActual | null
-  alAplicarAgregadoPeaje: (filas: AgregadoPeaje[]) => void
-  alActualizarEstado: (estado: EstadoOETRActual) => void
 }
 
 const ESTILO = `
@@ -116,6 +114,14 @@ color:#eaf7f9;font-size:13px;font-weight:700;cursor:pointer}
 @media(max-width:640px){.atlas-admin-resumen{grid-template-columns:repeat(2,minmax(0,1fr))}}
 `
 
+const LIBRO_CAMPOS = [
+  'VersionInforme', 'ArchivoNombre', 'Sha256Archivo', 'BytesArchivo',
+  'FechaRecepcion', 'PeriodoCorte', 'Estado', 'RegistrosRecibidos',
+  'RegistrosIdenticos', 'RegistrosNuevos', 'RegistrosModificados',
+  'RegistrosAusentes', 'RegistrosAmbiguos', 'RegistrosInconsistentes',
+  'ResultadoValidaciones', 'FechaAplicacion', 'CarpetaVersion', 'Nota',
+]
+
 const CAMPOS_PREVIEW = ['Periodo', 'IdPeaje', 'Peaje', 'IdCategoriaTarifa', 'FechaDesde', 'FechaHasta', 'TraficoTotal', 'RecaudoTotal']
 
 function TablaPreview({ titulo, filas }: { titulo: string; filas: FilaDetalle[] }) {
@@ -143,7 +149,7 @@ function TablaPreview({ titulo, filas }: { titulo: string; filas: FilaDetalle[] 
 }
 
 export default function AdminOETR(props: Props) {
-  const { onCerrar, recurso, estadoActual, alAplicarAgregadoPeaje, alActualizarEstado } = props
+  const { onCerrar, recurso, estadoActual } = props
 
   const [historico, setHistorico] = useState<FilaDetalle[] | null>(null)
   const [historicoAvisos, setHistoricoAvisos] = useState(0)
@@ -158,15 +164,15 @@ export default function AdminOETR(props: Props) {
   const [validaciones, setValidaciones] = useState<ValidacionConciliacion[]>([])
   const [bloqueante, setBloqueante] = useState(false)
   const [avisosFilas, setAvisosFilas] = useState(0)
-  const [confirmoAplicacion, setConfirmoAplicacion] = useState(false)
+  const [confirmoPreparacion, setConfirmoPreparacion] = useState(false)
   const [confirmoCorteAnterior, setConfirmoCorteAnterior] = useState(false)
-  const [aplicado, setAplicado] = useState<AplicacionRealizada | null>(null)
+  const [paquete, setPaquete] = useState<PaquetePreparado | null>(null)
   const [respaldoFilas, setRespaldoFilas] = useState<FilaDetalle[] | null>(null)
-  const [restaurado, setRestaurado] = useState(false)
+  const [preparacionDescartada, setPreparacionDescartada] = useState(false)
   const [ocupado, setOcupado] = useState('')
   const [error, setError] = useState('')
-  const [persistenciaOK, setPersistenciaOK] = useState<boolean | null>(null)
-  const [versionesLocales, setVersionesLocales] = useState<VersionRegistrada[]>([])
+  const [manifiestoPrevio, setManifiestoPrevio] = useState<Record<string, unknown> | null>(null)
+  const [versionesPreparadas, setVersionesPreparadas] = useState<string[]>([])
   const [libroTexto, setLibroTexto] = useState('')
 
   useEffect(() => {
@@ -199,13 +205,11 @@ export default function AdminOETR(props: Props) {
         if (respLibro.ok && !cancelado) setLibroTexto(await respLibro.text())
       } catch { /* el libro es informativo; su ausencia no bloquea el motor */ }
       try {
-        const disponible = await persistenciaDisponible()
-        if (!cancelado) setPersistenciaOK(disponible)
-        const lista = await listarVersiones()
-        if (!cancelado) setVersionesLocales(lista)
-      } catch {
-        if (!cancelado) setPersistenciaOK(false)
-      }
+        const respManifiesto = await fetch(recurso('datos/oetr/oetr_manifiesto.json'))
+        if (respManifiesto.ok && !cancelado) {
+          setManifiestoPrevio((await respManifiesto.json()) as Record<string, unknown>)
+        }
+      } catch { /* sin manifiesto previo el paquete se construye desde el estado vigente */ }
     })()
     return () => { cancelado = true }
   }, [recurso])
@@ -219,7 +223,8 @@ export default function AdminOETR(props: Props) {
     const delLibro = libroTexto
       ? parsearCSV(libroTexto).slice(1).map((fila) => ({
           version: fila[0] ?? '', corte: fila[5] ?? '', estado: fila[6] ?? '',
-          recibidos: fila[7] ?? '', fechaRecepcion: fila[4] ?? '', fechaAplicacion: fila[15] ?? '',
+          recibidos: fila[7] ?? '', sha: fila[2] ?? '',
+          fechaRecepcion: fila[4] ?? '', fechaAplicacion: fila[15] ?? '',
         }))
       : []
     return delLibro
@@ -230,8 +235,19 @@ export default function AdminOETR(props: Props) {
     resultado.resumen.periodoCorte < resultado.resumen.periodoMaxConsolidado,
   )
 
-  const puedeAplicar = Boolean(
-    resultado && !bloqueante && historico && confirmoAplicacion &&
+  const versionCandidata = resultado && archivoMeta?.sha256
+    ? `${resultado.resumen.periodoCorte || 'sin-periodo'}-${archivoMeta.sha256.slice(0, 8)}`
+    : null
+  const versionDuplicada = Boolean(
+    versionCandidata && (
+      versionesVisibles.some((v) => v.version === versionCandidata ||
+        (archivoMeta?.sha256 && v.sha === archivoMeta.sha256)) ||
+      versionesPreparadas.includes(versionCandidata)
+    ),
+  )
+  const puedePreparar = Boolean(
+    resultado && !bloqueante && historico && archivoMeta?.sha256 &&
+    confirmoPreparacion && !versionDuplicada &&
     (!necesitaConfirmarCorte || confirmoCorteAnterior),
   )
 
@@ -241,9 +257,9 @@ export default function AdminOETR(props: Props) {
     setArchivoMeta(null)
     setCrudas(null)
     setResultado(null)
-    setAplicado(null)
+    setPaquete(null)
     setRespaldoFilas(null)
-    setRestaurado(false)
+    setPreparacionDescartada(false)
     if (!file) return
     const fechaRecepcion = new Date().toISOString()
     let sha: string | null = null
@@ -280,8 +296,8 @@ export default function AdminOETR(props: Props) {
         throw new Error('Formato no soportado. Cargue el Excel mensual acumulado (.xlsx) o un CSV de detalle.')
       }
       setResultado(null)
-      setAplicado(null)
-      setConfirmoAplicacion(false)
+      setPaquete(null)
+      setConfirmoPreparacion(false)
       setConfirmoCorteAnterior(false)
     } catch (e) {
       setError(e instanceof Error ? e.message : 'No se pudo leer el archivo.')
@@ -321,7 +337,7 @@ export default function AdminOETR(props: Props) {
             estado: incs.length === 0 ? 'OK' : 'ERROR',
             detalle: incs.length === 0
               ? 'Todas las filas tienen IdReporte, IdPeaje, categoría, fechas y totales válidos (>= 0).'
-              : `${numero(incs.length)} fila(s) con inconsistencias: no concilian ni se incorporan; la aplicación queda bloqueada hasta corregir la fuente.`,
+              : `${numero(incs.length)} fila(s) con inconsistencias: no concilian ni se incorporan; la preparación del paquete queda bloqueada hasta corregir la fuente.`,
           },
           {
             regla: 'Periodo de corte frente al consolidado',
@@ -361,9 +377,9 @@ export default function AdminOETR(props: Props) {
         setResultado(res)
         setValidaciones(vals)
         setBloqueante(vals.some((v) => v.estado === 'ERROR') || informe.length === 0)
-        setConfirmoAplicacion(false)
+        setConfirmoPreparacion(false)
         setConfirmoCorteAnterior(false)
-        setAplicado(null)
+        setPaquete(null)
       } catch (e) {
         setError(e instanceof Error ? e.message : 'Falló la conciliación.')
       } finally {
@@ -372,44 +388,77 @@ export default function AdminOETR(props: Props) {
     }, 30)
   }
 
-  async function aplicarActualizacion() {
+  async function prepararPaquetePromocion() {
     if (!historico || !resultado || !archivoMeta) return
+    if (!archivoMeta.sha256) {
+      setError('Se requiere el SHA-256 del archivo para preparar la promoción. '
+        + 'El contexto actual no permite calcularlo (crypto.subtle): use HTTPS o el CLI canónico '
+        + '(`tools/oetr/oetr_motor.py aplicar`), que es la vía institucional de publicación.')
+      return
+    }
+    if (versionDuplicada) {
+      setError(`La versión ${versionCandidata} ya está registrada en el libro histórico `
+        + 'publicado o ya fue preparada en esta sesión. Reprocesar el mismo archivo es '
+        + 'idempotente: no duplica registros ni entradas del libro; genere el paquete solo '
+        + 'si la promoción con el CLI aún no la registró y verifique con verificar_libro.')
+      return
+    }
+    const version = versionCandidata as string
     setError('')
-    setOcupado('Creando respaldo y aplicando la actualización validada…')
+    setOcupado('Preparando el paquete de promoción en memoria de sesión (no se publica nada)…')
     await new Promise((resolve) => window.setTimeout(resolve, 30))
     try {
-      const versionBase = resultado.resumen.periodoCorte || 'sin-periodo'
-      const version = `${versionBase}-${(archivoMeta.sha256 ?? 'manual').slice(0, 8)}`
-      const fechaAplicacion = new Date().toISOString()
+      const fechaPreparacion = new Date().toISOString()
 
-      // 1) Respaldo del estado anterior, antes de tocar nada.
+      // Respaldo de trabajo EN MEMORIA DE SESIÓN (descargable en el paquete).
+      // No es el respaldo institucional: ese lo crea el CLI al promover.
       const textoPrevio = serializarCSV(historico, CAMPOS_DETALLE)
       let shaPrevio: string | null = null
       try { shaPrevio = await sha256DeTexto(textoPrevio) } catch { shaPrevio = null }
-      const persistido = await guardarRespaldoTexto(textoPrevio)
-      if (archivo) await guardarArchivoOriginal(archivo.name, archivo)
       setRespaldoFilas(historico)
 
-      // 2) Aplicación idempotente sobre la copia de trabajo.
       const nuevasFilas = aplicarConciliacion(historico, resultado)
       const agregados = generarAgregados(nuevasFilas)
       const textoNuevo = serializarCSV(nuevasFilas, CAMPOS_DETALLE)
-      let shaNuevo: string | null = null
-      try { shaNuevo = await sha256DeTexto(textoNuevo) } catch { shaNuevo = null }
+      const shaNuevo = await sha256DeTexto(textoNuevo)
 
       const periodoInicial = nuevasFilas.reduce((min, f) => (f.Periodo && f.Periodo < min ? f.Periodo : min), '9999-99')
       const periodoFinal = nuevasFilas.reduce((max, f) => (f.Periodo > max ? f.Periodo : max), '')
+      const manifiestoNuevo: Record<string, unknown> = {
+        ...manifiestoPrevio,
+        fuente: archivoMeta.nombre,
+        sha256_fuente: archivoMeta.sha256,
+        periodo_inicial: periodoInicial === '9999-99' ? '' : periodoInicial,
+        periodo_final: periodoFinal,
+        cantidad_periodos: new Set(nuevasFilas.map((f) => f.Periodo)).size,
+        cantidad_reportes: new Set(nuevasFilas.map((f) => f.IdReporte)).size,
+        cantidad_registros_detalle: nuevasFilas.length,
+        version_informe: version,
+        fecha_ultima_actualizacion: fechaPreparacion,
+        libro_versiones: 'oetr_historico_versiones.csv',
+        ultima_conciliacion: {
+          version_informe: version,
+          periodo_corte: resultado.resumen.periodoCorte,
+          identicos: resultado.resumen.identicos,
+          nuevos: resultado.resumen.nuevos,
+          modificados: resultado.resumen.modificados,
+          ausentes_conservados: resultado.resumen.ausentesConservados,
+          ambiguos: resultado.resumen.ambiguos,
+          inconsistentes: resultado.resumen.inconsistentes,
+          carpeta_version: `versiones/${version}`,
+        },
+      }
       const estadoNuevo: EstadoOETRActual = {
         ...estadoActual,
         ultimo_informe: {
           nombre_archivo: archivoMeta.nombre,
-          sha256: archivoMeta.sha256 ?? '',
+          sha256: archivoMeta.sha256,
           periodo_corte: resultado.resumen.periodoCorte,
           fecha_recepcion: archivoMeta.fechaRecepcion,
         },
         consolidado: {
           detalle_csv: 'oetr_detalle_historico.csv',
-          sha256_detalle: shaNuevo ?? '',
+          sha256_detalle: shaNuevo,
           cantidad_registros_detalle: nuevasFilas.length,
           cantidad_reportes: new Set(nuevasFilas.map((f) => f.IdReporte)).size,
           periodo_inicial: periodoInicial === '9999-99' ? '' : periodoInicial,
@@ -429,70 +478,154 @@ export default function AdminOETR(props: Props) {
       }
 
       const lineaLibro = [
-        version, archivoMeta.nombre, archivoMeta.sha256 ?? '', String(archivoMeta.bytes),
+        version, archivoMeta.nombre, archivoMeta.sha256, String(archivoMeta.bytes),
         archivoMeta.fechaRecepcion, resultado.resumen.periodoCorte, 'APLICADO',
         String(crudas?.length ?? resultado.resumen.registrosInforme),
         String(resultado.resumen.identicos), String(resultado.resumen.nuevos),
         String(resultado.resumen.modificados), String(resultado.resumen.ausentesConservados),
         String(resultado.resumen.ambiguos), String(resultado.resumen.inconsistentes),
-        bloqueante ? 'BLOQUEANTE' : validaciones.some((v) => v.estado !== 'OK') ? 'APLICADA_CON_OBSERVACIONES' : 'APLICADA',
-        fechaAplicacion, `versiones/${version}`,
-        resultado.resumen.ambiguos > 0 ? 'Ambiguos pendientes de revisión, fuera del consolidado.' : '',
+        validaciones.some((v) => v.estado !== 'OK') ? 'APLICADA_CON_OBSERVACIONES' : 'APLICADA',
+        fechaPreparacion, `versiones/${version}`,
+        resultado.resumen.ambiguos > 0
+          ? 'Ambiguos pendientes de revisión, fuera del consolidado; ausentes conservados.'
+          : '',
       ].map((v) => (/[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v)).join(',')
+      const libroBase = libroTexto.trimEnd()
+      const libroTextoNuevo = libroBase
+        ? `${libroBase}\n${lineaLibro}\n`
+        : `${LIBRO_CAMPOS.join(',')}\n${lineaLibro}\n`
 
-      const metaVersion: VersionRegistrada = {
-        versionInforme: version,
-        archivoNombre: archivoMeta.nombre,
-        sha256Archivo: archivoMeta.sha256 ?? '',
-        bytesArchivo: archivoMeta.bytes,
-        fechaRecepcion: archivoMeta.fechaRecepcion,
-        periodoCorte: resultado.resumen.periodoCorte,
-        estado: 'APLICADO',
-        registrosRecibidos: crudas?.length ?? resultado.resumen.registrosInforme,
-        registrosIdenticos: resultado.resumen.identicos,
-        registrosNuevos: resultado.resumen.nuevos,
-        registrosModificados: resultado.resumen.modificados,
-        registrosAusentes: resultado.resumen.ausentesConservados,
-        registrosAmbiguos: resultado.resumen.ambiguos,
-        registrosInconsistentes: resultado.resumen.inconsistentes,
-        resultadoValidaciones: validaciones.some((v) => v.estado !== 'OK') ? 'APLICADA_CON_OBSERVACIONES' : 'APLICADA',
-        fechaAplicacion,
-        nota: persistido
-          ? 'Respaldo del consolidado previo guardado en este navegador.'
-          : 'Respaldo en memoria de sesión (IndexedDB no disponible en este contexto).',
+      const modificadosCampos: FilaDetalle[] = []
+      resultado.modificados.forEach((m) => m.campos.forEach((c) => modificadosCampos.push({
+        NivelConciliacion: m.nivel,
+        IdReporte: m.despues.IdReporte,
+        IdPeaje: m.despues.IdPeaje,
+        IdCategoriaTarifa: m.despues.IdCategoriaTarifa,
+        FechaDesde: m.despues.FechaDesde,
+        Campo: c.campo,
+        ValorAntes: c.antes,
+        ValorDespues: c.despues,
+      })))
+      const resumenTexto = JSON.stringify({
+        version_informe: version,
+        estado_aplicacion: 'PAQUETE_PREPARADO_NO_PUBLICADO',
+        fecha_preparacion: fechaPreparacion,
+        archivo: archivoMeta,
+        resumen: resultado.resumen,
+        validaciones,
+        respaldo_sesion: {
+          sha256_detalle_anterior: shaPrevio,
+          registros_anteriores: historico.length,
+          nota: 'Copia de trabajo de la sesión; el respaldo institucional lo crea el CLI al promover.',
+        },
+      }, null, 2)
+      const promocionTexto = [
+        `# Promoción controlada de la versión OETR ${version}`,
+        '',
+        'Este paquete fue **preparado desde el navegador**, no publicado. La app en',
+        'Microsoft Fabric (iframe) solo lee los archivos publicados y no escribe en ellos.',
+        '',
+        `Informe: ${archivoMeta.nombre}`,
+        `SHA-256: ${archivoMeta.sha256}`,
+        `Periodo de corte: ${resultado.resumen.periodoCorte}`,
+        `Fecha de preparación del paquete: ${fechaPreparacion}`,
+        '',
+        'Promoción recomendada (institucional): ejecute en el repositorio el CLI canónico',
+        'con el mismo Excel original; vuelve a conciliar, respalda, promueve atómicamente',
+        'o revierte ante fallos, conserva el original y registra el libro de versiones:',
+        '',
+        '    python3 tools/oetr/oetr_motor.py aplicar --informe "<Excel original>"',
+        '',
+        'Promoción por copia de archivos (alternativa controlada):',
+        '1) verifique este paquete con `verificar-paquete` (debe dar `"ok": true`);',
+        '2) respalde los archivos publicados actuales de public/datos/oetr/;',
+        '3) copie los archivos del paquete a public/datos/oetr/ y archive el Excel',
+        '   original como evidencia de recepción;',
+        '4) vuelva a ejecutar `verificar` sobre public/datos/oetr/ y versione en Git;',
+        '5) publique la app en Fabric. La publicación NO es automática.',
+        '',
+        'Reconstruir una versión anterior:',
+        '    python3 tools/oetr/oetr_motor.py reconstruir --version <versión> --salida <ruta>.csv',
+        '',
+      ].join('\n')
+
+      const candidatos: Array<[string, string, string]> = [
+        ['oetr_detalle_historico.csv', textoNuevo, 'text/csv;charset=utf-8'],
+        ['oetr_mensual_nacional.json', JSON.stringify(agregados.nacional), 'application/json'],
+        ['oetr_mensual_peaje.json', JSON.stringify(agregados.peaje), 'application/json'],
+        ['oetr_mensual_proyecto.json', JSON.stringify(agregados.proyecto), 'application/json'],
+        ['oetr_mensual_categoria.json', JSON.stringify(agregados.categoria), 'application/json'],
+        ['oetr_manifiesto.json', JSON.stringify(manifiestoNuevo), 'application/json'],
+        ['oetr_estado_actual.json', JSON.stringify(estadoNuevo, null, 2), 'application/json'],
+        ['oetr_historico_versiones.csv', libroTextoNuevo, 'text/csv;charset=utf-8'],
+        ['oetr_resumen_conciliacion.json', resumenTexto, 'application/json'],
+        ['novedades.csv', serializarCSV(resultado.nuevos, CAMPOS_DETALLE), 'text/csv;charset=utf-8'],
+        ['modificados_campos.csv', serializarCSV(modificadosCampos,
+          ['NivelConciliacion', 'IdReporte', 'IdPeaje', 'IdCategoriaTarifa', 'FechaDesde', 'Campo', 'ValorAntes', 'ValorDespues']), 'text/csv;charset=utf-8'],
+        ['ausentes.csv', serializarCSV(resultado.ausentes, CAMPOS_DETALLE), 'text/csv;charset=utf-8'],
+        ['ambiguos.csv', serializarCSV(
+          resultado.ambiguos.map((a) => ({ ...a.fila, MotivoAmbiguity: a.motivo, NivelConciliacion: a.nivel, CandidatasHistoricas: String(a.candidatas) })),
+          [...CAMPOS_DETALLE, 'MotivoAmbiguity', 'NivelConciliacion', 'CandidatasHistoricas']), 'text/csv;charset=utf-8'],
+        ['inconsistencias.csv', serializarCSV(
+          inconsistencias.map((i) => ({ ...i.fila, MotivoInconsistencia: i.motivo, FilaRecepcion: String(i.origen) })),
+          [...CAMPOS_DETALLE, 'MotivoInconsistencia', 'FilaRecepcion']), 'text/csv;charset=utf-8'],
+        ['respaldo__oetr_detalle_historico.csv', textoPrevio, 'text/csv;charset=utf-8'],
+        ['PROMOCION.md', promocionTexto, 'text/markdown;charset=utf-8'],
+      ]
+      const archivos: ArchivoPaquete[] = []
+      for (const [nombre, contenido, tipo] of candidatos) {
+        archivos.push({
+          nombre,
+          contenido,
+          tipo,
+          sha256: await sha256DeTexto(contenido),
+          bytes: new TextEncoder().encode(contenido).length,
+        })
       }
-      await guardarVersion(metaVersion)
-      setVersionesLocales((prev) => [...prev.filter((v) => v.versionInforme !== version), metaVersion])
+      const manifiestoPaqueteTexto = JSON.stringify({
+        producto: 'ATLAS ANI AVANZA - Paquete de promoción OETR (no publicado)',
+        version_informe: version,
+        sha256_archivo: archivoMeta.sha256,
+        periodo_corte: resultado.resumen.periodoCorte,
+        fecha_preparacion: fechaPreparacion,
+        archivos: archivos.map((a) => ({ archivo: a.nombre, sha256: a.sha256, bytes: a.bytes })),
+        nota: 'Verifique con: python3 tools/oetr/oetr_motor.py verificar-paquete --paquete <carpeta>',
+      }, null, 2)
+      archivos.push({
+        nombre: 'paquete_manifest.json',
+        contenido: manifiestoPaqueteTexto,
+        tipo: 'application/json',
+        sha256: await sha256DeTexto(manifiestoPaqueteTexto),
+        bytes: new TextEncoder().encode(manifiestoPaqueteTexto).length,
+      })
 
       setHistorico(nuevasFilas)
-      setAplicado({
+      setPaquete({
         version,
-        fechaAplicacion,
-        agregados,
-        estadoNuevo,
-        lineaLibro,
+        fechaPreparacion,
         shaDetalleAnterior: shaPrevio,
         registrosDetalleAnterior: historico.length,
+        archivos,
       })
-      setRestaurado(false)
-      alAplicarAgregadoPeaje(agregados.peaje)
-      alActualizarEstado(estadoNuevo)
+      setVersionesPreparadas((prev) => [...prev, version])
+      setPreparacionDescartada(false)
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Falló la aplicación de la actualización.')
+      setError(e instanceof Error ? e.message : 'Falló la preparación del paquete de promoción.')
     } finally {
       setOcupado('')
     }
   }
 
-  function restaurarRespaldo() {
+
+  function descartarPreparacion() {
     if (!respaldoFilas) return
-    const agregados = generarAgregados(respaldoFilas)
+    // Descarta solo la copia de trabajo de esta sesión: los archivos
+    // publicados no se tocaron en ningún momento.
     setHistorico(respaldoFilas)
     setResultado(null)
-    setAplicado(null)
-    setConfirmoAplicacion(false)
-    setRestaurado(true)
-    alAplicarAgregadoPeaje(agregados.peaje)
+    setPaquete(null)
+    setConfirmoPreparacion(false)
+    setPreparacionDescartada(true)
   }
 
   const descargar = (nombre: string, contenido: string, tipo = 'text/csv;charset=utf-8') =>
@@ -515,13 +648,13 @@ export default function AdminOETR(props: Props) {
       ['NivelConciliacion', 'IdReporte', 'IdPeaje', 'IdCategoriaTarifa', 'FechaDesde', 'Campo', 'ValorAntes', 'ValorDespues']))
   }
 
-  const paso = aplicado ? 4 : resultado ? 3 : crudas ? 2 : archivo ? 1 : 0
+  const paso = paquete ? 4 : resultado ? 3 : crudas ? 2 : archivo ? 1 : 0
 
   return (
     <section className="atlas-admin-overlay" aria-label="Administración de actualización mensual OETR">
       <style>{ESTILO}</style>
       <div className="atlas-admin-topline">
-        <span>Motor OETR · Actualización mensual inteligente</span>
+        <span>Motor OETR · Preparación y promoción controlada</span>
         <button
           type="button" onClick={onCerrar} aria-label="Cerrar administración OETR"
           style={{ background: 'transparent', border: 0, color: '#cfe0ea', fontSize: 20, cursor: 'pointer' }}
@@ -533,13 +666,15 @@ export default function AdminOETR(props: Props) {
         <h1>Actualizar el histórico mensual</h1>
         <p>
           Cada informe mensual de la OETR trae de nuevo <b>todo el histórico acumulado</b> más el mes nuevo.
-          Este motor lo concilia contra el consolidado vigente —idénticos, nuevos, modificados, ausentes
-          conservados y ambiguos para revisión— sin sumar informes ni duplicar registros.
-          Reprocesar el mismo archivo no altera el histórico.
+          Este panel lo concilia contra el consolidado publicado vigente —idénticos, nuevos, modificados,
+          ausentes conservados y ambiguos para revisión— <b>solo en memoria de sesión</b> y genera un
+          <b> paquete de promoción descargable</b>. No escribe en Microsoft Fabric ni en los archivos
+          publicados: la publicación institucional es un paso explícito del operador con el CLI canónico
+          (<code>tools/oetr/oetr_motor.py aplicar</code>) o con la copia verificada de este paquete.
         </p>
 
         <div className="atlas-admin-pasos" aria-label="Pasos del proceso">
-          {['1 · Recibir archivo', '2 · Leer y validar', '3 · Conciliar', '4 · Respaldo y aplicar'].map((label, i) => (
+          {['1 · Recibir archivo', '2 · Leer y validar', '3 · Conciliar (sesión)', '4 · Preparar paquete'].map((label, i) => (
             <span key={label} className={paso === i ? 'activo' : ''}>{label}</span>
           ))}
         </div>
@@ -553,13 +688,13 @@ export default function AdminOETR(props: Props) {
           </div>
         )}
 
-        {persistenciaOK === false && (
-          <p className="atlas-admin-aviso" style={{ marginTop: 10 }}>
-            Este contexto no permite persistencia local (IndexedDB): el respaldo y el archivo original se
-            conservarán durante la sesión y podrá descargarlos. Para publicación definitiva use también el
-            motor CLI (<code>tools/oetr/oetr_motor.py</code>).
-          </p>
-        )}
+        <p className="atlas-admin-aviso" style={{ marginTop: 10 }}>
+          <b>Ámbito de este panel (memoria de sesión):</b> la conciliación y el paquete preparado viven solo
+          en esta sesión del navegador. No son persistencia institucional ni publicación. El respaldo
+          recuperable y el registro en el libro histórico los crea el CLI canónico al promover
+          (<code>tools/oetr/oetr_motor.py aplicar</code>); si promueve copiando archivos, verifique el
+          paquete con <code>verificar-paquete</code> antes y <code>verificar</code> sobre lo publicado después.
+        </p>
         {historicoAvisos > 0 && (
           <p className="atlas-admin-aviso" style={{ marginTop: 10 }}>
             El consolidado vigente presenta {numero(historicoAvisos)} observaciones de normalización al releerse.
@@ -605,7 +740,7 @@ export default function AdminOETR(props: Props) {
           {metaLectura && <p style={{ fontSize: 12 }}>{metaLectura}</p>}
         </div>
 
-        <h2>2 · Ejecutar la conciliación</h2>
+        <h2>2 · Conciliar en vista previa (solo sesión)</h2>
         <div className="atlas-admin-tarjeta">
           <p style={{ marginTop: 0 }}>
             Compara el informe contra la última versión consolidada: registros idénticos, nuevos (incluidos
@@ -708,97 +843,86 @@ export default function AdminOETR(props: Props) {
             <TablaPreview titulo="Ambiguos pendientes de revisión (no se incorporan)" filas={resultado.ambiguos.map((a) => a.fila)} />
             <TablaPreview titulo="Ausentes en el informe (se conservan en el histórico)" filas={resultado.ausentes} />
 
-            <h2>3 · Respaldo y aplicación</h2>
+            <h2>3 · Preparar paquete de promoción controlada</h2>
             <div className="atlas-admin-tarjeta">
               <p style={{ marginTop: 0 }}>
-                Al aplicar se crea primero un respaldo del consolidado anterior (huella y copia en este
-                navegador o en memoria de sesión), se conserva el archivo original recibido y solo entonces
-                se incorporan <b> nuevos</b> y <b>modificados</b>. Los ambiguos e inconsistentes quedan fuera,
-                pendientes de revisión. Si hay errores bloqueantes el botón permanece deshabilitado.
+                Preparar el paquete <b>no publica nada</b>: genera en memoria los archivos de la nueva
+                versión (detalle propuesto, agregados, manifiesto, estado y línea del libro) con sus
+                SHA-256, más el respaldo de trabajo de la versión anterior. Los ambiguos quedan fuera del
+                detalle propuesto y pendientes de revisión; los ausentes se conservan. La promoción
+                institucional (respaldo recuperable, conservación del Excel original y registro en el
+                libro) la ejecuta el CLI canónico o la copia verificada de este paquete. Si hay errores
+                bloqueantes, duplicación de versión o falta el SHA-256, el botón permanece deshabilitado.
               </p>
               {necesitaConfirmarCorte && (
                 <label style={{ display: 'flex', gap: 8, alignItems: 'flex-start', color: '#f0d9a8', fontSize: 12, marginBottom: 10 }}>
                   <input type="checkbox" checked={confirmoCorteAnterior} onChange={(e) => setConfirmoCorteAnterior(e.target.checked)} />
-                  <span>Confirmo aplicar un informe cuyo corte ({resultado.resumen.periodoCorte}) es anterior al consolidado ({resultado.resumen.periodoMaxConsolidado}).</span>
+                  <span>Confirmo preparar un paquete con un informe cuyo corte ({resultado.resumen.periodoCorte}) es anterior al consolidado ({resultado.resumen.periodoMaxConsolidado}).</span>
                 </label>
               )}
               <label style={{ display: 'flex', gap: 8, alignItems: 'flex-start', color: '#cfe0ea', fontSize: 12, marginBottom: 12 }}>
-                <input type="checkbox" checked={confirmoAplicacion} onChange={(e) => setConfirmoAplicacion(e.target.checked)} />
-                <span>Confirmo que las validaciones fueron revisadas y autorizo aplicar esta actualización.</span>
+                <input type="checkbox" checked={confirmoPreparacion} onChange={(e) => setConfirmoPreparacion(e.target.checked)} />
+                <span>Confirmo que las validaciones fueron revisadas y autorizo preparar el paquete de promoción (no publica).</span>
               </label>
               <button
                 type="button" className="atlas-admin-boton"
-                disabled={!puedeAplicar || ocupando(ocupado)}
-                onClick={() => { void aplicarActualizacion() }}
+                disabled={!puedePreparar || ocupando(ocupado)}
+                onClick={() => { void prepararPaquetePromocion() }}
               >
-                4 · Crear respaldo y aplicar actualización
+                4 · Preparar paquete de promoción (no publica)
               </button>
-              {bloqueante && <p className="atlas-admin-error" style={{ marginTop: 10 }}>Hay errores bloqueantes: corrija la fuente o revise las inconsistencias antes de aplicar.</p>}
+              {bloqueante && <p className="atlas-admin-error" style={{ marginTop: 10 }}>Hay errores bloqueantes: corrija la fuente o revise las inconsistencias antes de preparar el paquete.</p>}
+              {versionDuplicada && <p className="atlas-admin-error" style={{ marginTop: 10 }}>Esta versión ({versionCandidata}) ya está en el libro histórico publicado o ya fue preparada en esta sesión: no se duplica (idempotencia).</p>}
+              {resultado && !archivoMeta?.sha256 && <p className="atlas-admin-error" style={{ marginTop: 10 }}>Falta el SHA-256 del archivo: la preparación queda bloqueada. Use un contexto HTTPS o el CLI canónico.</p>}
             </div>
 
-            {aplicado && (
+            {paquete && (
               <div className="atlas-admin-ok">
-                <b>Actualización aplicada · versión {aplicado.version}</b><br />
-                {new Date(aplicado.fechaAplicacion).toLocaleString('es-CO')} · Registros consolidados:{' '}
-                {numero(historico?.length ?? 0)} · Respaldo previo: {numero(aplicado.registrosDetalleAnterior)} registros
-                (SHA-256 {aplicado.shaDetalleAnterior ? `${aplicado.shaDetalleAnterior.slice(0, 16)}…` : 'calculado al descargar'}).
-                Los mapas e indicadores ya reflejan la nueva versión en esta sesión.
-                <div className="atlas-admin-descargas" style={{ marginTop: 10 }}>
-                  <button type="button" onClick={() => descargar('oetr_detalle_historico.csv', serializarCSV(historico ?? [], CAMPOS_DETALLE))}>
-                    Detalle consolidado actualizado
-                  </button>
-                  <button type="button" onClick={() => descargar('oetr_mensual_nacional.json', JSON.stringify(aplicado.agregados.nacional), 'application/json')}>
-                    oetr_mensual_nacional.json
-                  </button>
-                  <button type="button" onClick={() => descargar('oetr_mensual_peaje.json', JSON.stringify(aplicado.agregados.peaje), 'application/json')}>
-                    oetr_mensual_peaje.json
-                  </button>
-                  <button type="button" onClick={() => descargar('oetr_mensual_proyecto.json', JSON.stringify(aplicado.agregados.proyecto), 'application/json')}>
-                    oetr_mensual_proyecto.json
-                  </button>
-                  <button type="button" onClick={() => descargar('oetr_mensual_categoria.json', JSON.stringify(aplicado.agregados.categoria), 'application/json')}>
-                    oetr_mensual_categoria.json
-                  </button>
-                  <button type="button" onClick={() => descargar('oetr_estado_actual.json', JSON.stringify(aplicado.estadoNuevo, null, 2), 'application/json')}>
-                    oetr_estado_actual.json
-                  </button>
-                  <button type="button" onClick={() => descargar(
-                    'oetr_historico_versiones.csv',
-                    `${libroTexto.trim()}\n${aplicado.lineaLibro}\n`,
-                  )}>
-                    Libro de versiones actualizado
-                  </button>
-                  <button type="button" onClick={() => descargar('oetr_resumen_conciliacion.json', JSON.stringify({
-                    version_informe: aplicado.version,
-                    fecha_aplicacion: aplicado.fechaAplicacion,
-                    archivo: archivoMeta,
-                    resumen: resultado.resumen,
-                    validaciones,
-                    respaldo: { sha256_detalle_anterior: aplicado.shaDetalleAnterior, registros_anteriores: aplicado.registrosDetalleAnterior },
-                  }, null, 2), 'application/json')}>
-                    Resumen de conciliación (JSON)
-                  </button>
-                  {respaldoFilas && (
-                    <button type="button" onClick={() => descargar('oetr_detalle_respaldo_anterior.csv', serializarCSV(respaldoFilas, CAMPOS_DETALLE))}>
-                      Descargar respaldo anterior
+                <b>Paquete de promoción preparado (NO publicado) · versión {paquete.version}</b><br />
+                Preparado {new Date(paquete.fechaPreparacion).toLocaleString('es-CO')} solo en memoria de sesión.
+                Registros propuestos: {numero(historico?.length ?? 0)} · Respaldo de trabajo previo:{' '}
+                {numero(paquete.registrosDetalleAnterior)} registros (SHA-256{' '}
+                {paquete.shaDetalleAnterior ? `${paquete.shaDetalleAnterior.slice(0, 16)}…` : 'no calculado'}).
+                Ningún archivo publicado de la plataforma cambió.
+                <div className="atlas-admin-descargas" style={{ marginTop: 10 }} aria-label="Archivos del paquete de promoción">
+                  {paquete.archivos.map((a) => (
+                    <button
+                      key={a.nombre}
+                      type="button"
+                      title={`SHA-256 ${a.sha256}`}
+                      onClick={() => descargar(a.nombre, a.contenido, a.tipo)}
+                    >
+                      {a.nombre} ({numero(a.bytes)} B)
                     </button>
-                  )}
+                  ))}
                 </div>
-                Para publicar la nueva versión en la plataforma: reemplace los archivos descargados en
-                <code> public/datos/oetr/</code> (o ejecute el CLI <code>tools/oetr/oetr_motor.py aplicar</code> con el mismo Excel).
+                <p style={{ marginBottom: 6 }}>
+                  Guarde los archivos en una sola carpeta, verifique con{' '}
+                  <code>python3 tools/oetr/oetr_motor.py verificar-paquete --paquete &lt;carpeta&gt;</code>{' '}
+                  y promueva de forma controlada: la vía recomendada es reaplicar con el CLI y el mismo
+                  Excel original (<code>tools/oetr/oetr_motor.py aplicar --informe ...</code>), que crea el
+                  respaldo institucional, conserva el original en <code>recibidos/</code> y registra el
+                  libro; la alternativa es la copia verificada descrita en <code>PROMOCION.md</code>.
+                  La publicación en Fabric <b>no es automática</b>.
+                </p>
+                <p style={{ marginBottom: 6 }}>
+                  El Excel original no queda guardado por este panel: consérvelo como evidencia de
+                  recepción o promueva con el CLI, que sí lo archiva.
+                </p>
                 {respaldoFilas && (
                   <div style={{ marginTop: 8 }}>
-                    <button type="button" className="atlas-admin-boton secundario" onClick={restaurarRespaldo}>
-                      Restaurar respaldo en esta sesión
+                    <button type="button" className="atlas-admin-boton secundario" onClick={descartarPreparacion}>
+                      Descartar la preparación de esta sesión
                     </button>
                   </div>
                 )}
               </div>
             )}
-            {restaurado && (
+            {preparacionDescartada && (
               <p className="atlas-admin-aviso" style={{ marginTop: 12 }}>
-                Respaldo restaurado en esta sesión: los indicadores volvieron a la versión anterior.
-                Los archivos ya descargados no se modifican; vuelva a conciliar para aplicar de nuevo si lo decide.
+                Preparación descartada en esta sesión: la copia de trabajo volvió al consolidado publicado.
+                Nada publicado había cambiado. Los archivos ya descargados no se modifican; si ya promovió
+                el paquete por CLI o copia, la versión vigente es la de los archivos publicados.
               </p>
             )}
           </>
@@ -806,7 +930,7 @@ export default function AdminOETR(props: Props) {
 
         <h2>Historial de informes procesados</h2>
         <div className="atlas-admin-tarjeta">
-          {versionesVisibles.length === 0 && versionesLocales.length === 0 ? (
+          {versionesVisibles.length === 0 ? (
             <p>Sin versiones registradas en el libro.</p>
           ) : (
             <div style={{ overflowX: 'auto' }}>
@@ -821,21 +945,15 @@ export default function AdminOETR(props: Props) {
                       <td>{v.fechaRecepcion || 'No registrada (base)'}</td><td>{v.fechaAplicacion || '—'}</td>
                     </tr>
                   ))}
-                  {versionesLocales.map((v) => (
-                    <tr key={`local-${v.versionInforme}`}>
-                      <td>{v.versionInforme}</td><td>{v.periodoCorte}</td><td>{v.estado}</td>
-                      <td>{numero(v.registrosRecibidos)}</td>
-                      <td>{v.fechaRecepcion ? new Date(v.fechaRecepcion).toLocaleString('es-CO') : '—'}</td>
-                      <td>{new Date(v.fechaAplicacion).toLocaleString('es-CO')}</td>
-                    </tr>
-                  ))}
                 </tbody>
               </table>
             </div>
           )}
           <p style={{ fontSize: 11 }}>
-            El libro publicado (<code>oetr_historico_versiones.csv</code>) es la trazabilidad oficial entre sesiones;
-            las versiones aplicadas desde este navegador se suman al descargarlo actualizado.
+            El libro publicado (<code>oetr_historico_versiones.csv</code>) es la única trazabilidad
+            institucional entre sesiones. Las preparaciones de esta sesión no aparecen aquí hasta que el
+            operador las promueve con el CLI o copiando el paquete verificado (entonces la entrada queda
+            en el libro publicado).
           </p>
         </div>
       </div>

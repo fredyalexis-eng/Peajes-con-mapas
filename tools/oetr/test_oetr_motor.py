@@ -11,6 +11,7 @@ Además, una prueba sobre el consolidado real del repositorio verifica que
 los agregados web se regeneran sin diferencias.
 """
 import csv
+import hashlib
 import json
 import sys
 import tempfile
@@ -227,6 +228,192 @@ class TestAgregadosReales(unittest.TestCase):
                  for f in motor.leer_detalle_consolidado(detalle)]
         verif = motor.verificar_agregados(filas, carpeta)
         self.assertTrue(verif['todo_identico'], json.dumps(verif, indent=2)[:2000])
+
+
+def _huella(filas):
+    texto = '\n'.join(sorted(motor.firma(f) for f in filas))
+    return hashlib.sha256(texto.encode('utf-8')).hexdigest()
+
+
+def _snapshot_publicados(carpeta: Path):
+    snap = {}
+    for nombre in motor.ARCHIVOS_PUBLICADOS:
+        ruta = carpeta / nombre
+        if ruta.exists():
+            snap[nombre] = (motor.sha256_archivo(ruta), ruta.stat().st_size)
+    return snap
+
+
+class TestDuplicadosCortesRollback(CasoBase):
+    def procesar(self, ruta=None):
+        return motor.procesar(ruta or self.informe, self.oetr, '2026-02-10T08:00:00-05:00')
+
+    def test_reaplicar_no_duplica_libro_ni_detalle(self):
+        proc = self.procesar()
+        motor.aplicar(proc, self.oetr, self.informe, '2026-02-10T08:00:00-05:00', False)
+        snap = _snapshot_publicados(self.oetr)
+        libro_txt = (self.oetr / 'oetr_historico_versiones.csv').read_text(encoding='utf-8')
+        with self.assertRaises(motor.ErrorEstructura):
+            motor.aplicar(proc, self.oetr, self.informe, '2026-02-10T08:00:00-05:00', False)
+        self.assertEqual(_snapshot_publicados(self.oetr), snap)
+        self.assertEqual(
+            (self.oetr / 'oetr_historico_versiones.csv').read_text(encoding='utf-8'), libro_txt)
+        self.assertTrue(motor.verificar_libro(self.oetr)['todo_ok'])
+
+    def test_mismo_periodo_distinto_contenido(self):
+        salida1 = motor.aplicar(self.procesar(), self.oetr, self.informe,
+                                '2026-02-10T08:00:00-05:00', False)
+        alt = Path(self.tmp.name) / 'informe_alt.xlsx'
+        filas_alt = list(FILAS_INFORME)
+        filas_alt[4] = FILAS_INFORME[4] | {'Trafico': '4001', 'TraficoTotal': '4001'}
+        escribir_xlsx(alt, filas_alt)
+        proc_alt = self.procesar(alt)
+        self.assertEqual(proc_alt['resumen']['periodo_corte'], '2025-04')
+        salida = motor.aplicar(proc_alt, self.oetr, alt, '2026-02-11T08:00:00-05:00', False)
+        self.assertNotEqual(salida['version'], salida1['version'])
+        libro = motor.leer_libro(self.oetr)
+        self.assertEqual(len(libro), 2)
+        self.assertEqual(len({e['VersionInforme'] for e in libro}), 2)
+        self.assertTrue(motor.verificar_libro(self.oetr)['todo_ok'])
+        filas = motor.leer_detalle_consolidado(self.oetr / 'oetr_detalle_historico.csv')
+        self.assertEqual(
+            sum(1 for f in filas if f['IdReporte'] == '200' and f['TraficoTotal'] == '4001'), 1)
+        self.assertEqual(
+            sum(1 for f in filas if f['IdReporte'] == '200' and f['TraficoTotal'] == '4000'), 0)
+
+    def test_corte_anterior_requiere_confirmacion(self):
+        motor.aplicar(self.procesar(), self.oetr, self.informe, '2026-02-10T08:00:00-05:00', False)
+        anterior = Path(self.tmp.name) / 'anterior.xlsx'
+        escribir_xlsx(anterior, [
+            fila(IdReporte='199', FechaDesde='2025-02-01', FechaHasta='2025-02-28',
+                 TraficoTotal='777', RecaudoTotal='7770000')])
+        proc_ant = self.procesar(anterior)
+        self.assertLess(proc_ant['resumen']['periodo_corte'],
+                        proc_ant['resumen']['periodo_max_consolidado'])
+        snap = _snapshot_publicados(self.oetr)
+        with self.assertRaises(motor.ErrorEstructura):
+            motor.aplicar(proc_ant, self.oetr, anterior, '2026-02-12T08:00:00-05:00', False)
+        self.assertEqual(_snapshot_publicados(self.oetr), snap)
+        motor.aplicar(proc_ant, self.oetr, anterior, '2026-02-12T08:00:00-05:00', False,
+                      confirmar_corte_anterior=True)
+        filas = motor.leer_detalle_consolidado(self.oetr / 'oetr_detalle_historico.csv')
+        self.assertEqual(max(f['Periodo'] for f in filas), '2025-04')
+        self.assertTrue(motor.verificar_libro(self.oetr)['todo_ok'])
+
+    def test_fallo_promocion_revierte_y_permite_reintentar(self):
+        snap = _snapshot_publicados(self.oetr)
+        proc = self.procesar()
+        with self.assertRaises(motor.ErrorEstructura):
+            motor.aplicar(proc, self.oetr, self.informe, '2026-02-10T08:00:00-05:00', False,
+                          _fallar_en_promocion=3)
+        self.assertEqual(_snapshot_publicados(self.oetr), snap)
+        self.assertFalse((self.oetr / 'oetr_historico_versiones.csv').exists())
+        self.assertFalse((self.oetr / 'versiones' / proc['version_informe']).exists())
+        self.assertFalse((self.oetr / '.staging' / proc['version_informe']).exists())
+        # Reintento limpio: debe aplicar sin residuos del intento fallido.
+        motor.aplicar(proc, self.oetr, self.informe, '2026-02-10T08:00:00-05:00', False)
+        self.assertTrue(motor.verificar_libro(self.oetr)['todo_ok'])
+
+    def test_fallo_promocion_via_cli(self):
+        motor.aplicar(self.procesar(), self.oetr, self.informe, '2026-02-10T08:00:00-05:00', False)
+        snap = _snapshot_publicados(self.oetr)
+        informe2 = Path(self.tmp.name) / 'informe_cli.xlsx'
+        escribir_xlsx(informe2, [
+            fila(IdReporte='300', FechaDesde='2025-05-01', FechaHasta='2025-05-31',
+                 TraficoTotal='9000', RecaudoTotal='90000000')])
+        codigo = motor.main(['aplicar', '--informe', str(informe2),
+                             '--oetr-dir', str(self.oetr),
+                             '--fecha-recepcion', '2026-03-10T08:00:00-05:00',
+                             '--confirmar-corte-anterior',
+                             '--simular-fallo-en-promocion', '2'])
+        self.assertEqual(codigo, 2)
+        self.assertEqual(_snapshot_publicados(self.oetr), snap)
+
+    def test_reconstruir_hasta_version_base(self):
+        motor.anexar_libro(self.oetr, {
+            'VersionInforme': '2025-03-base', 'Estado': 'BASE_REGISTRADA',
+            'PeriodoCorte': '2025-03'})
+        motor.aplicar(self.procesar(), self.oetr, self.informe,
+                      '2026-02-10T08:00:00-05:00', False)
+        informe2 = Path(self.tmp.name) / 'informe2.xlsx'
+        escribir_xlsx(informe2, [
+            FILAS_INFORME[0] | {'Trafico': '1100', 'TraficoTotal': '1100'},
+            fila(IdReporte='300', FechaDesde='2025-05-01', FechaHasta='2025-05-31',
+                 TraficoTotal='9000', RecaudoTotal='90000000')])
+        motor.aplicar(self.procesar(informe2), self.oetr, informe2,
+                      '2026-03-10T08:00:00-05:00', False)
+        reconstruido = Path(self.tmp.name) / 'base.csv'
+        resultado = motor.reconstruir(self.oetr, '2025-03-base', reconstruido)
+        self.assertEqual(resultado['versiones_revertidas'], 2)
+        ruta_base = Path(self.tmp.name) / 'base_esperada.csv'
+        escribir_csv(ruta_base, FILAS_BASE)
+        self.assertEqual(firmas(reconstruido), firmas(ruta_base))
+
+
+class TestExportarPaquete(CasoBase):
+    def test_exportar_y_verificar_sin_publicar(self):
+        proc = motor.procesar(self.informe, self.oetr, '2026-02-10T08:00:00-05:00')
+        salida = Path(self.tmp.name) / 'paquete'
+        resultado = motor.exportar(proc, self.oetr, self.informe,
+                                   '2026-02-10T08:00:00-05:00', salida)
+        self.assertEqual(resultado['estado_aplicacion'], 'PAQUETE_PREPARADO_NO_PUBLICADO')
+        verif = motor.verificar_paquete(salida)
+        self.assertTrue(verif['ok'], verif)
+        self.assertGreaterEqual(verif['archivos_verificados'], 10)
+        # Nada publicado: el manifiesto vigente sigue siendo el inicial.
+        self.assertEqual(
+            json.loads((self.oetr / 'oetr_manifiesto.json').read_text(encoding='utf-8')), {})
+        self.assertFalse((self.oetr / 'oetr_historico_versiones.csv').exists())
+
+    def test_paquete_manipulado_falla_verificacion(self):
+        proc = motor.procesar(self.informe, self.oetr, '2026-02-10T08:00:00-05:00')
+        salida = Path(self.tmp.name) / 'paquete'
+        motor.exportar(proc, self.oetr, self.informe, '2026-02-10T08:00:00-05:00', salida)
+        with open(salida / 'oetr_detalle_historico.csv', 'a', encoding='utf-8') as fh:
+            fh.write('\n')
+        verif = motor.verificar_paquete(salida)
+        self.assertFalse(verif['ok'])
+        self.assertTrue(verif['errores'])
+
+    def test_exportar_bloqueante_falla(self):
+        malo = Path(self.tmp.name) / 'malo.xlsx'
+        escribir_xlsx(malo, FILAS_INFORME + [
+            fila(IdReporte='201', IdPeaje='5', FechaDesde='2025-05-10',
+                 FechaHasta='2025-05-01', TraficoTotal='10', RecaudoTotal='1000')])
+        proc = motor.procesar(malo, self.oetr, '2026-02-10T08:00:00-05:00')
+        with self.assertRaises(motor.ErrorEstructura):
+            motor.exportar(proc, self.oetr, malo, '2026-02-10T08:00:00-05:00',
+                           Path(self.tmp.name) / 'paquete')
+
+
+class TestEquivalenciaFixture(unittest.TestCase):
+    def test_fixture_canonico_python(self):
+        fx = Path(__file__).resolve().parent / 'fixtures'
+        esperado = json.loads((fx / 'esperado.json').read_text(encoding='utf-8'))
+        with tempfile.TemporaryDirectory() as tmp:
+            oetr = Path(tmp) / 'oetr'
+            oetr.mkdir()
+            escribir_csv(oetr / 'oetr_detalle_historico.csv',
+                         motor.leer_detalle_consolidado(fx / 'historico.csv'))
+            (oetr / 'oetr_manifiesto.json').write_text('{}', encoding='utf-8')
+            proc = motor.procesar(fx / 'informe.csv', oetr, '2026-02-10T08:00:00-05:00')
+        res = proc['resultado']
+        self.assertEqual(proc['resumen']['identicos'], esperado['resumen']['identicos'])
+        self.assertEqual(proc['resumen']['nuevos'], esperado['resumen']['nuevos'])
+        self.assertEqual(proc['resumen']['modificados'], esperado['resumen']['modificados'])
+        self.assertEqual(proc['resumen']['ausentes_conservados'],
+                         esperado['resumen']['ausentesConservados'])
+        self.assertEqual(proc['resumen']['ambiguos'], esperado['resumen']['ambiguos'])
+        self.assertEqual(proc['resumen']['ids_reporte_nuevos'],
+                         esperado['idsReporteNuevos'])
+        self.assertEqual(_huella(res['nuevos']), esperado['huellas']['nuevos'])
+        self.assertEqual(_huella(res['ausentes']), esperado['huellas']['ausentes'])
+        self.assertEqual(_huella([a['fila'] for a in res['ambiguos']]),
+                         esperado['huellas']['ambiguos'])
+        self.assertEqual(_huella([m['antes'] for m in res['modificados']]),
+                         esperado['huellas']['modificadosAntes'])
+        self.assertEqual(_huella([m['despues'] for m in res['modificados']]),
+                         esperado['huellas']['modificadosDespues'])
 
 
 if __name__ == '__main__':
